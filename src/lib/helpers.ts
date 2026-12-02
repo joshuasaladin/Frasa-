@@ -64,7 +64,7 @@ export function localBusinessSchema(description: string, image: string) {
     description,
     url: business.url,
     image,
-    logo: `${business.url}/logo.svg`,
+    logo: `${business.url}/logo@2x.png`,
     telephone: business.phone.tel,
     email: business.email,
     priceRange: '$$',

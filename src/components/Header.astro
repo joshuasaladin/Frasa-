@@ -11,7 +11,7 @@ const label = (k: RouteKey) => (t.nav as Record<string, string>)[k];
 <header class="site-header" data-header>
   <div class="container site-header__inner">
     <a class="brand-mark" href={path(locale, 'home')}>
-      <img src="/logo.svg" alt="Frasa International Trading, home" width="150" height="48" />
+      <img src="/logo.png" srcset="/logo.png 1x, /logo@2x.png 2x" alt="Frasa, home" width="480" height="100" />
     </a>
     <nav class="site-nav" aria-label="Main">
       <ul>
@@ -32,7 +32,7 @@ const label = (k: RouteKey) => (t.nav as Record<string, string>)[k];
 <div class="menu-panel" id="menu-panel" role="dialog" aria-modal="true" aria-label={t.nav.menu} data-menu-panel>
   <div class="menu-panel__top">
     <a class="brand-mark" href={path(locale, 'home')}>
-      <img src="/logo.svg" alt="Frasa International Trading, home" width="150" height="48" />
+      <img src="/logo.png" srcset="/logo.png 1x, /logo@2x.png 2x" alt="Frasa, home" width="480" height="100" />
     </a>
     <button class="menu-toggle" style="display:inline-flex" type="button" data-menu-close>
       <Icon name="close" /> {t.nav.close}

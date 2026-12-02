@@ -16,8 +16,8 @@ The visual language comes from two things a Frasa buyer sees every day:
 1. **The sea route and the cargo.** Deep reef blue, container markings,
    wide heavy lettering like the stencils on a reefer box, and a route line
    from Miami to Oranjestad.
-2. **The Aruban sun and the food itself.** A strong yellow taken from the Aruban
-   flag, and large photos of food on ice, in the pan or on the plate.
+2. **The Frasa brand and the food itself.** The orange of the Frasa logo, warm
+   like a Caribbean sunset, and large photos of food on ice, in the pan or on the plate.
 
 The design should feel like a serious, reliable distributor (it is) that also
 loves food (it does). It is **not** a resort brochure: there are no palm trees,
@@ -34,15 +34,19 @@ decorative gradients and no badge clutter.
 
 ## 2. Color
 
-The colors are placeholders until the Frasa logo colors are supplied. Every
-color is a CSS custom property, so a rebrand means changing about six lines.
+The orange and grey come straight from the Frasa logo (`public/logo.png`).
+Deep reef blue is the supporting color: it stands for the sea route and gives
+the orange something calm to sit against. Every color is a CSS custom property.
 
 | Token          | Hex       | Role |
 |----------------|-----------|------|
 | `--reef`       | `#0B3D4C` | Primary. Header, footer, dark sections, headline text on light backgrounds. |
 | `--lagoon`     | `#17717F` | Secondary. Links, icons, route line, focus accents on light backgrounds. |
 | `--frost`      | `#EAF3F2` | Cool, icy light background for alternating sections. Not cream. |
-| `--sun`        | `#F4BE2C` | Accent. Primary buttons ("Contact us"), the closing call-to-action band, highlights. Always with `--reef` text. |
+| `--flame`      | `#FB4C01` | Frasa logo orange. The logo, the closing call-to-action band, the route line and numbers. Large areas only; text on it is `--ink`. |
+| `--flame-deep` | `#C83C00` | Orange for buttons ("Contact us", "Request a quote"), links and tags, always with white text. |
+| `--flame-light`| `#FF8A4F` | Orange text on `--reef` (links, "How we work"). |
+| `--stone`      | `#848484` | Frasa logo grey. Reserved for the logo; not used for text. |
 | `--ink`        | `#14262C` | Body text on light backgrounds. |
 | `--white`      | `#FFFFFF` | Cards and the main background. |
 | `--whatsapp`   | `#25D366` | Only the WhatsApp button, with `--ink` text. |
@@ -50,7 +54,10 @@ color is a CSS custom property, so a rebrand means changing about six lines.
 **Contrast (WCAG AA), all checked:**
 
 - `--ink` on `--white`: 15.6:1; `--ink` on `--frost`: 13.8:1
-- `--reef` on `--sun`: 6.9:1 (buttons, CTA band); on hover `--sun-deep`: 5.5:1
+- white on `--flame-deep`: 5.1:1 (buttons); `--ink` on `--flame`: 4.6:1 (CTA band)
+- `--flame-light` on `--reef`: 5.0:1
+- White text on the pure logo orange is only 3.4:1, which fails AA for normal
+  text. That is why buttons use the deeper `--flame-deep`.
 - `--white` on `--reef`: 11.8:1; secondary text `#d3e3e6` on `--reef`: 8.9:1
 - `--lagoon` on `--white`: 5.7:1 (links at body size); on `--frost`: 5.0:1
 - `--ink` on `--whatsapp`: 7.9:1
@@ -59,8 +66,9 @@ color is a CSS custom property, so a rebrand means changing about six lines.
 
 **Rules**
 
-- Yellow is an action color. Use it on buttons and the closing call-to-action
-  band, never as body text and never as a background for long passages.
+- Orange is the action and brand color. Use it on buttons, the closing
+  call-to-action band and small accents, never as body text and never as a
+  background for long passages.
 - Use one dark section per page at most, apart from the header and footer, so
   the photos carry the color.
 
@@ -124,7 +132,7 @@ All content is **left-aligned**. Only the closing call-to-action band is centere
 
 ```
 ┌───────────────────────────────────────────────┐
-│ [FRASA]  What we do  Categories …  (Contact us)│ sticky, reef
+│ [FRASA]  What we do  Categories …  (Contact us)│ sticky, white
 ├───────────────────────────────────────────────┤
 │ █ full-bleed photo: seafood on ice ████████████│
 │ ███ ARUBA'S PARTNER                 ████████████│
@@ -151,7 +159,7 @@ All content is **left-aligned**. Only the closing call-to-action band is centere
 │  ├──────┬──────┼──────┴──────┘                 │
 │  │ bev  │bakery│                               │
 ├───────────────────────────────────────────────┤
-│ ███ SUN BAND: Let's talk supply.  (buttons) ███│ centered
+│ ███ ORANGE BAND: Let's talk supply. (buttons)██│ centered
 ├───────────────────────────────────────────────┤
 │ footer: reef — contact, hours, links, social  │
 └───────────────────────────────────────────────┘
@@ -192,16 +200,16 @@ Big tap targets for phone, WhatsApp and email first, then the form and the addre
 
 | Component | Notes |
 |-----------|-------|
-| `Header` | Sticky, `--reef`. Logo on the left, nav, then a yellow "Contact us" pill. Below 1080px the nav collapses into a menu button that opens a full-height panel, keeps focus inside, and closes with Esc. |
+| `Header` | Sticky and white, so the orange logo sits on the background it was designed for. Logo on the left, nav, then an orange "Contact us" pill. Below 1080px the nav collapses into a menu button that opens a full-height panel, keeps focus inside, and closes with Esc. |
 | `MobileActionBar` | Fixed to the bottom below 768px: "Call" and "WhatsApp", each half the width and 56px tall. Respects the safe-area inset. |
-| `Button` | Variants: `primary` (sun), `whatsapp`, `ghost-light` (white outline on dark), `ghost-dark`. At least 48px tall. |
+| `Button` | Variants: `primary` (orange, `--flame-deep`), `whatsapp`, `ghost-light` (white outline on dark), `ghost-dark`. At least 48px tall. |
 | `AudiencePanel` | Tall photo with a reef text block at the bottom. The whole panel is a link. |
 | `CategoryTile` | Photo, name and one line. Seafood has a `featured` variant. |
 | `BrandLogo` | Shows the logo image when supplied, otherwise a clearly labelled dashed placeholder box with the brand name. |
 | `PrivateLabelFeature` | Del Caribe / Frasa highlight: a large split panel on frost. |
 | `QuoteForm` | Name, business, email, phone, what you need, message. Posts to a form service if one is configured, otherwise opens a pre-filled email. |
 | `RouteLine` | The US → Aruba sequence. |
-| `CtaBand` | Sun-yellow closing band on every page. |
+| `CtaBand` | Frasa-orange closing band on every page (not on Contact). |
 
 ---
 
@@ -243,7 +251,7 @@ Big tap targets for phone, WhatsApp and email first, then the form and the addre
 ## 10. Accessibility floor
 
 - WCAG 2.1 AA contrast (see section 2).
-- Visible focus ring: a 3px `--sun` outline with a 2px `--reef` offset, which
+- Visible focus ring: a 3px `--flame` outline with a `--reef` halo, which
   shows on both light and dark backgrounds.
 - A "Skip to content" link, landmarks (`header`, `nav`, `main`, `footer`), and
   one `h1` per page.

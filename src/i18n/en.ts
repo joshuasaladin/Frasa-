@@ -64,7 +64,7 @@ const en = {
       },
       retail: {
         title: 'Supermarkets and retailers',
-        text: 'A wide range at competitive prices, plus our own Del Caribe / Frasa label.',
+        text: 'Food, drink and household brands at competitive prices, plus our own Del Caribe / Frasa label.',
       },
       cashcarry: {
         title: 'Cash & Carry',
@@ -124,7 +124,7 @@ const en = {
   brands: {
     title: 'Brands we represent',
     description: 'The brands Frasa International Trading imports and distributes in Aruba, including our own private label, Del Caribe / Frasa.',
-    lead: 'We import and distribute trusted brands from the US, and we make our own.',
+    lead: 'We bring brands that chefs and shoppers already know to Aruba, and we make our own.',
     placeholderNote: 'Logo coming soon',
     privateLabelTitle: 'Del Caribe / Frasa, our own label',
     privateLabelText: [
@@ -133,6 +133,7 @@ const en = {
     ],
     privateLabelCta: 'Stock Del Caribe / Frasa',
     wallTitle: 'Brands we import',
+    andMore: 'And many more. Ask us about a brand you don\'t see here.',
     becomeTitle: 'Are you a brand looking for distribution in Aruba?',
     becomeText: 'We are always open to new partners with good products. Tell us about yours.',
     becomeCta: 'Talk to us',
@@ -163,14 +164,14 @@ const en = {
   retail: {
     title: 'For supermarkets and retailers',
     description:
-      'Wholesale frozen and dry foods for supermarkets and retailers in Aruba. A wide range, competitive pricing and the Del Caribe / Frasa private label.',
+      'Wholesale food, drink and household brands for supermarkets and retailers in Aruba. A wide range, competitive pricing and the Del Caribe / Frasa private label.',
     heroTitle: 'Fill your shelves, protect your margin',
     heroCta: 'Request a price list',
     heroText:
       'Supermarkets and retailers across Aruba stock a wide range of frozen and dry foods from Frasa at competitive prices, including our own Del Caribe / Frasa label.',
     helpTitle: 'How we help your store',
     help: [
-      { title: 'A wide range', text: 'Frozen, chilled and dry products from brands your customers know.' },
+      { title: 'A wide range', text: 'Frozen and dry foods, drinks and household products from brands your shoppers know.' },
       { title: 'Competitive pricing', text: 'We buy direct and ship in full containers, and we pass the savings on to you.' },
       { title: 'Our private label', text: 'Del Caribe / Frasa: quality essentials with a healthy margin for you.' },
       { title: 'Weekly restocking', text: 'New stock every week means fewer empty shelves and less over-ordering.' },
@@ -178,6 +179,8 @@ const en = {
       { title: 'New products', text: 'We tell you about new lines first, starting with our growing seafood range.' },
     ],
     privateLabelTitle: 'Stock Del Caribe / Frasa',
+    brandsTitle: 'Brands for your shelves',
+    brandsText: 'Food, drink and household brands your shoppers already ask for.',
     privateLabelText: 'Our own label gives your shoppers a trusted, well-priced choice, and gives you a better margin.',
     categoriesTitle: 'What retailers stock from us',
     formTitle: 'Request a price list or open an account',

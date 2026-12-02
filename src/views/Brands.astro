@@ -28,6 +28,7 @@ const b = t.brands;
       <ul class="brand-strip brand-wall" role="list">
         {brands.map((br) => <li>{br.url ? <a href={br.url} rel="noopener" target="_blank"><BrandLogo brand={br} locale={locale} /></a> : <BrandLogo brand={br} locale={locale} />}</li>)}
       </ul>
+      <p class="lead" style="margin-top:var(--space-l)">{b.andMore}</p>
     </div>
   </section>
 

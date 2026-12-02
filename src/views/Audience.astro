@@ -5,7 +5,8 @@ import Icon from '../components/Icon.astro';
 import CategoryTile from '../components/CategoryTile.astro';
 import PrivateLabel from '../components/PrivateLabel.astro';
 import QuoteForm from '../components/QuoteForm.astro';
-import { categories, photos, business } from '../data/site';
+import { categories, photos, business, brands } from '../data/site';
+import BrandLogo from '../components/BrandLogo.astro';
 import { useStrings, path, type Locale } from '../i18n';
 import { whatsappUrl, telUrl, mailUrl } from '../lib/helpers';
 interface Props { locale: Locale; kind: 'foodservice' | 'retail' }
@@ -40,7 +41,24 @@ const cats = categories.filter((c) => c.audiences.includes(kind));
   </section>
 
   {kind === 'retail' && (
-    <section class="section section--tight" style="padding-top:0">
+    <section class="section section--frost" aria-labelledby="shelf-brands-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div class="stack">
+            <h2 id="shelf-brands-title">{t.retail.brandsTitle}</h2>
+            <p class="lead">{t.retail.brandsText}</p>
+          </div>
+          <a href={path(locale, 'brands')}>{t.actions.seeBrands}</a>
+        </div>
+        <ul class="brand-strip" role="list">
+          {brands.slice(0, 12).map((br) => <li><BrandLogo brand={br} locale={locale} /></li>)}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {kind === 'retail' && (
+    <section class="section section--tight" style="padding-top:var(--section)">
       <div class="container">
         <PrivateLabel locale={locale} title={t.retail.privateLabelTitle} paragraphs={[t.retail.privateLabelText]} ctaLabel={t.actions.quote} ctaHref="#quote" />
       </div>

@@ -96,11 +96,15 @@ the same.
 
 ### Logo and colors
 
-- **Logo:** replace `public/logo.svg` (shown on dark backgrounds, so use the
-  light version) and `public/favicon.svg`. Both are placeholders now.
-- **Colors:** change the color variables at the top of `src/styles/global.css`
-  (`--reef`, `--lagoon`, `--frost`, `--sun`, `--ink`). DESIGN.md explains what
-  each one is for and which contrast rules to keep.
+- **Logo:** `public/logo.png` and `public/logo@2x.png` (a sharper copy for
+  high-resolution screens) are the Frasa logo, cropped with a transparent
+  background. If you have an SVG version, add it as `public/logo.svg` and change
+  the `<img>` in `src/components/Header.astro` and `Footer.astro` to use it.
+  `public/favicon.svg` is a simple orange "F" based on the logo.
+- **Colors:** the palette is taken from the logo: Frasa orange `--flame`
+  (#FB4C01) and grey `--stone`, with sea blue `--reef` as the supporting color.
+  They are set at the top of `src/styles/global.css`. DESIGN.md explains what
+  each color is for and which contrast rules to keep.
 
 ---
 

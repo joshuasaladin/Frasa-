@@ -9,6 +9,7 @@ const t = useStrings(locale);
 ) : (
   <div class="brand-logo brand-logo--placeholder">
     <strong>{brand.name}</strong>
+    {brand.company && <span class="brand-logo__company">{brand.company}</span>}
     <span>{t.placeholder.logo}</span>
   </div>
 )}

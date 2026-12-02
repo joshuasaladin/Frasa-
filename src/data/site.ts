@@ -41,15 +41,15 @@ export const business = {
   url: 'https://frasa-website.onrender.com', // PLACEHOLDER: change to your domain when you have one
 
   phone: {
-    display: '+297 000 0000', // PLACEHOLDER
-    tel: '+2970000000', // PLACEHOLDER: digits only, with +297, used for tap-to-call
+    display: '+297 641 6796',
+    tel: '+2976416796', // digits only, with +297, used for tap-to-call
   },
   whatsapp: {
     /** International number without + or spaces, used for wa.me links */
-    number: '2970000000', // PLACEHOLDER
-    display: '+297 000 0000', // PLACEHOLDER
+    number: '2976416796', // CONFIRM: assumed to be the same number as the phone
+    display: '+297 641 6796',
   },
-  email: 'info@frasa.example', // PLACEHOLDER
+  email: 'purchasing@frasaaruba.com',
 
   address: {
     street: 'Street name 00', // PLACEHOLDER
@@ -63,8 +63,8 @@ export const business = {
   mapsUrl: '',
 
   social: {
-    facebook: '', // PLACEHOLDER: e.g. 'https://facebook.com/frasa'
-    instagram: '', // PLACEHOLDER
+    facebook: 'https://www.facebook.com/arubafrasa',
+    instagram: 'https://www.instagram.com/frasaaruba/',
     linkedin: '', // PLACEHOLDER
   },
 };
@@ -104,24 +104,37 @@ export const forms = {
 // While `logo` is empty, a clearly labelled placeholder box is shown.
 // ---------------------------------------------------------------------------
 export interface Brand {
+  /** The name shoppers know (shown large) */
   name: string;
+  /** Optional company or line shown small under the name */
+  company?: string;
   logo?: string;
   url?: string;
 }
 
 export const brands: Brand[] = [
-  { name: 'Brand One' }, // PLACEHOLDER
-  { name: 'Brand Two' }, // PLACEHOLDER
-  { name: 'Brand Three' }, // PLACEHOLDER
-  { name: 'Brand Four' }, // PLACEHOLDER
-  { name: 'Brand Five' }, // PLACEHOLDER
-  { name: 'Brand Six' }, // PLACEHOLDER
-  { name: 'Brand Seven' }, // PLACEHOLDER
-  { name: 'Brand Eight' }, // PLACEHOLDER
-  { name: 'Brand Nine' }, // PLACEHOLDER
-  { name: 'Brand Ten' }, // PLACEHOLDER
-  { name: 'Brand Eleven' }, // PLACEHOLDER
-  { name: 'Brand Twelve' }, // PLACEHOLDER
+  { name: 'Kimberly-Clark' },
+  { name: 'General Mills' },
+  { name: 'La Palma' },
+  { name: 'Superfry', company: 'Alianza Team' },
+  { name: 'Limar', company: 'Ardil Comercial' },
+  { name: 'Arizona' },
+  { name: 'ABIL', company: 'Associated Brands' },
+  { name: 'Sviko' },
+  { name: 'Helados Bon' },
+  { name: 'Häagen-Dazs' },
+  { name: 'XL Energy' },
+  { name: 'Domino Foods' }, // CONFIRM: written as "Dominos Foods"
+  { name: 'Frost Acres' },
+  { name: 'Par Excellence' },
+  { name: 'Bajo Cero' },
+  { name: 'J.M. Smucker' },
+  { name: 'Café Santo Domingo' },
+  { name: 'Hyper Malt' },
+  { name: 'Sparkling Ice' },
+  { name: 'Badia' },
+  { name: 'Super Blanko' },
+  { name: 'American Fresh' },
 ];
 
 /** Frasa's own private label, shown as its own highlighted feature */
