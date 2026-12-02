@@ -10,12 +10,12 @@ CSS custom property in `src/styles/global.css`, which uses the same names.
 
 **"Cold chain, warm island."**
 
-Frasa moves frozen and dry food from the US to Aruba on a container every week.
+Frasa ships frozen and dry food, drinks and non-food products to Aruba in containers that come directly from around the world: Miami and many other ports.
 The visual language comes from two things a Frasa buyer sees every day:
 
 1. **The sea route and the cargo.** Deep reef blue, container markings,
    wide heavy lettering like the stencils on a reefer box, and a route line
-   from Miami to Oranjestad.
+   from around the world to Oranjestad.
 2. **The Frasa brand and the food itself.** The orange of the Frasa logo, warm
    like a Caribbean sunset, and large photos of food on ice, in the pan or on the plate.
 
@@ -140,7 +140,7 @@ All content is **left-aligned**. Only the closing call-to-action band is centere
 │ ███ DRY FOODS                       ████████████│
 │ ███ one-line promise                ████████████│
 │ ███ (Request a quote) (WhatsApp)    ████████████│
-│ ███ ─ Weekly container from Miami ─ ████████████│ route tag
+│ ███ ─ Around the world ─── Aruba ─── ████████████│ route tag
 ├───────────────────────────────────────────────┤
 │  Who we work with                             │
 │  ┌──────────┐ ┌──────────┐ ┌──────────┐        │ three tall photo panels
@@ -173,7 +173,7 @@ spanning both, and a **fixed bottom action bar** shows "Call" and "WhatsApp".
 The route is a real sequence, so it is numbered:
 
 ```
- (1) US suppliers ── (2) Miami consolidation ── (3) Weekly container ── (4) Oranjestad warehouse ── (5) Your kitchen or shelf
+ (1) Suppliers worldwide ── (2) Direct to Aruba ── (3) Oranjestad warehouse ── (4) Your kitchen or shelf
 ```
 
 The line is horizontal on desktop and vertical on phones. Each stop has a short
@@ -242,7 +242,7 @@ Big tap targets for phone, WhatsApp and email first, then the form and the addre
 - Plain, confident and specific. Talk like the person who answers the phone at
   the warehouse.
 - Speak to one audience at a time: "your kitchen", "your shelves", "your shop".
-- Use concrete facts instead of adjectives: "every week" rather than "fast",
+- Use concrete facts instead of adjectives: "shipped directly to Aruba" rather than "fast",
   "frozen and dry" rather than "a wide range of solutions".
 - Every page ends with a way to get in touch.
 

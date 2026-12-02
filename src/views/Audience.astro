@@ -51,7 +51,7 @@ const cats = categories.filter((c) => c.audiences.includes(kind));
           <a href={path(locale, 'brands')}>{t.actions.seeBrands}</a>
         </div>
         <ul class="brand-strip" role="list">
-          {brands.slice(0, 12).map((br) => <li><BrandLogo brand={br} locale={locale} /></li>)}
+          {[...brands].sort((a, b) => Number(!!b.logo) - Number(!!a.logo)).slice(0, 12).map((br) => <li><BrandLogo brand={br} locale={locale} /></li>)}
         </ul>
       </div>
     </section>

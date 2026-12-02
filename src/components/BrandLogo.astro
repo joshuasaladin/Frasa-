@@ -1,15 +1,12 @@
 ---
 import type { Brand } from '../data/site';
-import { useStrings, type Locale } from '../i18n';
-const { brand, locale } = Astro.props as { brand: Brand; locale: Locale };
-const t = useStrings(locale);
+const { brand } = Astro.props as { brand: Brand };
 ---
 {brand.logo ? (
-  <div class="brand-logo"><img src={brand.logo} alt={brand.name} loading="lazy" /></div>
+  <div class="brand-logo"><img src={brand.logo} alt={brand.company ? `${brand.name} (${brand.company})` : brand.name} loading="lazy" /></div>
 ) : (
-  <div class="brand-logo brand-logo--placeholder">
+  <div class="brand-logo brand-logo--name">
     <strong>{brand.name}</strong>
     {brand.company && <span class="brand-logo__company">{brand.company}</span>}
-    <span>{t.placeholder.logo}</span>
   </div>
 )}

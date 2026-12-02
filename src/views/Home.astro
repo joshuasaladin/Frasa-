@@ -63,7 +63,7 @@ const ordered = [...categories].sort((a, b) => Number(!!b.featured) - Number(!!a
         <a href={path(locale, 'brands')}>{t.actions.seeBrands}</a>
       </div>
       <ul class="brand-strip" role="list">
-        {brands.slice(0, 6).map((b) => <li><BrandLogo brand={b} locale={locale} /></li>)}
+        {[...brands].sort((a, b) => Number(!!b.logo) - Number(!!a.logo)).slice(0, 6).map((b) => <li><BrandLogo brand={b} locale={locale} /></li>)}
       </ul>
     </div>
   </section>

@@ -263,7 +263,7 @@ h3, .h3 {
 /* ---------- Photos ---------- */
 .photo { position: relative; overflow: hidden; border-radius: var(--radius-photo); background: var(--frost); }
 .photo img { width: 100%; height: 100%; object-fit: cover; }
-.placeholder-tag {
+.placeholder-tag { /* shown only when settings.markPlaceholderPhotos is true */
   position: absolute; z-index: 2; top: 0.5rem; right: 0.5rem;
   background: rgba(255, 255, 255, 0.92); color: var(--ink);
   font-size: 0.6875rem; font-weight: 600; line-height: 1; padding: 0.35rem 0.5rem; border-radius: 3px;
@@ -363,21 +363,17 @@ h3, .h3 {
 @media (min-width: 1000px) { .brand-strip { grid-template-columns: repeat(6, 1fr); } }
 .brand-logo {
   display: grid; place-items: center; text-align: center;
-  height: 6rem; padding: 0.75rem; border-radius: var(--radius-photo); background: var(--white);
+  height: 6rem; padding: 0.9rem 1rem; border-radius: var(--radius-photo); background: var(--white);
 }
-.brand-logo img { max-height: 3.5rem; width: auto; object-fit: contain; }
-.brand-logo--placeholder {
-  border: 2px dashed var(--frost-line); background: var(--white);
-  align-content: center; gap: 0.2rem;
-}
-.brand-logo--placeholder strong { font-weight: 750; font-variation-settings: 'wdth' 115; color: var(--reef); font-size: 1rem; line-height: 1.15; }
-.brand-logo--placeholder span { font-size: 0.75rem; color: var(--ink-soft); }
-.brand-logo--placeholder .brand-logo__company { font-size: 0.8125rem; color: var(--ink); margin-top: -0.1rem; }
+.brand-logo img { max-height: 3.25rem; max-width: 85%; width: auto; height: auto; object-fit: contain; }
+.brand-logo--name { align-content: center; gap: 0.15rem; }
+.brand-logo--name strong { font-weight: 800; font-variation-settings: 'wdth' 118; color: var(--reef); font-size: 1.0625rem; line-height: 1.15; }
+.brand-logo__company { font-size: 0.8125rem; color: var(--ink-soft); }
 .brand-wall { grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 600px) { .brand-wall { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1000px) { .brand-wall { grid-template-columns: repeat(4, 1fr); } }
-.brand-wall .brand-logo { height: 8rem; background: var(--frost); }
-.brand-wall .brand-logo--placeholder { background: var(--white); }
+.brand-wall .brand-logo { height: 8rem; }
+.brand-wall .brand-logo img { max-height: 4rem; }
 
 /* ---------- Category mosaic ---------- */
 .mosaic { display: grid; gap: var(--space-s); grid-template-columns: repeat(2, 1fr); list-style: none; padding: 0; }
@@ -493,7 +489,7 @@ a.tile:hover .photo img { transform: scale(1.03); }
 .route h3 { color: var(--white); padding-top: 0.45rem; }
 .route p { color: #d3e3e6; font-size: 1rem; margin-top: 0.3rem; }
 @media (min-width: 900px) {
-  .route { grid-template-columns: repeat(5, 1fr); gap: var(--space-m); }
+  .route { grid-auto-flow: column; grid-auto-columns: 1fr; gap: var(--space-m); }
   .route li { padding: 4rem 0 0 0; }
   .route li::after { left: 3.25rem; right: calc(-1 * var(--space-m)); top: calc(1.375rem - 1px); bottom: auto; border-left: 0; border-top: 2px dashed rgba(255, 255, 255, 0.45); }
   .route h3 { padding-top: 0; }
@@ -536,13 +532,15 @@ a.tile:hover .photo img { transform: scale(1.03); }
 }
 
 /* ---------- CTA band ---------- */
-.cta-band { background: var(--flame); color: var(--ink); padding-block: clamp(3.5rem, 8vw, 6rem); text-align: center; }
+.cta-band { background: var(--flame); color: var(--white); padding-block: clamp(3.5rem, 8vw, 6rem); text-align: center; }
 .cta-band h2 { font-size: var(--step-4); font-variation-settings: 'wdth' 125; font-weight: 800; }
-.cta-band p { margin: var(--space-s) auto 0; font-size: var(--step-1); line-height: 1.4; max-width: 26em; color: var(--ink); }
+.cta-band p { margin: var(--space-s) auto 0; font-size: var(--step-1); line-height: 1.4; max-width: 26em; color: var(--white); }
+/* 24px = WCAG 'large text', so white on logo orange (3.4:1) passes AA */
+.cta-band p { font-size: 1.5rem; font-weight: 500; }
 .cta-band .btn-row { justify-content: center; margin-top: var(--space-l); }
-.cta-band h2 { color: var(--ink); }
-.cta-band .btn--ghost-dark { border-color: var(--ink); color: var(--ink); }
-.cta-band .btn--ghost-dark:hover { background: var(--ink); color: var(--white); }
+.cta-band h2 { color: var(--white); }
+.cta-band .btn--ghost-dark { background: var(--white); border-color: var(--white); color: var(--reef); }
+.cta-band .btn--ghost-dark:hover { background: var(--frost); border-color: var(--frost); color: var(--reef); }
 
 /* ---------- Forms ---------- */
 .form-section { display: grid; gap: var(--space-l); }

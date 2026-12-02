@@ -101,7 +101,7 @@ export const forms = {
 // ---------------------------------------------------------------------------
 // Brands we represent
 // `logo`: path to a logo in /public/brands/, e.g. '/brands/acme.svg'.
-// While `logo` is empty, a clearly labelled placeholder box is shown.
+// While `logo` is empty, the brand name is shown as text instead.
 // ---------------------------------------------------------------------------
 export interface Brand {
   /** The name shoppers know (shown large) */
@@ -113,26 +113,26 @@ export interface Brand {
 }
 
 export const brands: Brand[] = [
-  { name: 'Kimberly-Clark' },
-  { name: 'General Mills' },
+  { name: 'Kimberly-Clark', logo: '/brands/kimberly-clark.svg' },
+  { name: 'General Mills', logo: '/brands/general-mills.svg' },
   { name: 'La Palma' },
   { name: 'Superfry', company: 'Alianza Team' },
   { name: 'Limar', company: 'Ardil Comercial' },
-  { name: 'Arizona' },
+  { name: 'AriZona', logo: '/brands/arizona.svg' },
   { name: 'ABIL', company: 'Associated Brands' },
   { name: 'Sviko' },
   { name: 'Helados Bon' },
-  { name: 'Häagen-Dazs' },
+  { name: 'Häagen-Dazs', logo: '/brands/haagen-dazs.png' },
   { name: 'XL Energy' },
-  { name: 'Domino Foods' }, // CONFIRM: written as "Dominos Foods"
+  { name: 'Domino', company: 'Domino Foods', logo: '/brands/domino.svg' }, // CONFIRM: written as "Dominos Foods"
   { name: 'Frost Acres' },
   { name: 'Par Excellence' },
   { name: 'Bajo Cero' },
-  { name: 'J.M. Smucker' },
+  { name: "Smucker's", company: 'J.M. Smucker', logo: '/brands/smuckers.png' },
   { name: 'Café Santo Domingo' },
   { name: 'Hyper Malt' },
   { name: 'Sparkling Ice' },
-  { name: 'Badia' },
+  { name: 'Badia', logo: '/brands/badia.png' },
   { name: 'Super Blanko' },
   { name: 'American Fresh' },
 ];
@@ -258,5 +258,5 @@ export const settings = {
    * Shows a small "Placeholder photo" tag on every stock photo, so you can see
    * at a glance which photos still need replacing. Set to false before launch.
    */
-  markPlaceholderPhotos: true,
+  markPlaceholderPhotos: false,
 };

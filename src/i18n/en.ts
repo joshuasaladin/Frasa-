@@ -55,7 +55,7 @@ const en = {
     heroLines: ["Aruba's partner", 'for frozen and', 'dry foods'],
     heroText:
       'Restaurants, hotels, supermarkets and walk-in customers across the island count on Frasa for steady supply at fair prices.',
-    heroRoute: 'Imported from around the world, with a container from Miami every week',
+    heroRoute: 'Containers shipped directly to Aruba from around the world',
     heroRouteFrom: 'Around the world',
     heroRouteTo: 'Aruba',
     audiencesTitle: 'Who we work with',
@@ -83,23 +83,22 @@ const en = {
     description:
       'Frasa imports frozen and dry foods, disposables and household products from around the world and delivers them to kitchens and shops across Aruba.',
     lead: 'We bring the food. You run the kitchen, the store or the shop.',
-    storyHeading: 'From suppliers around the world to Aruba, every week.',
+    storyHeading: 'From suppliers around the world, directly to Aruba.',
     story: [
-      'Frasa International Trading imports frozen and dry foods, drinks, disposables and household products from trusted suppliers around the world. A container from Miami arrives every week, alongside shipments from our other suppliers.',
+      'Frasa International Trading imports frozen and dry foods, drinks, disposables and household products from trusted suppliers around the world. Our containers sail directly to Aruba from Miami and many other ports around the world.',
       'Our warehouse in Aruba keeps frozen goods frozen and dry goods dry until they reach your door, your loading dock or our Cash & Carry.',
       'We are a small, hands-on team. When you call, you speak to someone who knows the stock, the schedule and your account.',
     ],
     routeTitle: 'From around the world to your door',
     route: [
       { title: 'Suppliers worldwide', text: 'We buy from producers and brands we know and trust, wherever they are.' },
-      { title: 'Consolidation', text: 'Orders are combined and checked before they ship, including at our Miami hub.' },
-      { title: 'Containers by sea', text: 'Frozen and dry containers sail to Aruba, with one from Miami every week.' },
+      { title: 'Direct to Aruba', text: 'Frozen and dry containers sail straight to Aruba from Miami and many other ports.' },
       { title: 'Oranjestad warehouse', text: 'Cleared, sorted and stored at the right temperature.' },
       { title: 'Your kitchen or shelf', text: 'Delivered to you, or picked up at our Cash & Carry.' },
     ],
     strengthsTitle: 'Why buyers choose Frasa',
     strengths: [
-      { title: 'Imported from around the world', text: 'Brands and products from many countries, with a container from Miami every week for fresher stock and fewer gaps on your shelves.' },
+      { title: 'Imported from around the world', text: 'Brands and products from many countries, shipped directly to Aruba for fresher stock and fewer gaps on your shelves.' },
       { title: 'Food and non-food under one roof', text: 'One supplier and one invoice for your freezer, your dry store and your disposables.' },
       { title: 'Foodservice and retail formats', text: 'Bulk cases for kitchens and consumer packs for shelves, often of the same product.' },
       { title: 'Our own label', text: 'Del Caribe / Frasa gives retailers a reliable, well-priced alternative to the big names.' },
@@ -131,7 +130,7 @@ const en = {
     privateLabelTitle: 'Del Caribe / Frasa, our own label',
     privateLabelText: [
       'Del Caribe / Frasa is our private label: everyday essentials at a price that leaves room for your margin.',
-      'We choose every product ourselves and ship it with the rest of our weekly containers, so it is always in stock.',
+      'We choose every product ourselves and ship it with the rest of our containers, so it is always in stock.',
     ],
     privateLabelCta: 'Stock Del Caribe / Frasa',
     wallTitle: 'Brands we import',
@@ -151,7 +150,7 @@ const en = {
       'Restaurants, hotels and caterers in Aruba use Frasa for frozen and dry goods and disposables in foodservice formats, with consistent quality and regular shipments.',
     helpTitle: 'How we help your kitchen',
     help: [
-      { title: 'Reliable supply', text: 'A container arrives every week, so the items on your menu stay on your menu.' },
+      { title: 'Reliable supply', text: 'Containers arrive regularly from around the world, so the items on your menu stay on your menu.' },
       { title: 'Consistent quality', text: 'The same spec, from the same suppliers, every time you order.' },
       { title: 'Foodservice formats', text: 'Bulk cases and catering packs that suit a busy kitchen and reduce waste.' },
       { title: 'Food and disposables together', text: 'One order covers seafood, meat, fries and flour, plus take-out containers, cups, gloves and cleaning products.' },
@@ -176,7 +175,7 @@ const en = {
       { title: 'Hundreds of brands', text: 'Food, drinks, disposables and household products from brands your shoppers know, imported from around the world.' },
       { title: 'Competitive pricing', text: 'We buy direct and ship in full containers, and we pass the savings on to you.' },
       { title: 'Our private label', text: 'Del Caribe / Frasa: quality essentials with a healthy margin for you.' },
-      { title: 'Weekly restocking', text: 'New stock every week means fewer empty shelves and less over-ordering.' },
+      { title: 'Regular restocking', text: 'New stock arrives regularly, which means fewer empty shelves and less over-ordering.' },
       { title: 'Retail-ready packs', text: 'Consumer pack sizes that go straight from the case to the shelf.' },
       { title: 'New products', text: 'We tell you about new lines first, starting with our growing seafood range.' },
     ],

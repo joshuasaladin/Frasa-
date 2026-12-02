@@ -111,8 +111,9 @@ the same.
 ## Replacing photos
 
 All photos are currently Unsplash stock placeholders. Each one has
-`placeholder: true` in `src/data/site.ts` and shows a small "Placeholder photo"
-tag on the site, so you can see which ones still need replacing.
+`placeholder: true` in `src/data/site.ts`, so you can find the ones that still
+need replacing. To see them marked on the site with a small "Placeholder photo"
+tag, set `settings.markPlaceholderPhotos` to `true` (it is off now).
 
 To use your own photo:
 
@@ -121,7 +122,6 @@ To use your own photo:
 2. In `src/data/site.ts`, change the `src` to `'/images/warehouse.jpg'`,
    update the `alt` text so it describes the photo, and remove `placeholder: true`.
 
-When every photo is replaced, set `settings.markPlaceholderPhotos` to `false`.
 
 | Photo | Used on | Replace with |
 |-------|---------|--------------|
