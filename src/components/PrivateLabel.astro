@@ -1,0 +1,20 @@
+---
+import Photo from './Photo.astro';
+import { privateLabel } from '../data/site';
+import { useStrings, type Locale } from '../i18n';
+interface Props { locale: Locale; title: string; paragraphs: string[]; ctaLabel: string; ctaHref: string; headingLevel?: 'h2' | 'h3' }
+const { locale, title, paragraphs, ctaLabel, ctaHref, headingLevel = 'h2' } = Astro.props;
+const H = headingLevel;
+const t = useStrings(locale);
+---
+<div class="private-label">
+  <Photo photo={privateLabel.photo} locale={locale} sizes="(min-width: 900px) 45vw, 100vw" />
+  <div class="private-label__body">
+    <div class:list={['private-label__logo', { 'has-logo': privateLabel.logo }]}>
+      {privateLabel.logo ? <img src={privateLabel.logo} alt={privateLabel.name} /> : <div><strong>{privateLabel.name}</strong>{t.placeholder.logo}</div>}
+    </div>
+    <H>{title}</H>
+    {paragraphs.map((p) => <p>{p}</p>)}
+    <div><a class="btn btn--primary btn--lg" href={ctaHref}>{ctaLabel}</a></div>
+  </div>
+</div>

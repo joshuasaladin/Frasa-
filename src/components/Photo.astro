@@ -1,0 +1,37 @@
+---
+import type { Photo } from '../data/site';
+import { settings } from '../data/site';
+import { imgUrl, srcset } from '../lib/helpers';
+import { l, useStrings, type Locale } from '../i18n';
+
+interface Props {
+  photo: Photo;
+  locale: Locale;
+  /** CSS sizes attribute, e.g. "(min-width: 900px) 50vw, 100vw" */
+  sizes?: string;
+  /** height / width, used to crop Unsplash images */
+  ratio?: number;
+  eager?: boolean;
+  class?: string;
+  /** Decorative photos get empty alt text */
+  decorative?: boolean;
+}
+const { photo, locale, sizes = '100vw', ratio, eager = false, class: cls, decorative = false } = Astro.props;
+const widths = [480, 800, 1200, 1600, 2200];
+const t = useStrings(locale);
+---
+<div class:list={['photo', cls]}>
+  <img
+    src={imgUrl(photo.src, 1200, ratio ? Math.round(1200 * ratio) : undefined)}
+    srcset={srcset(photo.src, widths, ratio)}
+    sizes={sizes}
+    alt={decorative ? '' : l(photo.alt, locale)}
+    loading={eager ? 'eager' : 'lazy'}
+    fetchpriority={eager ? 'high' : undefined}
+    decoding="async"
+    width="1200"
+    height={ratio ? Math.round(1200 * ratio) : 800}
+    data-placeholder-photo={photo.placeholder ? 'true' : undefined}
+  />
+  {photo.placeholder && settings.markPlaceholderPhotos && <span class="placeholder-tag">{t.placeholder.photo}</span>}
+</div>

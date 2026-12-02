@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import BrandLogo from '../components/BrandLogo.astro';
+import PrivateLabel from '../components/PrivateLabel.astro';
+import { brands } from '../data/site';
+import { useStrings, path, type Locale } from '../i18n';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+const b = t.brands;
+---
+<Base locale={locale} route="brands" title={b.title} description={b.description}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{b.title}</h1>
+      <p class="lead">{b.lead}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <PrivateLabel locale={locale} title={b.privateLabelTitle} paragraphs={b.privateLabelText} ctaLabel={b.privateLabelCta} ctaHref={path(locale, 'retail', 'quote')} />
+    </div>
+  </section>
+
+  <section class="section section--frost" aria-labelledby="wall-title">
+    <div class="container">
+      <div class="section-head"><h2 id="wall-title">{b.wallTitle}</h2></div>
+      <ul class="brand-strip brand-wall" role="list">
+        {brands.map((br) => <li>{br.url ? <a href={br.url} rel="noopener" target="_blank"><BrandLogo brand={br} locale={locale} /></a> : <BrandLogo brand={br} locale={locale} />}</li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container split">
+      <div class="stack">
+        <h2>{b.becomeTitle}</h2>
+        <p class="lead">{b.becomeText}</p>
+      </div>
+      <div><a class="btn btn--reef btn--lg" href={path(locale, 'contact')}>{b.becomeCta}</a></div>
+    </div>
+  </section>
+</Base>

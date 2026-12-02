@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import CategoryTile from '../components/CategoryTile.astro';
+import { categories, photos } from '../data/site';
+import { useStrings, path, l, type Locale } from '../i18n';
+import { whatsappUrl } from '../lib/helpers';
+import Icon from '../components/Icon.astro';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+const c = t.categories;
+const featured = categories.find((x) => x.featured);
+const rest = categories.filter((x) => !x.featured);
+---
+<Base locale={locale} route="categories" title={c.title} description={c.description}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{c.title}</h1>
+      <p class="lead">{c.lead}</p>
+    </div>
+  </section>
+
+  {featured && (
+    <section class="section section--frost" id={featured.id} aria-labelledby="seafood-title">
+      <div class="container seafood-feature">
+        <div class="stack-l">
+          <span class="tile__tag">{c.seafoodTag}</span>
+          <h2 id="seafood-title" class="h1">{l(featured.name, locale)}</h2>
+          <p class="lead">{l(featured.line, locale)}</p>
+          <p>{c.seafoodText}</p>
+          <div class="btn-row btn-row--stack-mobile">
+            <a class="btn btn--primary btn--lg" href={path(locale, 'contact')}>{c.seafoodCta}</a>
+            <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsapp}</a>
+          </div>
+        </div>
+        <div class="seafood-feature__photos">
+          <Photo photo={featured.photo} locale={locale} sizes="(min-width: 900px) 35vw, 66vw" />
+          <Photo photo={photos.seafoodPan} locale={locale} sizes="(min-width: 900px) 18vw, 33vw" />
+          <Photo photo={photos.seafoodPlate} locale={locale} sizes="(min-width: 900px) 18vw, 33vw" />
+        </div>
+      </div>
+    </section>
+  )}
+
+  <section class="section" aria-labelledby="all-cat-title">
+    <div class="container">
+      <h2 id="all-cat-title" class="visually-hidden">{c.title}</h2>
+      <ul class="cat-grid" role="list">
+        {rest.map((cat) => <li><CategoryTile category={cat} locale={locale} sizes="(min-width: 1000px) 33vw, (min-width: 640px) 50vw, 100vw" /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--frost section--tight">
+    <div class="container split">
+      <div class="stack">
+        <h2>{c.askTitle}</h2>
+        <p class="lead">{c.askText}</p>
+      </div>
+      <div class="btn-row btn-row--stack-mobile">
+        <a class="btn btn--reef btn--lg" href={path(locale, 'contact')}>{t.actions.quote}</a>
+        <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
+      </div>
+    </div>
+  </section>
+</Base>

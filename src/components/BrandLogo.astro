@@ -1,0 +1,14 @@
+---
+import type { Brand } from '../data/site';
+import { useStrings, type Locale } from '../i18n';
+const { brand, locale } = Astro.props as { brand: Brand; locale: Locale };
+const t = useStrings(locale);
+---
+{brand.logo ? (
+  <div class="brand-logo"><img src={brand.logo} alt={brand.name} loading="lazy" /></div>
+) : (
+  <div class="brand-logo brand-logo--placeholder">
+    <strong>{brand.name}</strong>
+    <span>{t.placeholder.logo}</span>
+  </div>
+)}

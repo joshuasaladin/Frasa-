@@ -1,0 +1,59 @@
+---
+import Icon from './Icon.astro';
+import { useStrings, path, enabledLocales, localeNames, type Locale, type RouteKey } from '../i18n';
+import { telUrl, whatsappUrl } from '../lib/helpers';
+interface Props { locale: Locale; current: RouteKey }
+const { locale, current } = Astro.props;
+const t = useStrings(locale);
+const items: RouteKey[] = ['whatWeDo', 'categories', 'brands', 'foodservice', 'retail', 'cashcarry'];
+const label = (k: RouteKey) => (t.nav as Record<string, string>)[k];
+---
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand-mark" href={path(locale, 'home')}>
+      <img src="/logo.svg" alt="Frasa International Trading, home" width="150" height="48" />
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {items.map((k) => (
+          <li><a href={path(locale, k)} aria-current={current === k ? 'page' : undefined}>{label(k)}</a></li>
+        ))}
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--primary" href={path(locale, 'contact')} aria-current={current === 'contact' ? 'page' : undefined}>{t.nav.contact}</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-panel" data-menu-open>
+        <Icon name="menu" /> {t.nav.menu}
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-panel" id="menu-panel" role="dialog" aria-modal="true" aria-label={t.nav.menu} data-menu-panel>
+  <div class="menu-panel__top">
+    <a class="brand-mark" href={path(locale, 'home')}>
+      <img src="/logo.svg" alt="Frasa International Trading, home" width="150" height="48" />
+    </a>
+    <button class="menu-toggle" style="display:inline-flex" type="button" data-menu-close>
+      <Icon name="close" /> {t.nav.close}
+    </button>
+  </div>
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href={path(locale, 'home')} aria-current={current === 'home' ? 'page' : undefined}>{t.nav.home}</a></li>
+      {items.map((k) => (
+        <li><a href={path(locale, k)} aria-current={current === k ? 'page' : undefined}>{label(k)}</a></li>
+      ))}
+      <li><a href={path(locale, 'contact')} aria-current={current === 'contact' ? 'page' : undefined}>{t.nav.contact}</a></li>
+    </ul>
+  </nav>
+  {enabledLocales.length > 1 && (
+    <ul class="footer-list" aria-label={t.nav.language} style="margin-top:1.5rem">
+      {enabledLocales.map((lc) => <li><a href={path(lc, current)} lang={lc}>{localeNames[lc]}</a></li>)}
+    </ul>
+  )}
+  <div class="menu-panel__actions">
+    <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
+    <a class="btn btn--ghost-light btn--lg" href={telUrl()}><Icon name="phone" /> {t.actions.callUs}</a>
+  </div>
+</div>

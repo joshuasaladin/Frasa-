@@ -1,1 +1,238 @@
-# Frasa-
+# Frasa International Trading website
+
+The marketing website for Frasa International Trading, a food distributor in Aruba.
+It is a static site: no store, no login and no backend. Every page leads visitors
+to call, WhatsApp, email or send a form.
+
+- **Built with:** [Astro](https://astro.build), which outputs plain HTML and CSS
+  with a little JavaScript (menu, form and scroll reveal).
+- **Hosted on:** Render, as a free static site (see [Deploy](#deploy-on-render)).
+- **Design system:** [`DESIGN.md`](DESIGN.md) covers colors, type, layout,
+  components and the reasoning behind them.
+
+## Pages
+
+| URL | Page |
+|-----|------|
+| `/` | Home: hero, audience panels, brand strip, product mosaic |
+| `/what-we-do/` | Story, the US → Aruba route, strengths |
+| `/categories/` | Product categories, with seafood featured |
+| `/brands/` | Del Caribe / Frasa private label and the brand logo wall |
+| `/restaurants-hotels/` | Foodservice page with a quote / account form |
+| `/supermarkets/` | Retail page with its own form |
+| `/cash-and-carry/` | Address, hours, map placeholder, "what you'll find" gallery |
+| `/contact/` | Phone, WhatsApp, email, address, form |
+
+On phones, a fixed **Call / WhatsApp** bar is always visible at the bottom of the screen.
+
+---
+
+## Run it on your computer
+
+You need [Node.js](https://nodejs.org) 20 or newer.
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Then open http://localhost:4321. Changes appear as soon as you save a file.
+
+To build the finished site into the `dist/` folder and preview it:
+
+```bash
+npm run build
+```
+
+```bash
+npm run preview
+```
+
+---
+
+## Edit the content
+
+You only need two files for day-to-day changes.
+
+### 1. Business facts: `src/data/site.ts`
+
+| What | Where in the file |
+|------|-------------------|
+| Phone, WhatsApp, email, address, map link | `business` |
+| Social media links | `business.social` (empty links are hidden) |
+| Cash & Carry opening hours | `hours` |
+| Brands we represent | `brands` |
+| Del Caribe / Frasa private label | `privateLabel` |
+| Product categories (name, one line, photo) | `categories` |
+| Other photos (hero, audience pages) | `photos` |
+| Cash & Carry gallery | `cashCarryGallery` |
+| Form delivery | `forms` (see [Forms](#forms)) |
+| Placeholder photo tags on/off | `settings.markPlaceholderPhotos` |
+
+Every value that still needs Frasa's real information is marked `// PLACEHOLDER`.
+Search the file for that word to find them all.
+
+**Adding a brand logo:** put the file (SVG or PNG, ideally with a transparent
+background) in `public/brands/`, then set the brand's logo path:
+
+```ts
+{ name: 'Acme Foods', logo: '/brands/acme.svg' },
+```
+
+Brands without a logo show a dashed "Logo placeholder" box.
+
+**Changing categories:** edit, add or remove entries in `categories`. The one
+with `featured: true` (Seafood) gets the large tile and its own section on the
+Products page. `audiences` controls which audience pages show the category.
+
+### 2. Page text: `src/i18n/en.ts`
+
+All headlines, paragraphs, button labels and form labels are in this one file,
+grouped by page. Change the text between the quotes and keep everything else
+the same.
+
+### Logo and colors
+
+- **Logo:** replace `public/logo.svg` (shown on dark backgrounds, so use the
+  light version) and `public/favicon.svg`. Both are placeholders now.
+- **Colors:** change the color variables at the top of `src/styles/global.css`
+  (`--reef`, `--lagoon`, `--frost`, `--sun`, `--ink`). DESIGN.md explains what
+  each one is for and which contrast rules to keep.
+
+---
+
+## Replacing photos
+
+All photos are currently Unsplash stock placeholders. Each one has
+`placeholder: true` in `src/data/site.ts` and shows a small "Placeholder photo"
+tag on the site, so you can see which ones still need replacing.
+
+To use your own photo:
+
+1. Save it as a JPG or WebP, about 2000px wide, in `public/images/`,
+   for example `public/images/warehouse.jpg`.
+2. In `src/data/site.ts`, change the `src` to `'/images/warehouse.jpg'`,
+   update the `alt` text so it describes the photo, and remove `placeholder: true`.
+
+When every photo is replaced, set `settings.markPlaceholderPhotos` to `false`.
+
+| Photo | Used on | Replace with |
+|-------|---------|--------------|
+| `photos.hero` (seafood on ice) | Home hero, social share image | Your best product shot, landscape |
+| `categories[*].photo` | Home mosaic, Products, audience pages | One photo per category |
+| `photos.foodservice` (chef) | Home, Restaurants & hotels | A customer kitchen or your foodservice products |
+| `photos.retail` (supermarket aisle) | Home, Supermarkets | Your products on a customer's shelf |
+| `photos.cashcarry` (produce shelves) | Home, Cash & Carry | The inside of your Cash & Carry |
+| `photos.story` (salmon) | What we do | Your warehouse, team or a container |
+| `photos.seafoodPan`, `photos.seafoodPlate` | Products (seafood section) | Your seafood range |
+| `privateLabel.photo` (pasta) | Brands, Supermarkets | Del Caribe / Frasa products |
+| `cashCarryGallery` (6 photos) | Cash & Carry | Aisles and products in the store |
+
+---
+
+## Forms
+
+The forms work without a backend. There are two modes, set in `src/data/site.ts`
+under `forms`.
+
+**1. Email (the current default).** With `forms.endpoint` empty, pressing
+"Send" opens the visitor's own email app with a message to `business.email`
+(or `forms.to`), already filled in with their details. The visitor then presses
+send. This needs no setup but relies on the visitor having an email app.
+
+**2. Formspree (recommended once you are ready).** The message goes straight
+to your inbox and the visitor sees a "Thank you" message on the page.
+
+1. Create a free account at https://formspree.io and add a form.
+2. Copy its endpoint, which looks like `https://formspree.io/f/abcdwxyz`.
+3. Paste it into `forms.endpoint` and redeploy.
+
+Any similar service that accepts a JSON `POST` (Getform, Basin, a Make or Zapier
+webhook) works the same way. Each submission includes the form name in
+`_subject`, so you can tell which page it came from. A hidden `_gotcha` field
+catches simple spam bots.
+
+---
+
+## Adding Papiamento, Spanish or Dutch
+
+The site is ready for more languages. English is at `/`; other languages build
+under `/pap/`, `/es/` and `/nl/`.
+
+1. Copy `src/i18n/en.ts` to `src/i18n/pap.ts` (or `es.ts`, `nl.ts`) and translate
+   the text in quotes. Keep the keys (the words before the colons) the same.
+2. In `src/i18n/index.ts`, import the file, add it to `dictionaries`, and add the
+   code to `enabledLocales`, for example `['en', 'pap']`.
+3. Optional: translate category names and photo captions in `src/data/site.ts`
+   by adding the language next to English, for example
+   `name: { en: 'Seafood', es: 'Mariscos' }`.
+
+A language switcher appears in the menu and footer once more than one language
+is enabled, and `hreflang` tags are added for search engines.
+
+---
+
+## Deploy on Render
+
+The repository includes `render.yaml`, so Render knows how to build the site.
+
+- **Build command:** `npm ci && npm run build`
+- **Publish directory:** `dist`
+- **Node version:** 22 (from `.node-version`)
+
+### First-time setup (dashboard)
+
+1. In the Render dashboard, choose **New → Static Site** and connect this GitHub repository.
+2. Choose the branch to deploy.
+3. Set **Build Command** to `npm ci && npm run build` and **Publish Directory** to `dist`.
+4. Click **Create Static Site**. Every push to that branch redeploys automatically.
+
+Or choose **New → Blueprint** and point it at this repository to use `render.yaml`.
+
+### Custom domain
+
+In the Render service go to **Settings → Custom Domains**, add your domain
+(for example `www.frasa.aw`) and follow the DNS instructions. Then update the
+site address in three places so search engines and share links use it:
+
+- `business.url` in `src/data/site.ts`
+- `site` in `astro.config.mjs`
+- the `Sitemap:` line in `public/robots.txt`
+
+### Other hosts
+
+The `dist/` folder is plain static files, so it also works on Netlify,
+Cloudflare Pages, GitHub Pages or any web server, using the same build command.
+
+---
+
+## SEO and accessibility built in
+
+- A unique title and description on every page, a canonical URL, and Open Graph
+  and Twitter tags.
+- `WholesaleStore` (a schema.org LocalBusiness type) structured data with the
+  address, geo coordinates and opening hours for Aruba.
+- `sitemap-index.xml` and `robots.txt`.
+- Semantic HTML, one `h1` per page, a skip link, visible keyboard focus, a
+  keyboard-friendly menu (Esc closes it, focus stays inside), form labels and
+  error messages, alt text on every photo, WCAG AA contrast, and full support
+  for `prefers-reduced-motion`.
+
+## Project structure
+
+```
+DESIGN.md              Design system (start here for visual changes)
+render.yaml            Render deploy settings
+public/                Logo, favicon, robots.txt, your photos and brand logos
+src/data/site.ts       Business facts, brands, categories, hours, photos
+src/i18n/en.ts         All English text
+src/i18n/index.ts      Language setup and page URLs
+src/styles/global.css  Design tokens and all styles
+src/layouts/Base.astro Page shell: SEO tags, header, footer, mobile bar
+src/components/        Header, footer, forms, tiles, logos…
+src/views/             One file per page layout
+src/pages/[...slug].astro  Generates every page in every language
+```

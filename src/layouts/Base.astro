@@ -1,0 +1,125 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import ActionBar from '../components/ActionBar.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { business, photos } from '../data/site';
+import { useStrings, htmlLang, path, enabledLocales, defaultLocale, type Locale, type RouteKey } from '../i18n';
+import { imgUrl, localBusinessSchema } from '../lib/helpers';
+
+interface Props {
+  locale: Locale;
+  route: RouteKey;
+  title: string;
+  description: string;
+  ogImage?: string;
+  /** Hide the closing call-to-action band (the contact page uses its own) */
+  hideCta?: boolean;
+}
+const { locale, route, title, description, ogImage, hideCta = false } = Astro.props;
+const t = useStrings(locale);
+const fullTitle = route === 'home' ? `${t.meta.siteTitle} | ${title}` : `${title} | ${t.meta.siteTitle}`;
+const canonical = new URL(path(locale, route), business.url).href;
+const image = ogImage ?? imgUrl(photos.hero.src, 1200, 630);
+const schema = localBusinessSchema(t.meta.defaultDescription, image);
+---
+<!doctype html>
+<html lang={htmlLang[locale]}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {enabledLocales.length > 1 && enabledLocales.map((lc) => (
+      <link rel="alternate" hreflang={htmlLang[lc]} href={new URL(path(lc, route), business.url).href} />
+    ))}
+    {enabledLocales.length > 1 && <link rel="alternate" hreflang="x-default" href={new URL(path(defaultLocale, route), business.url).href} />}
+    <meta name="theme-color" content="#0b3d4c" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={business.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={image} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image} />
+    <meta name="geo.region" content="AW" />
+    <meta name="geo.placename" content={business.address.city} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap" />
+
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t.nav.skip}</a>
+    <Header locale={locale} current={route} />
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    {!hideCta && <CtaBand locale={locale} />}
+    <Footer locale={locale} current={route} />
+    <ActionBar locale={locale} />
+
+    <script>
+      // Sticky header: add a hairline once the page scrolls
+      const header = document.querySelector('[data-header]');
+      const onScroll = () => header?.classList.toggle('is-scrolled', window.scrollY > 8);
+      onScroll();
+      window.addEventListener('scroll', onScroll, { passive: true });
+
+      // Mobile menu: open, close, Esc, focus trap
+      const panel = document.querySelector<HTMLElement>('[data-menu-panel]');
+      const openBtn = document.querySelector<HTMLButtonElement>('[data-menu-open]');
+      const closeBtn = document.querySelector<HTMLButtonElement>('[data-menu-close]');
+      const focusables = () =>
+        Array.from(panel?.querySelectorAll<HTMLElement>('a[href], button') ?? []).filter((el) => el.offsetParent !== null);
+      function setOpen(open: boolean) {
+        if (!panel || !openBtn) return;
+        panel.classList.toggle('is-open', open);
+        openBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+        if (open) closeBtn?.focus();
+        else openBtn.focus();
+      }
+      openBtn?.addEventListener('click', () => setOpen(true));
+      closeBtn?.addEventListener('click', () => setOpen(false));
+      panel?.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') setOpen(false);
+        if (e.key === 'Tab') {
+          const els = focusables();
+          const first = els[0], last = els[els.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      });
+      window.matchMedia('(min-width: 1140px)').addEventListener('change', (e) => {
+        if (e.matches && panel?.classList.contains('is-open')) setOpen(false);
+      });
+
+      // Scroll reveal (category mosaic and route only)
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } });
+        }, { rootMargin: '0px 0px -10% 0px', threshold: 0.05 });
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-in'));
+      }
+    </script>
+  </body>
+</html>

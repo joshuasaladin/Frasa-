@@ -1,0 +1,96 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import Icon from '../components/Icon.astro';
+import BrandLogo from '../components/BrandLogo.astro';
+import CategoryTile from '../components/CategoryTile.astro';
+import { brands, categories, photos } from '../data/site';
+import { useStrings, path, type Locale } from '../i18n';
+import { whatsappUrl } from '../lib/helpers';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+const h = t.home;
+const audiences = [
+  { key: 'foodservice', photo: photos.foodservice },
+  { key: 'retail', photo: photos.retail },
+  { key: 'cashcarry', photo: photos.cashcarry },
+] as const;
+const ordered = [...categories].sort((a, b) => Number(!!b.featured) - Number(!!a.featured));
+---
+<Base locale={locale} route="home" title={h.title} description={h.description}>
+  <section class="hero" aria-labelledby="hero-title">
+    <Photo photo={photos.hero} locale={locale} class="hero__photo" eager sizes="100vw" />
+    <div class="container hero__content">
+      <h1 id="hero-title">{h.heroLines.map((line) => <span class="line">{line}</span>)}</h1>
+      <p class="hero__text">{h.heroText}</p>
+      <div class="btn-row btn-row--stack-mobile">
+        <a class="btn btn--primary btn--lg" href={path(locale, 'contact')}>{t.actions.quote}</a>
+        <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
+      </div>
+      <div class="hero__route-wrap">
+        <div class="hero__route" aria-hidden="true">
+          <span class="route-port">Miami</span><span class="route-sea"></span><span class="route-port">Aruba</span>
+        </div>
+        <span class="hero__route-label">{h.heroRoute}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="audiences-title">
+    <div class="container">
+      <div class="section-head"><h2 id="audiences-title">{h.audiencesTitle}</h2></div>
+      <ul class="audiences" role="list">
+        {audiences.map((a) => (
+          <li style="display:flex">
+            <a class="audience" href={path(locale, a.key)} style="flex:1">
+              <Photo photo={a.photo} locale={locale} sizes="(min-width: 768px) 33vw, 100vw" decorative />
+              <div class="audience__body">
+                <h3>{h.audiences[a.key].title}</h3>
+                <p>{h.audiences[a.key].text}</p>
+                <span class="audience__more">{a.key === 'cashcarry' ? t.actions.visit : t.actions.learnMore}</span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--frost section--tight" aria-labelledby="brands-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <h2 id="brands-title" class="h3" style="font-size:var(--step-2)">{h.brandsTitle}</h2>
+        <a href={path(locale, 'brands')}>{t.actions.seeBrands}</a>
+      </div>
+      <ul class="brand-strip" role="list">
+        {brands.slice(0, 6).map((b) => <li><BrandLogo brand={b} locale={locale} /></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="cat-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div class="stack">
+          <h2 id="cat-title">{h.categoriesTitle}</h2>
+          <p class="lead">{h.categoriesText}</p>
+        </div>
+        <a class="btn btn--ghost-dark" href={path(locale, 'categories')}>{t.actions.seeProducts}</a>
+      </div>
+      <ul class="mosaic" role="list" data-reveal>
+        {ordered.map((c) => (
+          <li class:list={{ 'is-featured': c.featured }}>
+            <CategoryTile category={c} locale={locale} featured={c.featured} href={path(locale, 'categories', c.id)} />
+          </li>
+        ))}
+          <li class="is-ask">
+            <a class="ask-tile" href={path(locale, 'contact')}>
+              <h3>{t.categories.askTileTitle}</h3>
+              <p>{t.categories.askTileText}</p>
+              <span class="audience__more">{t.categories.askTileCta}</span>
+            </a>
+          </li>
+      </ul>
+    </div>
+  </section>
+</Base>

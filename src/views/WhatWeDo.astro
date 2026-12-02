@@ -1,0 +1,50 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import { photos } from '../data/site';
+import { useStrings, path, type Locale } from '../i18n';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+const w = t.whatWeDo;
+---
+<Base locale={locale} route="whatWeDo" title={w.title} description={w.description}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{w.title}</h1>
+      <p class="lead">{w.lead}</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split">
+      <div class="stack-l">
+        <h2 class="big-quote">{w.storyHeading}</h2>
+        {w.story.map((p) => <p>{p}</p>)}
+      </div>
+      <Photo photo={photos.story} locale={locale} sizes="(min-width: 900px) 50vw, 100vw" />
+    </div>
+  </section>
+
+  <section class="section section--reef on-dark" aria-labelledby="route-title">
+    <div class="container">
+      <div class="section-head"><h2 id="route-title">{w.routeTitle}</h2></div>
+      <ol class="route" data-reveal>
+        {w.route.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="strengths-title">
+    <div class="container">
+      <div class="section-head"><h2 id="strengths-title">{w.strengthsTitle}</h2></div>
+      <ul class="feature-list" role="list">
+        {w.strengths.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}
+      </ul>
+      <div class="btn-row" style="margin-top:var(--space-xl)">
+        <a class="btn btn--reef btn--lg" href={path(locale, 'foodservice')}>{t.nav.foodservice}</a>
+        <a class="btn btn--reef btn--lg" href={path(locale, 'retail')}>{t.nav.retail}</a>
+        <a class="btn btn--ghost-dark btn--lg" href={path(locale, 'cashcarry')}>{t.nav.cashcarry}</a>
+      </div>
+    </div>
+  </section>
+</Base>

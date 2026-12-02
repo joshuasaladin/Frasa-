@@ -1,0 +1,87 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import Icon from '../components/Icon.astro';
+import CategoryTile from '../components/CategoryTile.astro';
+import PrivateLabel from '../components/PrivateLabel.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { categories, photos, business } from '../data/site';
+import { useStrings, path, type Locale } from '../i18n';
+import { whatsappUrl, telUrl, mailUrl } from '../lib/helpers';
+interface Props { locale: Locale; kind: 'foodservice' | 'retail' }
+const { locale, kind } = Astro.props;
+const t = useStrings(locale);
+const a = t[kind];
+const heroPhoto = kind === 'foodservice' ? photos.foodservice : photos.retail;
+const cats = categories.filter((c) => c.audiences.includes(kind));
+---
+<Base locale={locale} route={kind} title={a.title} description={a.description}>
+  <section class="page-hero page-hero--split">
+    <div class="container">
+      <div>
+        <h1>{a.heroTitle}</h1>
+        <p class="lead">{a.heroText}</p>
+        <div class="btn-row btn-row--stack-mobile">
+          <a class="btn btn--primary btn--lg" href="#quote">{a.heroCta}</a>
+          <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
+        </div>
+      </div>
+      <Photo photo={heroPhoto} locale={locale} eager sizes="(min-width: 900px) 45vw, 100vw" />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="help-title">
+    <div class="container">
+      <div class="section-head"><h2 id="help-title">{a.helpTitle}</h2></div>
+      <ul class="feature-list feature-list--3" role="list">
+        {a.help.map((s) => <li><h3>{s.title}</h3><p>{s.text}</p></li>)}
+      </ul>
+    </div>
+  </section>
+
+  {kind === 'retail' && (
+    <section class="section section--tight" style="padding-top:0">
+      <div class="container">
+        <PrivateLabel locale={locale} title={t.retail.privateLabelTitle} paragraphs={[t.retail.privateLabelText]} ctaLabel={t.actions.quote} ctaHref="#quote" />
+      </div>
+    </section>
+  )}
+
+  <section class="section section--frost" aria-labelledby="cats-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <h2 id="cats-title">{a.categoriesTitle}</h2>
+        <a class="btn btn--ghost-dark" href={path(locale, 'categories')}>{t.actions.seeProducts}</a>
+      </div>
+      <ul class="mosaic" role="list" data-reveal>
+        {cats.map((c) => (
+          <li class:list={{ 'is-featured': c.featured }}>
+            <CategoryTile category={c} locale={locale} featured={c.featured} href={path(locale, 'categories', c.id)} />
+          </li>
+        ))}
+          <li class="is-ask">
+            <a class="ask-tile" href={path(locale, 'contact')}>
+              <h3>{t.categories.askTileTitle}</h3>
+              <p>{t.categories.askTileText}</p>
+              <span class="audience__more">{t.categories.askTileCta}</span>
+            </a>
+          </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="quote" aria-labelledby="quote-title">
+    <div class="container form-section">
+      <div class="contact-aside">
+        <h2 id="quote-title">{a.formTitle}</h2>
+        <p class="lead">{a.formText}</p>
+        <ul class="footer-list" style="gap:.75rem">
+          <li><a href={telUrl()}>{t.contact.phoneLabel}: {business.phone.display}</a></li>
+          <li><a href={mailUrl()}>{t.contact.emailLabel}: {business.email}</a></li>
+        </ul>
+        <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
+      </div>
+      <QuoteForm locale={locale} kind={kind} id={`form-${kind}`} />
+    </div>
+  </section>
+</Base>

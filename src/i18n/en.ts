@@ -1,0 +1,291 @@
+/**
+ * ============================================================================
+ *  ALL ENGLISH TEXT ON THE WEBSITE
+ * ============================================================================
+ *  Edit any headline, paragraph or button label here. To translate, copy this
+ *  file (e.g. to es.ts), keep the structure and keys, and change only the
+ *  text in quotes. See src/i18n/index.ts.
+ *
+ *  Business facts (phone, hours, brands, categories) are in src/data/site.ts.
+ * ============================================================================
+ */
+
+const en = {
+  meta: {
+    siteTitle: 'Frasa International Trading',
+    defaultDescription:
+      'Frasa International Trading is a food distributor in Aruba. Frozen and dry foods for restaurants, hotels and supermarkets, with weekly container shipments from Miami and a Cash & Carry open to everyone.',
+  },
+
+  nav: {
+    skip: 'Skip to content',
+    menu: 'Menu',
+    close: 'Close menu',
+    home: 'Home',
+    whatWeDo: 'What we do',
+    categories: 'Products',
+    brands: 'Brands',
+    foodservice: 'Restaurants & hotels',
+    retail: 'Supermarkets',
+    cashcarry: 'Cash & Carry',
+    contact: 'Contact us',
+    language: 'Language',
+  },
+
+  actions: {
+    call: 'Call',
+    callUs: 'Call us',
+    whatsapp: 'WhatsApp',
+    whatsappLong: 'Chat on WhatsApp',
+    email: 'Email us',
+    quote: 'Request a quote',
+    openAccount: 'Open an account',
+    directions: 'Get directions',
+    seeProducts: 'See our products',
+    seeBrands: 'See all brands',
+    learnMore: 'How we work',
+    visit: 'Plan your visit',
+    whatsappMessage: 'Hello Frasa, I would like more information.',
+  },
+
+  home: {
+    title: "Aruba's partner for frozen and dry foods",
+    description:
+      'Frozen and dry foods for restaurants, hotels, supermarkets and walk-in customers in Aruba. A new container from Miami every week.',
+    heroLines: ["Aruba's partner", 'for frozen and', 'dry foods'],
+    heroText:
+      'Restaurants, hotels, supermarkets and walk-in customers across the island count on Frasa for steady supply at fair prices.',
+    heroRoute: 'A new container from Miami every week',
+    audiencesTitle: 'Who we work with',
+    audiences: {
+      foodservice: {
+        title: 'Restaurants and hotels',
+        text: 'Foodservice packs, consistent quality and deliveries you can plan a menu around.',
+      },
+      retail: {
+        title: 'Supermarkets and retailers',
+        text: 'A wide range at competitive prices, plus our own Del Caribe / Frasa label.',
+      },
+      cashcarry: {
+        title: 'Cash & Carry',
+        text: 'Small business or big family? Walk in and buy at wholesale prices.',
+      },
+    },
+    brandsTitle: 'Brands we bring to Aruba',
+    categoriesTitle: 'What we sell',
+    categoriesText: 'Frozen and dry, for the kitchen and the shelf.',
+  },
+
+  whatWeDo: {
+    title: 'What we do',
+    description:
+      'Frasa imports frozen and dry foods from the US and delivers them to kitchens and shops across Aruba, with a container from Miami every week.',
+    lead: 'We bring the food. You run the kitchen, the store or the shop.',
+    storyHeading: 'Frozen and dry food, from the US to Aruba, every week.',
+    story: [
+      'Frasa International Trading buys frozen and dry foods from trusted US suppliers, consolidates them in Miami and ships them to Aruba every week.',
+      'Our warehouse in Aruba keeps frozen goods frozen and dry goods dry until they reach your door, your loading dock or our Cash & Carry.',
+      'We are a small, hands-on team. When you call, you speak to someone who knows the stock, the schedule and your account.',
+    ],
+    routeTitle: 'From the US to your door',
+    route: [
+      { title: 'US suppliers', text: 'We buy from producers and brands we know and trust.' },
+      { title: 'Miami', text: 'Orders are consolidated and checked at our partner warehouse.' },
+      { title: 'Weekly container', text: 'Frozen and dry containers sail to Aruba every week.' },
+      { title: 'Oranjestad warehouse', text: 'Cleared, sorted and stored at the right temperature.' },
+      { title: 'Your kitchen or shelf', text: 'Delivered to you, or picked up at our Cash & Carry.' },
+    ],
+    strengthsTitle: 'Why buyers choose Frasa',
+    strengths: [
+      { title: 'Weekly shipments', text: 'A container from Miami every week means fresher stock and fewer gaps on your shelves.' },
+      { title: 'Frozen and dry under one roof', text: 'One supplier and one invoice for both your freezer and your dry store.' },
+      { title: 'Foodservice and retail formats', text: 'Bulk cases for kitchens and consumer packs for shelves, often of the same product.' },
+      { title: 'Our own label', text: 'Del Caribe / Frasa gives retailers a reliable, well-priced alternative to the big names.' },
+    ],
+  },
+
+  categories: {
+    title: 'Our products',
+    description:
+      'Seafood, meat and poultry, dairy and eggs, frozen vegetables, dry goods, beverages and bakery products, distributed across Aruba by Frasa.',
+    lead: 'Frozen and dry foods for kitchens, shelves and family freezers. Ask us about any product you can\'t find here.',
+    seafoodTag: 'Growing range',
+    seafoodTitle: 'Seafood is growing at Frasa',
+    seafoodText:
+      'We are adding new seafood lines every month: shrimp in every size, fish fillets, shellfish and more. Tell us what your menu or your customers need.',
+    seafoodCta: 'Ask about seafood',
+    askTitle: "Looking for something specific?",
+    askTileTitle: 'Need something else?',
+    askTileText: 'We carry far more than we can show. Send us your list.',
+    askTileCta: 'Ask us',
+    askText: 'We carry far more than we can show here. Send us your list and we will tell you what we have.',
+  },
+
+  brands: {
+    title: 'Brands we represent',
+    description: 'The brands Frasa International Trading imports and distributes in Aruba, including our own private label, Del Caribe / Frasa.',
+    lead: 'We import and distribute trusted brands from the US, and we make our own.',
+    placeholderNote: 'Logo coming soon',
+    privateLabelTitle: 'Del Caribe / Frasa, our own label',
+    privateLabelText: [
+      'Del Caribe / Frasa is our private label: everyday essentials at a price that leaves room for your margin.',
+      'We choose every product ourselves and ship it with the rest of our weekly containers, so it is always in stock.',
+    ],
+    privateLabelCta: 'Stock Del Caribe / Frasa',
+    wallTitle: 'Brands we import',
+    becomeTitle: 'Are you a brand looking for distribution in Aruba?',
+    becomeText: 'We are always open to new partners with good products. Tell us about yours.',
+    becomeCta: 'Talk to us',
+  },
+
+  foodservice: {
+    title: 'For restaurants and hotels',
+    description:
+      'Reliable supply of frozen and dry foods for restaurants, hotels and caterers in Aruba. Foodservice formats, consistent quality and weekly shipments from Miami.',
+    heroTitle: 'Supply you can plan a menu around',
+    heroCta: 'Request a quote',
+    heroText:
+      'Restaurants, hotels and caterers in Aruba use Frasa for frozen and dry goods in foodservice formats, with consistent quality and weekly shipments.',
+    helpTitle: 'How we help your kitchen',
+    help: [
+      { title: 'Reliable supply', text: 'A container arrives every week, so the items on your menu stay on your menu.' },
+      { title: 'Consistent quality', text: 'The same spec, from the same suppliers, every time you order.' },
+      { title: 'Foodservice formats', text: 'Bulk cases and catering packs that suit a busy kitchen and reduce waste.' },
+      { title: 'Frozen and dry together', text: 'One order covers seafood, meat, fries, flour, oils and more.' },
+      { title: 'Seafood for your menu', text: 'A growing range of shrimp, fish and shellfish for every price point.' },
+      { title: 'A person who knows you', text: 'A direct contact for orders, questions and special requests.' },
+    ],
+    categoriesTitle: 'What kitchens order from us',
+    formTitle: 'Request a quote or open an account',
+    formText: 'Tell us about your business and what you need. We will reply within one working day.',
+  },
+
+  retail: {
+    title: 'For supermarkets and retailers',
+    description:
+      'Wholesale frozen and dry foods for supermarkets and retailers in Aruba. A wide range, competitive pricing and the Del Caribe / Frasa private label.',
+    heroTitle: 'Fill your shelves, protect your margin',
+    heroCta: 'Request a price list',
+    heroText:
+      'Supermarkets and retailers across Aruba stock a wide range of frozen and dry foods from Frasa at competitive prices, including our own Del Caribe / Frasa label.',
+    helpTitle: 'How we help your store',
+    help: [
+      { title: 'A wide range', text: 'Frozen, chilled and dry products from brands your customers know.' },
+      { title: 'Competitive pricing', text: 'We buy direct and ship in full containers, and we pass the savings on to you.' },
+      { title: 'Our private label', text: 'Del Caribe / Frasa: quality essentials with a healthy margin for you.' },
+      { title: 'Weekly restocking', text: 'New stock every week means fewer empty shelves and less over-ordering.' },
+      { title: 'Retail-ready packs', text: 'Consumer pack sizes that go straight from the case to the shelf.' },
+      { title: 'New products', text: 'We tell you about new lines first, starting with our growing seafood range.' },
+    ],
+    privateLabelTitle: 'Stock Del Caribe / Frasa',
+    privateLabelText: 'Our own label gives your shoppers a trusted, well-priced choice, and gives you a better margin.',
+    categoriesTitle: 'What retailers stock from us',
+    formTitle: 'Request a price list or open an account',
+    formText: 'Tell us about your store and the categories you are interested in. We will reply within one working day.',
+  },
+
+  cashcarry: {
+    title: 'Cash & Carry',
+    description:
+      'Frasa Cash & Carry in Aruba is open to everyone. Walk in and buy frozen and dry foods at wholesale prices: seafood, meat, dairy, dry goods and drinks.',
+    heroTitle: 'Walk in. Buy wholesale.',
+    heroText:
+      'Our Cash & Carry is open to everyone: small businesses, food trucks, snacks, families and anyone planning a party. No account needed.',
+    whatTitle: 'What is a Cash & Carry?',
+    whatText: [
+      'It is a warehouse store. You walk in, choose your products, pay at the till and take them with you.',
+      'You get wholesale prices without opening an account or placing a delivery order. Buy a single case or fill your car.',
+    ],
+    visitTitle: 'Visit us',
+    addressLabel: 'Address',
+    hoursLabel: 'Opening hours',
+    closed: 'Closed',
+    mapPlaceholder: 'Map coming soon',
+    findTitle: "What you'll find",
+    findText: 'The same products we supply to hotels and supermarkets, in sizes that work for you.',
+    tipsTitle: 'Good to know',
+    tips: [
+      { title: 'Everyone is welcome', text: 'No membership card and no business license needed.' },
+      { title: 'Bring a cooler', text: 'For frozen products on hot days, a cooler bag keeps everything frozen on the way home.' },
+      { title: 'Large order?', text: 'Send us a WhatsApp message ahead of time and we will have it ready.' },
+    ],
+  },
+
+  contact: {
+    title: 'Contact us',
+    description:
+      'Contact Frasa International Trading in Aruba by phone, WhatsApp or email, or send us a message. Quotes, new accounts and Cash & Carry questions.',
+    lead: 'Questions, quotes or a new account: we are happy to help.',
+    fastestTitle: 'The fastest way to reach us',
+    phoneLabel: 'Phone',
+    whatsappLabel: 'WhatsApp',
+    emailLabel: 'Email',
+    addressLabel: 'Visit',
+    hoursLabel: 'Cash & Carry hours',
+    formTitle: 'Send us a message',
+    formText: 'We reply within one working day.',
+    socialTitle: 'Follow us',
+  },
+
+  form: {
+    name: 'Your name',
+    business: 'Business name',
+    businessOptional: 'Business name (optional)',
+    email: 'Email',
+    phone: 'Phone or WhatsApp',
+    type: 'I am a',
+    typeOptions: {
+      restaurant: 'Restaurant',
+      hotel: 'Hotel or resort',
+      caterer: 'Caterer',
+      supermarket: 'Supermarket',
+      minimarket: 'Mini market or shop',
+      other: 'Other business',
+      private: 'Private customer',
+    },
+    request: 'I would like to',
+    requestOptions: {
+      quote: 'Get a quote',
+      account: 'Open an account',
+      pricelist: 'Receive a price list',
+      question: 'Ask a question',
+    },
+    interests: 'Products I am interested in',
+    message: 'Message',
+    messagePlaceholder: 'Products, quantities, delivery days or any questions',
+    required: 'required',
+    submit: 'Send message',
+    submitQuote: 'Send request',
+    sending: 'Sending…',
+    success: 'Thank you. Your message has been sent and we will reply within one working day.',
+    mailtoOpened:
+      'Your email app should now open with your message filled in. Press send there to reach us. If nothing opened, email us directly at',
+    error: 'Your message could not be sent. Please try again, or contact us on WhatsApp.',
+    invalid: 'Please fill in the fields marked as required.',
+    privacy: 'We only use your details to reply to your message.',
+    subject: 'Website enquiry',
+  },
+
+  cta: {
+    title: "Let's talk supply",
+    text: 'Tell us what you need. We will tell you what is on the next container.',
+  },
+
+  footer: {
+    tagline: 'Frozen and dry foods for Aruba, with a container from Miami every week.',
+    contactTitle: 'Contact',
+    hoursTitle: 'Cash & Carry hours',
+    pagesTitle: 'Explore',
+    rights: 'All rights reserved.',
+  },
+
+  days: { Mo: 'Monday', Tu: 'Tuesday', We: 'Wednesday', Th: 'Thursday', Fr: 'Friday', Sa: 'Saturday', Su: 'Sunday' },
+  daysShort: { Mo: 'Mon', Tu: 'Tue', We: 'Wed', Th: 'Thu', Fr: 'Fri', Sa: 'Sat', Su: 'Sun' },
+
+  placeholder: {
+    photo: 'Placeholder photo',
+    logo: 'Logo placeholder',
+  },
+};
+
+export default en;

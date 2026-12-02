@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frasa-website.onrender.com/sitemap-index.xml

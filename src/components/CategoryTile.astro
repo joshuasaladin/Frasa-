@@ -1,0 +1,18 @@
+---
+import Photo from './Photo.astro';
+import type { Category } from '../data/site';
+import { l, useStrings, type Locale } from '../i18n';
+interface Props { category: Category; locale: Locale; href?: string; featured?: boolean; sizes?: string; headingLevel?: 'h2' | 'h3' }
+const { category: c, locale, href, featured = false, sizes = '(min-width: 900px) 25vw, 50vw', headingLevel = 'h3' } = Astro.props;
+const t = useStrings(locale);
+const Tag = href ? 'a' : 'div';
+const H = headingLevel;
+---
+<Tag class:list={['tile', { 'tile--featured': featured }]} href={href} id={href ? undefined : c.id}>
+  <Photo photo={c.photo} locale={locale} sizes={featured ? '(min-width: 900px) 50vw, 100vw' : sizes} decorative />
+  <div class="tile__body">
+    {featured && <span class="tile__tag">{t.categories.seafoodTag}</span>}
+    <H>{l(c.name, locale)}</H>
+    <p>{l(c.line, locale)}</p>
+  </div>
+</Tag>

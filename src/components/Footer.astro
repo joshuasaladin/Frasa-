@@ -1,0 +1,60 @@
+---
+import Icon from './Icon.astro';
+import { business } from '../data/site';
+import { useStrings, path, enabledLocales, localeNames, type Locale, type RouteKey } from '../i18n';
+import { telUrl, whatsappUrl, mailUrl, hoursRows, fullAddress, mapsUrl } from '../lib/helpers';
+const { locale, current } = Astro.props as { locale: Locale; current: RouteKey };
+const t = useStrings(locale);
+const pages: RouteKey[] = ['whatWeDo', 'categories', 'brands', 'foodservice', 'retail', 'cashcarry', 'contact'];
+const socials = (Object.entries(business.social) as [('facebook' | 'instagram' | 'linkedin'), string][]).filter(([, url]) => url);
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/logo.svg" alt="Frasa International Trading" width="150" height="48" loading="lazy" />
+        <p>{t.footer.tagline}</p>
+        {socials.length > 0 && (
+          <ul class="socials" aria-label={t.contact.socialTitle}>
+            {socials.map(([name, url]) => (
+              <li><a href={url} rel="noopener" target="_blank"><Icon name={name} /><span class="visually-hidden">{name}</span></a></li>
+            ))}
+          </ul>
+        )}
+      </div>
+      <div>
+        <h2>{t.footer.contactTitle}</h2>
+        <ul class="footer-list">
+          <li><a href={telUrl()}>{business.phone.display}</a></li>
+          <li><a href={whatsappUrl()}>{t.actions.whatsapp} {business.whatsapp.display}</a></li>
+          <li><a href={mailUrl()}>{business.email}</a></li>
+          <li><a href={mapsUrl()} rel="noopener" target="_blank">{fullAddress()}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{t.footer.hoursTitle}</h2>
+        <table class="footer-hours">
+          <caption class="visually-hidden">{t.footer.hoursTitle}</caption>
+          <tbody>
+            {hoursRows(t, t.cashcarry.closed, true).map((r) => <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <nav aria-label="Footer">
+        <h2>{t.footer.pagesTitle}</h2>
+        <ul class="footer-list">
+          {pages.map((k) => <li><a href={path(locale, k)}>{(t.nav as Record<string, string>)[k]}</a></li>)}
+        </ul>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© {year} {business.name}. {t.footer.rights}</p>
+      {enabledLocales.length > 1 && (
+        <ul class="socials" aria-label={t.nav.language} style="margin:0">
+          {enabledLocales.map((lc) => <li><a href={path(lc, current)} lang={lc} style="width:auto;padding:0 .8rem;border-radius:999px">{localeNames[lc]}</a></li>)}
+        </ul>
+      )}
+    </div>
+  </div>
+</footer>

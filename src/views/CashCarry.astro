@@ -1,0 +1,86 @@
+---
+import Base from '../layouts/Base.astro';
+import Photo from '../components/Photo.astro';
+import Icon from '../components/Icon.astro';
+import { photos, cashCarryGallery, business } from '../data/site';
+import { useStrings, l, type Locale } from '../i18n';
+import { whatsappUrl, telUrl, hoursRows, mapsUrl } from '../lib/helpers';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+const c = t.cashcarry;
+const a = business.address;
+---
+<Base locale={locale} route="cashcarry" title={c.title} description={c.description}>
+  <section class="page-hero page-hero--split">
+    <div class="container">
+      <div>
+        <h1>{c.heroTitle}</h1>
+        <p class="lead">{c.heroText}</p>
+        <div class="btn-row btn-row--stack-mobile">
+          <a class="btn btn--primary btn--lg" href={mapsUrl()} rel="noopener" target="_blank"><Icon name="pin" /> {t.actions.directions}</a>
+          <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
+        </div>
+      </div>
+      <Photo photo={photos.cashcarry} locale={locale} eager sizes="(min-width: 900px) 45vw, 100vw" />
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="visit-title">
+    <div class="container">
+      <div class="section-head"><h2 id="visit-title">{c.visitTitle}</h2></div>
+      <div class="info-grid">
+        <div class="info-block">
+          <h3>{c.addressLabel}</h3>
+          <address style="font-style:normal">
+            {business.name}<br />{a.street}<br />{a.city}, {a.country}
+          </address>
+          <p style="margin-top:var(--space-s)"><a href={telUrl()}>{business.phone.display}</a></p>
+          <p style="margin-top:var(--space-s)"><a class="btn btn--ghost-dark" href={mapsUrl()} rel="noopener" target="_blank"><Icon name="pin" /> {t.actions.directions}</a></p>
+        </div>
+        <div class="info-block">
+          <h3>{c.hoursLabel}</h3>
+          <table class="hours-table">
+            <caption class="visually-hidden">{c.hoursLabel}</caption>
+            <tbody>
+              {hoursRows(t, c.closed).map((r) => <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>)}
+            </tbody>
+          </table>
+        </div>
+        <a class="map-placeholder" href={mapsUrl()} rel="noopener" target="_blank" style="text-decoration:none">
+          <Icon name="pin" class="map-placeholder__pin" />
+          <p>{c.mapPlaceholder}</p>
+          <span class="btn btn--reef">{t.actions.directions}</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--frost" aria-labelledby="what-title">
+    <div class="container split">
+      <div class="stack">
+        <h2 id="what-title">{c.whatTitle}</h2>
+        {c.whatText.map((p) => <p>{p}</p>)}
+      </div>
+      <ul class="feature-list" role="list" style="grid-template-columns:1fr">
+        {c.tips.map((tip) => <li><h3>{tip.title}</h3><p>{tip.text}</p></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="find-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="find-title">{c.findTitle}</h2>
+        <p class="lead">{c.findText}</p>
+      </div>
+      <ul class="gallery" role="list">
+        {cashCarryGallery.map((g) => (
+          <li><figure>
+            <Photo photo={g} locale={locale} sizes="(min-width: 900px) 33vw, 50vw" />
+            <figcaption>{l(g.caption, locale)}</figcaption>
+          </figure></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,154 @@
+---
+import { forms, categories } from '../data/site';
+import { formRecipient } from '../lib/helpers';
+import { useStrings, l, type Locale } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  /** Which form this is, used in the email subject: 'foodservice' | 'retail' | 'contact' */
+  kind: 'foodservice' | 'retail' | 'contact';
+  id: string;
+}
+const { locale, kind, id } = Astro.props;
+const t = useStrings(locale);
+const f = t.form;
+const typeOptions =
+  kind === 'foodservice' ? (['restaurant', 'hotel', 'caterer', 'other'] as const)
+  : kind === 'retail' ? (['supermarket', 'minimarket', 'other'] as const)
+  : (['restaurant', 'hotel', 'caterer', 'supermarket', 'minimarket', 'other', 'private'] as const);
+const requestOptions = kind === 'retail' ? (['pricelist', 'account', 'quote', 'question'] as const) : kind === 'foodservice' ? (['quote', 'account', 'question'] as const) : (['question', 'quote', 'account', 'pricelist'] as const);
+const subject = `${f.subject}: ${kind === 'foodservice' ? t.nav.foodservice : kind === 'retail' ? t.nav.retail : t.nav.contact}`;
+---
+<form
+  class="quote-form"
+  id={id}
+  novalidate
+  data-quote-form
+  data-endpoint={forms.endpoint}
+  data-to={formRecipient()}
+  data-subject={subject}
+  data-msg-sending={f.sending}
+  data-msg-success={f.success}
+  data-msg-mailto={f.mailtoOpened}
+  data-msg-error={f.error}
+  data-msg-invalid={f.invalid}
+  action={forms.endpoint || `mailto:${formRecipient()}`}
+  method="post"
+>
+  <input type="hidden" name="_subject" value={subject} />
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px" />
+  <div class="form-row">
+    <div class="field">
+      <label for={`${id}-name`}>{f.name} <span class="req">({f.required})</span></label>
+      <input id={`${id}-name`} name="name" autocomplete="name" required />
+    </div>
+    <div class="field">
+      <label for={`${id}-business`}>{kind === 'contact' ? f.businessOptional : <>{f.business} <span class="req">({f.required})</span></>}</label>
+      <input id={`${id}-business`} name="business" autocomplete="organization" required={kind !== 'contact'} />
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="field">
+      <label for={`${id}-email`}>{f.email} <span class="req">({f.required})</span></label>
+      <input id={`${id}-email`} name="email" type="email" autocomplete="email" required />
+    </div>
+    <div class="field">
+      <label for={`${id}-phone`}>{f.phone}</label>
+      <input id={`${id}-phone`} name="phone" type="tel" autocomplete="tel" inputmode="tel" />
+    </div>
+  </div>
+  <div class="form-row">
+    <div class="field">
+      <label for={`${id}-type`}>{f.type}</label>
+      <select id={`${id}-type`} name="type">
+        {typeOptions.map((o) => <option value={f.typeOptions[o]}>{f.typeOptions[o]}</option>)}
+      </select>
+    </div>
+    <div class="field">
+      <label for={`${id}-request`}>{f.request}</label>
+      <select id={`${id}-request`} name="request">
+        {requestOptions.map((o) => <option value={f.requestOptions[o]}>{f.requestOptions[o]}</option>)}
+      </select>
+    </div>
+  </div>
+  {kind !== 'contact' && (
+    <fieldset class="field">
+      <legend>{f.interests}</legend>
+      <div class="checks">
+        {categories.map((c) => (
+          <label class="check"><input type="checkbox" name="interests" value={l(c.name, locale)} /><span>{l(c.name, locale)}</span></label>
+        ))}
+      </div>
+    </fieldset>
+  )}
+  <div class="field">
+    <label for={`${id}-message`}>{f.message}</label>
+    <textarea id={`${id}-message`} name="message" placeholder={f.messagePlaceholder}></textarea>
+  </div>
+  <div class="form-status" role="status" aria-live="polite" data-form-status></div>
+  <button class="btn btn--primary btn--lg" type="submit">{kind === 'contact' ? f.submit : f.submitQuote}</button>
+  <p class="form-note">{f.privacy}</p>
+</form>
+
+<script>
+  // Works without a backend:
+  //  - If an endpoint (e.g. Formspree) is set in src/data/site.ts, the form is POSTed there as JSON.
+  //  - Otherwise it opens the visitor's email app with the message filled in (mailto).
+  document.querySelectorAll<HTMLFormElement>('[data-quote-form]').forEach((form) => {
+    const status = form.querySelector<HTMLElement>('[data-form-status]')!;
+    const btn = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+    const d = form.dataset;
+    const setStatus = (state: string, msg: string, link?: string) => {
+      status.dataset.state = state;
+      status.textContent = msg;
+      if (link) {
+        const a = document.createElement('a');
+        a.href = `mailto:${link}`; a.textContent = link;
+        status.append(' ', a, '.');
+      }
+    };
+    const labelFor = (name: string) => {
+      const el = form.querySelector(`[name="${name}"]`);
+      const lab = el?.id ? form.querySelector(`label[for="${el.id}"]`) : null;
+      return (lab?.childNodes[0]?.textContent ?? name).trim();
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      let firstInvalid: HTMLElement | null = null;
+      form.querySelectorAll<HTMLInputElement>('[required]').forEach((el) => {
+        const ok = el.checkValidity() && el.value.trim() !== '';
+        el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+        if (!ok && !firstInvalid) firstInvalid = el;
+      });
+      if (firstInvalid) { setStatus('error', d.msgInvalid!); (firstInvalid as HTMLElement).focus(); return; }
+      if ((form.querySelector('[name=_gotcha]') as HTMLInputElement).value) return;
+
+      const fd = new FormData(form);
+      const data: Record<string, string> = {};
+      for (const [k, v] of fd.entries()) {
+        if (k === '_gotcha') continue;
+        data[k] = data[k] ? `${data[k]}, ${v}` : String(v);
+      }
+
+      if (d.endpoint) {
+        btn.disabled = true; const label = btn.textContent; btn.textContent = d.msgSending!;
+        try {
+          const res = await fetch(d.endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
+          if (!res.ok) throw new Error(String(res.status));
+          form.reset(); setStatus('success', d.msgSuccess!);
+        } catch {
+          setStatus('error', d.msgError!);
+        } finally { btn.disabled = false; btn.textContent = label; }
+        return;
+      }
+
+      const lines = Object.entries(data)
+        .filter(([k, v]) => !k.startsWith('_') && v)
+        .map(([k, v]) => (k === 'message' ? `\n${v}` : `${labelFor(k)}: ${v}`));
+      const href = `mailto:${d.to}?subject=${encodeURIComponent(d.subject!)}&body=${encodeURIComponent(lines.join('\n'))}`;
+      window.location.href = href;
+      setStatus('info', d.msgMailto!, d.to);
+    });
+  });
+</script>

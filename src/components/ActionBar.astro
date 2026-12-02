@@ -1,0 +1,11 @@
+---
+import Icon from './Icon.astro';
+import { useStrings, type Locale } from '../i18n';
+import { telUrl, whatsappUrl } from '../lib/helpers';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+---
+<div class="action-bar" role="region" aria-label="Quick contact">
+  <a class="action-bar__call" href={telUrl()}><Icon name="phone" /> {t.actions.call}</a>
+  <a class="action-bar__wa" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsapp}</a>
+</div>

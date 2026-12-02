@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { business } from '../data/site';
+import { useStrings, type Locale } from '../i18n';
+import { whatsappUrl, telUrl, mailUrl, hoursRows, mapsUrl } from '../lib/helpers';
+const { locale } = Astro.props as { locale: Locale };
+const t = useStrings(locale);
+const c = t.contact;
+const a = business.address;
+const socials = (Object.entries(business.social) as [('facebook' | 'instagram' | 'linkedin'), string][]).filter(([, url]) => url);
+---
+<Base locale={locale} route="contact" title={c.title} description={c.description} hideCta>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{c.title}</h1>
+      <p class="lead">{c.lead}</p>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="fast-title">
+    <div class="container">
+      <h2 id="fast-title" class="visually-hidden">{c.fastestTitle}</h2>
+      <ul class="contact-methods" role="list">
+        <li><a class="contact-method contact-method--wa" href={whatsappUrl(t.actions.whatsappMessage)}>
+          <Icon name="whatsapp" /><span class="contact-method__label">{c.whatsappLabel}</span><span class="contact-method__value">{business.whatsapp.display}</span>
+        </a></li>
+        <li><a class="contact-method" href={telUrl()}>
+          <Icon name="phone" /><span class="contact-method__label">{c.phoneLabel}</span><span class="contact-method__value">{business.phone.display}</span>
+        </a></li>
+        <li><a class="contact-method" href={mailUrl()}>
+          <Icon name="mail" /><span class="contact-method__label">{c.emailLabel}</span><span class="contact-method__value">{business.email}</span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section--frost" aria-labelledby="form-title">
+    <div class="container form-section">
+      <div class="contact-aside">
+        <h2 id="form-title">{c.formTitle}</h2>
+        <p class="lead">{c.formText}</p>
+        <div>
+          <h3>{c.addressLabel}</h3>
+          <address style="font-style:normal">{business.name}<br />{a.street}<br />{a.city}, {a.country}</address>
+          <p style="margin-top:.5rem"><a href={mapsUrl()} rel="noopener" target="_blank">{t.actions.directions}</a></p>
+        </div>
+        <div>
+          <h3>{c.hoursLabel}</h3>
+          <table class="hours-table">
+            <caption class="visually-hidden">{c.hoursLabel}</caption>
+            <tbody>{hoursRows(t, t.cashcarry.closed).map((r) => <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>)}</tbody>
+          </table>
+        </div>
+        {socials.length > 0 && (
+          <div>
+            <h3>{c.socialTitle}</h3>
+            <ul class="footer-list">{socials.map(([n, u]) => <li><a href={u} rel="noopener" target="_blank">{n.charAt(0).toUpperCase() + n.slice(1)}</a></li>)}</ul>
+          </div>
+        )}
+      </div>
+      <QuoteForm locale={locale} kind="contact" id="form-contact" />
+    </div>
+  </section>
+</Base>
