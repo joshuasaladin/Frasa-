@@ -14,7 +14,7 @@ const en = {
   meta: {
     siteTitle: 'Frasa International Trading',
     defaultDescription:
-      'Frasa International Trading is a food distributor in Aruba. Frozen and dry foods for restaurants, hotels and supermarkets, with weekly container shipments from Miami and a Cash & Carry open to everyone.',
+      'Frasa International Trading is a food distributor in Aruba. Frozen and dry foods, drinks, disposables and household products, imported from around the world for restaurants, hotels and supermarkets, plus a Cash & Carry open to everyone.',
   },
 
   nav: {
@@ -51,11 +51,13 @@ const en = {
   home: {
     title: "Aruba's partner for frozen and dry foods",
     description:
-      'Frozen and dry foods for restaurants, hotels, supermarkets and walk-in customers in Aruba. A new container from Miami every week.',
+      'Frozen and dry foods, disposables and household products for restaurants, hotels, supermarkets and walk-in customers in Aruba, imported from around the world.',
     heroLines: ["Aruba's partner", 'for frozen and', 'dry foods'],
     heroText:
       'Restaurants, hotels, supermarkets and walk-in customers across the island count on Frasa for steady supply at fair prices.',
-    heroRoute: 'A new container from Miami every week',
+    heroRoute: 'Imported from around the world, with a container from Miami every week',
+    heroRouteFrom: 'Around the world',
+    heroRouteTo: 'Aruba',
     audiencesTitle: 'Who we work with',
     audiences: {
       foodservice: {
@@ -64,7 +66,7 @@ const en = {
       },
       retail: {
         title: 'Supermarkets and retailers',
-        text: 'Food, drink and household brands at competitive prices, plus our own Del Caribe / Frasa label.',
+        text: 'Our retail brands are on the shelves of hundreds of stores across Aruba. Competitive prices, plus our own Del Caribe / Frasa label.',
       },
       cashcarry: {
         title: 'Cash & Carry',
@@ -73,32 +75,32 @@ const en = {
     },
     brandsTitle: 'Brands we bring to Aruba',
     categoriesTitle: 'What we sell',
-    categoriesText: 'Frozen and dry, for the kitchen and the shelf.',
+    categoriesText: 'Frozen, dry and non-food, for the kitchen and the shelf.',
   },
 
   whatWeDo: {
     title: 'What we do',
     description:
-      'Frasa imports frozen and dry foods from the US and delivers them to kitchens and shops across Aruba, with a container from Miami every week.',
+      'Frasa imports frozen and dry foods, disposables and household products from around the world and delivers them to kitchens and shops across Aruba.',
     lead: 'We bring the food. You run the kitchen, the store or the shop.',
-    storyHeading: 'Frozen and dry food, from the US to Aruba, every week.',
+    storyHeading: 'From suppliers around the world to Aruba, every week.',
     story: [
-      'Frasa International Trading buys frozen and dry foods from trusted US suppliers, consolidates them in Miami and ships them to Aruba every week.',
+      'Frasa International Trading imports frozen and dry foods, drinks, disposables and household products from trusted suppliers around the world. A container from Miami arrives every week, alongside shipments from our other suppliers.',
       'Our warehouse in Aruba keeps frozen goods frozen and dry goods dry until they reach your door, your loading dock or our Cash & Carry.',
       'We are a small, hands-on team. When you call, you speak to someone who knows the stock, the schedule and your account.',
     ],
-    routeTitle: 'From the US to your door',
+    routeTitle: 'From around the world to your door',
     route: [
-      { title: 'US suppliers', text: 'We buy from producers and brands we know and trust.' },
-      { title: 'Miami', text: 'Orders are consolidated and checked at our partner warehouse.' },
-      { title: 'Weekly container', text: 'Frozen and dry containers sail to Aruba every week.' },
+      { title: 'Suppliers worldwide', text: 'We buy from producers and brands we know and trust, wherever they are.' },
+      { title: 'Consolidation', text: 'Orders are combined and checked before they ship, including at our Miami hub.' },
+      { title: 'Containers by sea', text: 'Frozen and dry containers sail to Aruba, with one from Miami every week.' },
       { title: 'Oranjestad warehouse', text: 'Cleared, sorted and stored at the right temperature.' },
       { title: 'Your kitchen or shelf', text: 'Delivered to you, or picked up at our Cash & Carry.' },
     ],
     strengthsTitle: 'Why buyers choose Frasa',
     strengths: [
-      { title: 'Weekly shipments', text: 'A container from Miami every week means fresher stock and fewer gaps on your shelves.' },
-      { title: 'Frozen and dry under one roof', text: 'One supplier and one invoice for both your freezer and your dry store.' },
+      { title: 'Imported from around the world', text: 'Brands and products from many countries, with a container from Miami every week for fresher stock and fewer gaps on your shelves.' },
+      { title: 'Food and non-food under one roof', text: 'One supplier and one invoice for your freezer, your dry store and your disposables.' },
       { title: 'Foodservice and retail formats', text: 'Bulk cases for kitchens and consumer packs for shelves, often of the same product.' },
       { title: 'Our own label', text: 'Del Caribe / Frasa gives retailers a reliable, well-priced alternative to the big names.' },
     ],
@@ -108,7 +110,7 @@ const en = {
     title: 'Our products',
     description:
       'Seafood, meat and poultry, dairy and eggs, frozen vegetables, dry goods, beverages and bakery products, distributed across Aruba by Frasa.',
-    lead: 'Frozen and dry foods for kitchens, shelves and family freezers. Ask us about any product you can\'t find here.',
+    lead: 'Frozen and dry foods, drinks, disposables and household products for kitchens, shelves and family freezers. Ask us about any product you can\'t find here.',
     seafoodTag: 'Growing range',
     seafoodTitle: 'Seafood is growing at Frasa',
     seafoodText:
@@ -124,7 +126,7 @@ const en = {
   brands: {
     title: 'Brands we represent',
     description: 'The brands Frasa International Trading imports and distributes in Aruba, including our own private label, Del Caribe / Frasa.',
-    lead: 'We bring brands that chefs and shoppers already know to Aruba, and we make our own.',
+    lead: 'We bring brands from around the world to Aruba, and we make our own. You will find them in hundreds of supermarkets and shops across the island.',
     placeholderNote: 'Logo coming soon',
     privateLabelTitle: 'Del Caribe / Frasa, our own label',
     privateLabelText: [
@@ -142,17 +144,17 @@ const en = {
   foodservice: {
     title: 'For restaurants and hotels',
     description:
-      'Reliable supply of frozen and dry foods for restaurants, hotels and caterers in Aruba. Foodservice formats, consistent quality and weekly shipments from Miami.',
+      'Reliable supply of frozen and dry foods and disposables for restaurants, hotels and caterers in Aruba. Foodservice formats, consistent quality and products imported from around the world.',
     heroTitle: 'Supply you can plan a menu around',
     heroCta: 'Request a quote',
     heroText:
-      'Restaurants, hotels and caterers in Aruba use Frasa for frozen and dry goods in foodservice formats, with consistent quality and weekly shipments.',
+      'Restaurants, hotels and caterers in Aruba use Frasa for frozen and dry goods and disposables in foodservice formats, with consistent quality and regular shipments.',
     helpTitle: 'How we help your kitchen',
     help: [
       { title: 'Reliable supply', text: 'A container arrives every week, so the items on your menu stay on your menu.' },
       { title: 'Consistent quality', text: 'The same spec, from the same suppliers, every time you order.' },
       { title: 'Foodservice formats', text: 'Bulk cases and catering packs that suit a busy kitchen and reduce waste.' },
-      { title: 'Frozen and dry together', text: 'One order covers seafood, meat, fries, flour, oils and more.' },
+      { title: 'Food and disposables together', text: 'One order covers seafood, meat, fries and flour, plus take-out containers, cups, gloves and cleaning products.' },
       { title: 'Seafood for your menu', text: 'A growing range of shrimp, fish and shellfish for every price point.' },
       { title: 'A person who knows you', text: 'A direct contact for orders, questions and special requests.' },
     ],
@@ -168,10 +170,10 @@ const en = {
     heroTitle: 'Fill your shelves, protect your margin',
     heroCta: 'Request a price list',
     heroText:
-      'Supermarkets and retailers across Aruba stock a wide range of frozen and dry foods from Frasa at competitive prices, including our own Del Caribe / Frasa label.',
+      'Hundreds of supermarkets and shops across Aruba stock our retail brands: food, drinks and household products at competitive prices, including our own Del Caribe / Frasa label.',
     helpTitle: 'How we help your store',
     help: [
-      { title: 'A wide range', text: 'Frozen and dry foods, drinks and household products from brands your shoppers know.' },
+      { title: 'Hundreds of brands', text: 'Food, drinks, disposables and household products from brands your shoppers know, imported from around the world.' },
       { title: 'Competitive pricing', text: 'We buy direct and ship in full containers, and we pass the savings on to you.' },
       { title: 'Our private label', text: 'Del Caribe / Frasa: quality essentials with a healthy margin for you.' },
       { title: 'Weekly restocking', text: 'New stock every week means fewer empty shelves and less over-ordering.' },
@@ -180,7 +182,7 @@ const en = {
     ],
     privateLabelTitle: 'Stock Del Caribe / Frasa',
     brandsTitle: 'Brands for your shelves',
-    brandsText: 'Food, drink and household brands your shoppers already ask for.',
+    brandsText: 'Every one of our retail brands is available to supermarkets and shops. They are already on the shelves of hundreds of stores across Aruba.',
     privateLabelText: 'Our own label gives your shoppers a trusted, well-priced choice, and gives you a better margin.',
     categoriesTitle: 'What retailers stock from us',
     formTitle: 'Request a price list or open an account',
@@ -190,8 +192,9 @@ const en = {
   cashcarry: {
     title: 'Cash & Carry',
     description:
-      'Frasa Cash & Carry in Aruba is open to everyone. Walk in and buy frozen and dry foods at wholesale prices: seafood, meat, dairy, dry goods and drinks.',
+      'Frasa Cash & Carry in Aruba is open to everyone. Walk in and buy at wholesale prices: seafood, meat, dairy, dry goods, drinks, disposables and household products.',
     heroTitle: 'Walk in. Buy wholesale.',
+    heroEntrance: 'Our Cash & Carry entrance is around the right side of the building, not at the front office.',
     heroText:
       'Our Cash & Carry is open to everyone: small businesses, food trucks, snacks, families and anyone planning a party. No account needed.',
     whatTitle: 'What is a Cash & Carry?',
@@ -200,6 +203,13 @@ const en = {
       'You get wholesale prices without opening an account or placing a delivery order. Buy a single case or fill your car.',
     ],
     visitTitle: 'Visit us',
+    entranceTitle: 'How to find the Cash & Carry entrance',
+    entranceSteps: [
+      'Drive around the building on the right side.',
+      'Look for the Cash & Carry sign.',
+      'Enter there. The front office is not the Cash & Carry entrance.',
+    ],
+    entranceShort: 'Cash & Carry entrance: drive around the right side of the building and look for the Cash & Carry sign. Do not enter at the front office.',
     addressLabel: 'Address',
     hoursLabel: 'Opening hours',
     closed: 'Closed',
@@ -275,7 +285,7 @@ const en = {
   },
 
   footer: {
-    tagline: 'Frozen and dry foods for Aruba, with a container from Miami every week.',
+    tagline: 'Food, drinks, disposables and household products for Aruba, imported from around the world.',
     contactTitle: 'Contact',
     hoursTitle: 'Cash & Carry hours',
     pagesTitle: 'Explore',

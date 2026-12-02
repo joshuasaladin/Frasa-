@@ -16,6 +16,7 @@ const a = business.address;
       <div>
         <h1>{c.heroTitle}</h1>
         <p class="lead">{c.heroText}</p>
+        <p class="entrance-note"><Icon name="pin" /> <span>{c.heroEntrance}</span></p>
         <div class="btn-row btn-row--stack-mobile">
           <a class="btn btn--primary btn--lg" href={mapsUrl()} rel="noopener" target="_blank"><Icon name="pin" /> {t.actions.directions}</a>
           <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
@@ -28,6 +29,12 @@ const a = business.address;
   <section class="section" aria-labelledby="visit-title">
     <div class="container">
       <div class="section-head"><h2 id="visit-title">{c.visitTitle}</h2></div>
+      <div class="entrance" role="note" aria-labelledby="entrance-title">
+        <h3 id="entrance-title">{c.entranceTitle}</h3>
+        <ol>
+          {c.entranceSteps.map((step) => <li>{step}</li>)}
+        </ol>
+      </div>
       <div class="info-grid">
         <div class="info-block">
           <h3>{c.addressLabel}</h3>

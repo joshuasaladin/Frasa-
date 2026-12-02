@@ -29,7 +29,7 @@ const ordered = [...categories].sort((a, b) => Number(!!b.featured) - Number(!!a
       </div>
       <div class="hero__route-wrap">
         <div class="hero__route" aria-hidden="true">
-          <span class="route-port">Miami</span><span class="route-sea"></span><span class="route-port">Aruba</span>
+          <span class="route-port">{h.heroRouteFrom}</span><span class="route-sea"></span><span class="route-port">{h.heroRouteTo}</span>
         </div>
         <span class="hero__route-label">{h.heroRoute}</span>
       </div>

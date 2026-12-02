@@ -44,6 +44,7 @@ const socials = (Object.entries(business.social) as [('facebook' | 'instagram' |
         <div>
           <h3>{c.addressLabel}</h3>
           <address style="font-style:normal">{business.name}<br />{a.street}<br />{a.city}, {a.country}</address>
+          <p class="form-note" style="margin-top:.5rem;color:var(--ink)">{t.cashcarry.entranceShort}</p>
           <p style="margin-top:.5rem"><a href={mapsUrl()} rel="noopener" target="_blank">{t.actions.directions}</a></p>
         </div>
         <div>

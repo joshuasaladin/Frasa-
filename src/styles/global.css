@@ -409,7 +409,7 @@ a.tile:hover .photo img { transform: scale(1.03); }
 }
 
 /* "Ask us" tile that closes the mosaic */
-.mosaic > li.is-ask { grid-column: 1 / -1; }
+.mosaic > li.is-ask, .cat-grid > li.is-ask { display: flex; }
 .ask-tile {
   display: grid; align-content: center; gap: 0.75rem; width: 100%;
   padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: var(--radius-photo);
@@ -422,7 +422,33 @@ a.tile:hover .photo img { transform: scale(1.03); }
 .section--frost .ask-tile h3 { color: var(--reef); }
 .section--frost .ask-tile p { color: var(--ink-soft); }
 .section--frost .ask-tile .audience__more { color: var(--lagoon); }
-@media (min-width: 900px) { .mosaic > li.is-ask { grid-column: span 2; } }
+@media (min-width: 1000px) { .cat-grid > li.is-ask { grid-column: span 2; } }
+.mosaic .ask-tile h3 { font-size: var(--step-1); }
+@media (max-width: 479px) { .ask-tile { padding: 1rem; } .ask-tile p { font-size: 0.875rem; } }
+.cat-grid .ask-tile { background: var(--frost); color: var(--ink); }
+.cat-grid .ask-tile h2 { color: var(--reef); font-size: var(--step-2); }
+.cat-grid .ask-tile p { color: var(--ink-soft); }
+
+/* Cash & Carry entrance directions */
+.entrance-note {
+  display: flex; gap: 0.6rem; align-items: flex-start; margin-top: var(--space-m);
+  padding: 0.85rem 1rem; border-left: 4px solid var(--flame); background: rgba(255, 255, 255, 0.08);
+  color: var(--white); font-weight: 600; max-width: 32em;
+}
+.entrance-note svg { width: 1.25rem; height: 1.25rem; flex: none; margin-top: 0.15rem; color: var(--flame-light); }
+.entrance {
+  margin-bottom: var(--space-l); padding: clamp(1.25rem, 4vw, 2rem);
+  background: var(--frost); border-left: 6px solid var(--flame); border-radius: var(--radius-photo);
+}
+.entrance h3 { margin-bottom: var(--space-s); }
+.entrance ol { list-style: none; padding: 0; display: grid; gap: 0.75rem; counter-reset: step; }
+.entrance li { counter-increment: step; position: relative; padding-left: 2.75rem; font-size: var(--step-1); line-height: 1.35; font-weight: 600; color: var(--ink); max-width: none; }
+.entrance li::before {
+  content: counter(step); position: absolute; left: 0; top: -0.1rem;
+  display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%;
+  background: var(--flame-deep); color: var(--white); font-size: 1rem; font-weight: 800;
+}
+@media (min-width: 900px) { .entrance ol { grid-template-columns: repeat(3, 1fr); gap: var(--space-m); } }
 
 /* Reveal on scroll: only the mosaic and the route use this */
 @media (prefers-reduced-motion: no-preference) {

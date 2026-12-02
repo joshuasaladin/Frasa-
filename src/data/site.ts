@@ -76,7 +76,7 @@ export const business = {
 // ---------------------------------------------------------------------------
 export const hours = [
   { days: ['Mo', 'Tu', 'We', 'Th', 'Fr'], opens: '08:00', closes: '17:00' }, // PLACEHOLDER
-  { days: ['Sa'], opens: '08:00', closes: '13:00' }, // PLACEHOLDER
+  { days: ['Sa'], opens: '08:00', closes: '12:00' },
   { days: ['Su'], closed: true }, // PLACEHOLDER
 ] as const;
 
@@ -216,6 +216,13 @@ export const categories: Category[] = [
     photo: { src: unsplash('1509440159596-0249088772ff'), alt: { en: 'Rustic loaves of bread with wheat stalks' }, placeholder: true },
     audiences: ['foodservice', 'retail', 'cashcarry'],
   },
+  {
+    id: 'disposables-non-food',
+    name: { en: 'Disposables and non-food' },
+    line: { en: 'Take-out containers, cups, cutlery, gloves, cleaning and household products.' },
+    photo: { src: unsplash('1585421514738-01798e348b17'), alt: { en: 'Two hands in blue disposable gloves' }, placeholder: true },
+    audiences: ['foodservice', 'retail', 'cashcarry'],
+  },
 ];
 
 // ---------------------------------------------------------------------------
@@ -239,8 +246,8 @@ export const cashCarryGallery: (Photo & { caption: Localized })[] = [
   { src: unsplash('1607623814075-e51df1bdc82f'), alt: { en: 'Assorted raw meats on a board' }, caption: { en: 'Meat and poultry in family and bulk packs' }, placeholder: true },
   { src: unsplash('1474979266404-7eaacbcd87c5'), alt: { en: 'Bottle of olive oil with olives' }, caption: { en: 'Oils, sauces and pantry staples' }, placeholder: true },
   { src: unsplash('1586201375761-83865001e31c'), alt: { en: 'Uncooked white rice' }, caption: { en: 'Rice, flour and pasta in bulk' }, placeholder: true },
-  { src: unsplash('1587486913049-53fc88980cfc'), alt: { en: 'Three brown eggs' }, caption: { en: 'Eggs and dairy' }, placeholder: true },
   { src: unsplash('1497534446932-c925b458314e'), alt: { en: 'Glasses of fruit juice' }, caption: { en: 'Drinks for your cooler' }, placeholder: true },
+  { src: unsplash('1563453392212-326f5e854473'), alt: { en: 'Gloved hand holding a yellow spray bottle' }, caption: { en: 'Disposables and cleaning supplies' }, placeholder: true },
 ];
 
 // ---------------------------------------------------------------------------
