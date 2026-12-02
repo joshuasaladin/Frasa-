@@ -14,7 +14,7 @@ const en = {
   meta: {
     siteTitle: 'Frasa International Trading',
     defaultDescription:
-      'Frasa International Trading is a food distributor in Aruba. Frozen and dry foods, drinks, disposables and household products, imported from around the world for restaurants, hotels and supermarkets, plus a Cash & Carry open to everyone.',
+      'Frasa International Trading is one of the top distributors in Aruba. Frozen and dry foods, drinks, disposables and household products, imported from around the world for restaurants, hotels and supermarkets, plus a Cash & Carry open to everyone.',
   },
 
   nav: {
@@ -54,7 +54,7 @@ const en = {
       'Frozen and dry foods, disposables and household products for restaurants, hotels, supermarkets and walk-in customers in Aruba, imported from around the world.',
     heroLines: ["Aruba's partner", 'for frozen and', 'dry foods'],
     heroText:
-      'Restaurants, hotels, supermarkets and walk-in customers across the island count on Frasa for steady supply at fair prices.',
+      'One of the top distributors in Aruba. Restaurants, hotels, supermarkets and walk-in customers across the island count on Frasa for steady supply at fair prices.',
     heroRoute: 'Containers shipped directly to Aruba from around the world',
     heroRouteFrom: 'Around the world',
     heroRouteTo: 'Aruba',
@@ -82,12 +82,12 @@ const en = {
     title: 'What we do',
     description:
       'Frasa imports frozen and dry foods, disposables and household products from around the world and delivers them to kitchens and shops across Aruba.',
-    lead: 'We bring the food. You run the kitchen, the store or the shop.',
+    lead: 'One of the top distributors in Aruba. We bring the products, you run the kitchen, the store or the shop.',
     storyHeading: 'From suppliers around the world, directly to Aruba.',
     story: [
       'Frasa International Trading imports frozen and dry foods, drinks, disposables and household products from trusted suppliers around the world. Our containers sail directly to Aruba from Miami and many other ports around the world.',
       'Our warehouse in Aruba keeps frozen goods frozen and dry goods dry until they reach your door, your loading dock or our Cash & Carry.',
-      'We are a small, hands-on team. When you call, you speak to someone who knows the stock, the schedule and your account.',
+      'Frasa is one of the top distributors in Aruba. Our team knows the stock, the schedule and your account, so you always get a clear answer.',
     ],
     routeTitle: 'From around the world to your door',
     route: [
