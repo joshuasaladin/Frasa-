@@ -30,7 +30,12 @@ export function fullAddress(): string {
 
 export function mapsUrl(): string {
   if (business.mapsUrl) return business.mapsUrl;
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${business.name}, ${fullAddress()}`)}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(fullAddress())}`;
+}
+
+/** Google Maps embed for the address (no API key needed) */
+export function mapsEmbedUrl(): string {
+  return `https://www.google.com/maps?q=${encodeURIComponent(fullAddress())}&output=embed`;
 }
 
 export interface HoursRow {

@@ -41,8 +41,8 @@ const ordered = [...categories].sort((a, b) => Number(!!b.featured) - Number(!!a
       <div class="section-head"><h2 id="audiences-title">{h.audiencesTitle}</h2></div>
       <ul class="audiences" role="list">
         {audiences.map((a) => (
-          <li style="display:flex">
-            <a class="audience" href={path(locale, a.key)} style="flex:1">
+          <li>
+            <a class="audience" href={path(locale, a.key)}>
               <Photo photo={a.photo} locale={locale} sizes="(min-width: 768px) 33vw, 100vw" decorative />
               <div class="audience__body">
                 <h3>{h.audiences[a.key].title}</h3>
@@ -63,7 +63,7 @@ const ordered = [...categories].sort((a, b) => Number(!!b.featured) - Number(!!a
         <a href={path(locale, 'brands')}>{t.actions.seeBrands}</a>
       </div>
       <ul class="brand-strip" role="list">
-        {[...brands].sort((a, b) => Number(!!b.logo) - Number(!!a.logo)).slice(0, 6).map((b) => <li><BrandLogo brand={b} locale={locale} /></li>)}
+        {brands.filter((b) => b.showOnHome).map((b) => <li><BrandLogo brand={b} locale={locale} /></li>)}
       </ul>
     </div>
   </section>

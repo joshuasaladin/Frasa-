@@ -4,7 +4,7 @@ import Photo from '../components/Photo.astro';
 import Icon from '../components/Icon.astro';
 import { photos, cashCarryGallery, business } from '../data/site';
 import { useStrings, l, type Locale } from '../i18n';
-import { whatsappUrl, telUrl, hoursRows, mapsUrl } from '../lib/helpers';
+import { whatsappUrl, telUrl, hoursRows, mapsUrl, mapsEmbedUrl } from '../lib/helpers';
 const { locale } = Astro.props as { locale: Locale };
 const t = useStrings(locale);
 const c = t.cashcarry;
@@ -53,11 +53,9 @@ const a = business.address;
             </tbody>
           </table>
         </div>
-        <a class="map-placeholder" href={mapsUrl()} rel="noopener" target="_blank" style="text-decoration:none">
-          <Icon name="pin" class="map-placeholder__pin" />
-          <p>{c.mapPlaceholder}</p>
-          <span class="btn btn--reef">{t.actions.directions}</span>
-        </a>
+        <div class="map-embed">
+          <iframe src={mapsEmbedUrl()} title={`${c.mapTitle}: ${a.street}, ${a.city}`} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
       </div>
     </div>
   </section>

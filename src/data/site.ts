@@ -52,13 +52,13 @@ export const business = {
   email: 'purchasing@frasaaruba.com',
 
   address: {
-    street: 'Street name 00', // PLACEHOLDER
-    city: 'Oranjestad', // PLACEHOLDER: confirm district
+    street: 'Gutenbergstraat 2',
+    city: 'Oranjestad',
     country: 'Aruba',
     countryCode: 'AW',
   },
   /** Used for the "Open in Google Maps" link and structured data */
-  geo: { lat: 12.5211, lng: -70.0353 }, // PLACEHOLDER: Oranjestad centre
+  geo: { lat: 12.5211, lng: -70.0353 }, // APPROXIMATE: Oranjestad. Replace with the exact pin from Google Maps (right-click the location)
   /** Optional: paste a Google Maps "share" link to override the generated one */
   mapsUrl: '',
 
@@ -110,29 +110,31 @@ export interface Brand {
   company?: string;
   logo?: string;
   url?: string;
+  /** Show in the 'Brands we bring to Aruba' strip on the home page (pick 6) */
+  showOnHome?: boolean;
 }
 
 export const brands: Brand[] = [
-  { name: 'Kimberly-Clark', logo: '/brands/kimberly-clark.svg' },
-  { name: 'General Mills', logo: '/brands/general-mills.svg' },
+  { name: 'Kimberly-Clark', logo: '/brands/kimberly-clark.svg', showOnHome: true },
+  { name: 'General Mills', logo: '/brands/general-mills.svg', showOnHome: true },
   { name: 'La Palma' },
   { name: 'Superfry', company: 'Alianza Team' },
   { name: 'Limar', company: 'Ardil Comercial' },
-  { name: 'AriZona', logo: '/brands/arizona.svg' },
+  { name: 'AriZona', logo: '/brands/arizona.svg', showOnHome: true },
   { name: 'ABIL', company: 'Associated Brands' },
-  { name: 'Sviko' },
+  { name: 'Aviko', logo: '/brands/aviko.png' },
   { name: 'Helados Bon' },
-  { name: 'Häagen-Dazs', logo: '/brands/haagen-dazs.png' },
+  { name: 'Häagen-Dazs', logo: '/brands/haagen-dazs.png', showOnHome: true },
   { name: 'XL Energy' },
   { name: 'Domino', company: 'Domino Foods', logo: '/brands/domino.svg' }, // CONFIRM: written as "Dominos Foods"
   { name: 'Frost Acres' },
   { name: 'Par Excellence' },
   { name: 'Bajo Cero' },
-  { name: "Smucker's", company: 'J.M. Smucker', logo: '/brands/smuckers.png' },
+  { name: "Smucker's", company: 'J.M. Smucker', logo: '/brands/smuckers.png', showOnHome: true },
   { name: 'Café Santo Domingo' },
   { name: 'Hyper Malt' },
   { name: 'Sparkling Ice' },
-  { name: 'Badia', logo: '/brands/badia.png' },
+  { name: 'Badia', logo: '/brands/badia.png', showOnHome: true },
   { name: 'Super Blanko' },
   { name: 'American Fresh' },
 ];
