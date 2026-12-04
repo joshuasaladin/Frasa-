@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { useStrings, path, type Locale } from '../i18n';
-import { telUrl, whatsappUrl } from '../lib/helpers';
+import { whatsappUrl } from '../lib/helpers';
 const { locale } = Astro.props as { locale: Locale };
 const t = useStrings(locale);
 ---
@@ -12,7 +12,6 @@ const t = useStrings(locale);
     <div class="btn-row btn-row--stack-mobile">
       <a class="btn btn--reef btn--lg" href={path(locale, 'contact')}>{t.actions.quote}</a>
       <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
-      <a class="btn btn--ghost-dark btn--lg" href={telUrl()}><Icon name="phone" /> {t.actions.callUs}</a>
     </div>
   </div>
 </section>

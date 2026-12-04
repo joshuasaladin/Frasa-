@@ -16,7 +16,7 @@ const a = t[kind];
 const heroPhoto = kind === 'foodservice' ? photos.foodservice : photos.retail;
 const cats = categories.filter((c) => c.audiences.includes(kind));
 ---
-<Base locale={locale} route={kind} title={a.seoTitle ?? a.title} description={a.description}>
+<Base locale={locale} route={kind} title={a.seoTitle ?? a.title} description={a.description} hideCta>
   <section class="page-hero page-hero--split">
     <div class="container">
       <div>
@@ -24,7 +24,6 @@ const cats = categories.filter((c) => c.audiences.includes(kind));
         <p class="lead">{a.heroText}</p>
         <div class="btn-row btn-row--stack-mobile">
           <a class="btn btn--primary btn--lg" href="#quote">{a.heroCta}</a>
-          <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
         </div>
       </div>
       <Photo photo={heroPhoto} locale={locale} eager sizes="(min-width: 900px) 45vw, 100vw" />

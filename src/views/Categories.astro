@@ -30,7 +30,6 @@ const rest = categories.filter((x) => !x.featured);
           <p>{c.seafoodText}</p>
           <div class="btn-row btn-row--stack-mobile">
             <a class="btn btn--primary btn--lg" href={path(locale, 'contact')}>{c.seafoodCta}</a>
-            <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsapp}</a>
           </div>
         </div>
         <div class="seafood-feature__photos">
@@ -52,8 +51,7 @@ const rest = categories.filter((x) => !x.featured);
             <h2 class="h3">{c.askTitle}</h2>
             <p>{c.askText}</p>
             <div class="btn-row">
-              <a class="btn btn--primary" href={path(locale, 'contact')}>{t.actions.quote}</a>
-              <a class="btn btn--whatsapp" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsapp}</a>
+              <a class="btn btn--primary" href={path(locale, 'contact')}>{c.askTileCta}</a>
             </div>
           </div>
         </li>

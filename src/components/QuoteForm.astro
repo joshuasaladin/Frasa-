@@ -13,9 +13,9 @@ const { locale, kind, id } = Astro.props;
 const t = useStrings(locale);
 const f = t.form;
 const typeOptions =
-  kind === 'foodservice' ? (['restaurant', 'hotel', 'caterer', 'other'] as const)
-  : kind === 'retail' ? (['supermarket', 'minimarket', 'other'] as const)
-  : (['restaurant', 'hotel', 'caterer', 'supermarket', 'minimarket', 'other', 'private'] as const);
+  kind === 'foodservice' ? (['hotel', 'restaurant', 'caterer', 'other'] as const)
+  : kind === 'retail' ? (['supermarket', 'grocery', 'convenience', 'independent', 'other'] as const)
+  : (['hotel', 'restaurant', 'caterer', 'supermarket', 'grocery', 'convenience', 'independent', 'wholesale', 'other', 'private'] as const);
 const requestOptions = kind === 'retail' ? (['pricelist', 'account', 'quote', 'question'] as const) : kind === 'foodservice' ? (['quote', 'account', 'question'] as const) : (['question', 'quote', 'account', 'pricelist'] as const);
 const subject = `${f.subject}: ${kind === 'foodservice' ? t.nav.foodservice : kind === 'retail' ? t.nav.retail : t.nav.contact}`;
 ---
@@ -25,14 +25,14 @@ const subject = `${f.subject}: ${kind === 'foodservice' ? t.nav.foodservice : ki
   novalidate
   data-quote-form
   data-endpoint={forms.endpoint}
-  data-to={formRecipient()}
+  data-to={formRecipient(kind)}
   data-subject={subject}
   data-msg-sending={f.sending}
   data-msg-success={f.success}
   data-msg-mailto={f.mailtoOpened}
   data-msg-error={f.error}
   data-msg-invalid={f.invalid}
-  action={forms.endpoint || `mailto:${formRecipient()}`}
+  action={forms.endpoint || `mailto:${formRecipient(kind)}`}
   method="post"
 >
   <input type="hidden" name="_subject" value={subject} />
@@ -53,7 +53,7 @@ const subject = `${f.subject}: ${kind === 'foodservice' ? t.nav.foodservice : ki
       <input id={`${id}-email`} name="email" type="email" autocomplete="email" required />
     </div>
     <div class="field">
-      <label for={`${id}-phone`}>{f.phone}</label>
+      <label for={`${id}-phone`}>{f.phone} <span class="req">({f.optional})</span></label>
       <input id={`${id}-phone`} name="phone" type="tel" autocomplete="tel" inputmode="tel" />
     </div>
   </div>

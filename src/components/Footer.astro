@@ -33,9 +33,8 @@ const year = new Date().getFullYear();
         </ul>
       </div>
       <div>
-        <h2>{t.footer.hoursTitle}</h2>
-        <table class="footer-hours">
-          <caption class="visually-hidden">{t.footer.hoursTitle}</caption>
+        <h2 id="footer-hours">{t.footer.hoursTitle}</h2>
+        <table class="footer-hours" aria-labelledby="footer-hours">
           <tbody>
             {hoursRows(t, t.cashcarry.closed, true).map((r) => <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>)}
           </tbody>

@@ -19,7 +19,6 @@ const a = business.address;
         <p class="entrance-note"><Icon name="pin" /> <span>{c.heroEntrance}</span></p>
         <div class="btn-row btn-row--stack-mobile">
           <a class="btn btn--primary btn--lg" href={mapsUrl()} rel="noopener" target="_blank"><Icon name="pin" /> {t.actions.directions}</a>
-          <a class="btn btn--whatsapp btn--lg" href={whatsappUrl(t.actions.whatsappMessage)}><Icon name="whatsapp" /> {t.actions.whatsappLong}</a>
         </div>
       </div>
       <Photo photo={photos.cashcarry} locale={locale} eager sizes="(min-width: 900px) 45vw, 100vw" />
@@ -42,12 +41,11 @@ const a = business.address;
             {business.name}<br />{a.street}<br />{a.city}, {a.country}
           </address>
           <p style="margin-top:var(--space-s)"><a href={telUrl()}>{business.phone.display}</a></p>
-          <p style="margin-top:var(--space-s)"><a class="btn btn--ghost-dark" href={mapsUrl()} rel="noopener" target="_blank"><Icon name="pin" /> {t.actions.directions}</a></p>
+          <p style="margin-top:var(--space-s)"><a href={mapsUrl()} rel="noopener" target="_blank">{t.actions.directions}</a></p>
         </div>
         <div class="info-block">
-          <h3>{c.hoursLabel}</h3>
-          <table class="hours-table">
-            <caption class="visually-hidden">{c.hoursLabel}</caption>
+          <h3 id="cc-hours">{c.hoursLabel}</h3>
+          <table class="hours-table" aria-labelledby="cc-hours">
             <tbody>
               {hoursRows(t, c.closed).map((r) => <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>)}
             </tbody>

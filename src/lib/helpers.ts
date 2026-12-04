@@ -21,7 +21,9 @@ export function whatsappUrl(message?: string): string {
 
 export const telUrl = () => `tel:${business.phone.tel}`;
 export const mailUrl = () => `mailto:${business.email}`;
-export const formRecipient = () => forms.to || business.email;
+/** Who receives a form: quotes go to purchasing, general messages to customer service. */
+export const formRecipient = (kind: 'foodservice' | 'retail' | 'contact' = 'contact') =>
+  forms.to || (kind === 'contact' ? business.emails.customerService || business.emails.purchasing : business.emails.purchasing);
 
 export function fullAddress(): string {
   const a = business.address;
@@ -67,7 +69,7 @@ export function localBusinessSchema(description: string, image: string) {
     name: business.name,
     alternateName: ['Frasa', 'Frasa Aruba', 'Frasa International Trading Aruba'],
     description,
-    slogan: "One of the top distributors in Aruba",
+    slogan: "A leading food distributor in Aruba",
     url: `${business.url}/`,
     image,
     logo: { '@type': 'ImageObject', url: `${business.url}/logo@2x.png`, width: 960, height: 200 },

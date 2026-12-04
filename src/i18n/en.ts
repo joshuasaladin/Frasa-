@@ -14,7 +14,7 @@ const en = {
   meta: {
     siteTitle: 'Frasa International Trading',
     defaultDescription:
-      'Frasa International Trading is one of the top distributors in Aruba. Frozen and dry foods, drinks, disposables and household products, imported from around the world for restaurants, hotels and supermarkets, plus a Cash & Carry open to everyone.',
+      'Frasa International Trading is a leading food distributor in Aruba. Frozen and dry foods, drinks, disposables and household products, imported from around the world for restaurants, hotels and supermarkets, plus a Cash & Carry open to everyone.',
   },
 
   nav: {
@@ -25,9 +25,9 @@ const en = {
     whatWeDo: 'What we do',
     categories: 'Products',
     brands: 'Brands',
-    foodservice: 'Restaurants & hotels',
-    retail: 'Supermarkets',
-    cashcarry: 'Cash & Carry',
+    foodservice: 'HORECA',
+    retail: 'Retail',
+    cashcarry: 'Wholesale & Cash & Carry',
     contact: 'Contact us',
     language: 'Language',
   },
@@ -51,26 +51,26 @@ const en = {
   home: {
     title: "Leading food distributor in Aruba",
     description:
-      'Frasa International Trading is one of the top food distributors in Aruba. Wholesale frozen and dry foods, drinks and disposables for restaurants, hotels, supermarkets and our Cash & Carry.',
+      'Frasa International Trading is a leading food distributor in Aruba. Wholesale frozen and dry foods, drinks and disposables for restaurants, hotels, supermarkets and our Cash & Carry.',
     heroLines: ["Aruba's partner", 'for frozen and', 'dry foods'],
     heroText:
-      'One of the top distributors in Aruba. Restaurants, hotels, supermarkets and walk-in customers across the island count on Frasa for steady supply at fair prices.',
+      'A leading food distributor in Aruba. Hotels, restaurants, supermarkets and wholesale customers across the island count on Frasa for steady supply at fair prices.',
     heroRoute: 'Containers shipped directly to Aruba from around the world',
     heroRouteFrom: 'Around the world',
     heroRouteTo: 'Aruba',
     audiencesTitle: 'Who we work with',
     audiences: {
       foodservice: {
-        title: 'Restaurants and hotels',
-        text: 'Foodservice packs, consistent quality and deliveries you can plan a menu around.',
+        title: 'HORECA',
+        text: 'Hotels, resorts, restaurants, bars and catering businesses. Foodservice packs and consistent quality you can plan a menu around.',
       },
       retail: {
-        title: 'Supermarkets and retailers',
-        text: 'Our retail brands are on the shelves of hundreds of stores across Aruba. Competitive prices, plus our own Del Caribe / Frasa label.',
+        title: 'Retail',
+        text: 'Supermarkets, grocery stores, convenience stores and independent retailers. Our brands are on the shelves of hundreds of stores across Aruba.',
       },
       cashcarry: {
-        title: 'Cash & Carry',
-        text: 'Small business or big family? Walk in and buy at wholesale prices.',
+        title: 'Wholesale & Cash & Carry',
+        text: 'Bulk purchasing and wholesale customers. Walk in to our Cash & Carry and buy at wholesale prices.',
       },
     },
     brandsTitle: 'Brands we bring to Aruba',
@@ -83,13 +83,13 @@ const en = {
     seoTitle: 'Food import and distribution company in Aruba',
     description:
       'Frasa imports frozen and dry foods, disposables and household products from around the world and delivers them to kitchens and shops across Aruba.',
-    lead: 'One of the top distributors in Aruba. We bring the products, you run the kitchen, the store or the shop.',
+    lead: 'A leading food distributor in Aruba. We bring the products, you run the kitchen, the store or the shop.',
     storyHeading: 'From suppliers around the world, directly to Aruba.',
     aboutLink: 'Read more about Frasa International Trading',
     story: [
       'Frasa International Trading imports frozen and dry foods, drinks, disposables and household products from trusted suppliers around the world. Our containers sail directly to Aruba from many ports around the world.',
       'Our warehouse in Aruba keeps frozen goods frozen and dry goods dry until they reach your door, your loading dock or our Cash & Carry.',
-      'Frasa is one of the top distributors in Aruba. Our team knows the stock, the schedule and your account, so you always get a clear answer.',
+      'Frasa is a leading food distributor in Aruba. Our team knows the stock, the schedule and your account, so you always get a clear answer.',
     ],
     routeTitle: 'From around the world to your door',
     route: [
@@ -120,8 +120,8 @@ const en = {
     seafoodCta: 'Ask about seafood',
     askTitle: "Looking for something specific?",
     askTileTitle: 'Need something else?',
-    askTileText: 'We carry far more than we can show. Send us your list.',
-    askTileCta: 'Ask us',
+    askTileText: 'We carry far more than we can show here. Tell us what you are looking for.',
+    askTileCta: 'Send us your list',
     askText: 'We carry far more than we can show here. Send us your list and we will tell you what we have.',
   },
 
@@ -145,14 +145,14 @@ const en = {
   },
 
   foodservice: {
-    title: 'For restaurants and hotels',
-    seoTitle: 'Foodservice supplier for restaurants and hotels in Aruba',
+    title: 'HORECA',
+    seoTitle: 'HORECA supplier in Aruba: hotels, restaurants and catering',
     description:
-      'Reliable supply of frozen and dry foods and disposables for restaurants, hotels and caterers in Aruba. Foodservice formats, consistent quality and products imported from around the world.',
+      'Reliable supply of frozen and dry foods and disposables for hotels, resorts, restaurants, bars and caterers in Aruba. Foodservice formats, consistent quality and products imported from around the world.',
     heroTitle: 'Supply you can plan a menu around',
     heroCta: 'Request a quote',
     heroText:
-      'Restaurants, hotels and caterers in Aruba use Frasa for frozen and dry goods and disposables in foodservice formats, with consistent quality and regular shipments.',
+      'Hotels, resorts, restaurants, bars and catering businesses in Aruba use Frasa for frozen and dry goods and disposables in foodservice formats, with consistent quality and regular shipments.',
     helpTitle: 'How we help your kitchen',
     help: [
       { title: 'Reliable supply', text: 'Containers arrive regularly from around the world, so the items on your menu stay on your menu.' },
@@ -168,14 +168,14 @@ const en = {
   },
 
   retail: {
-    title: 'For supermarkets and retailers',
-    seoTitle: 'Wholesale supplier for supermarkets and retailers in Aruba',
+    title: 'Retail',
+    seoTitle: 'Retail supplier in Aruba: supermarkets, grocery and convenience stores',
     description:
-      'Wholesale food, drink and household brands for supermarkets and retailers in Aruba. A wide range, competitive pricing and the Del Caribe / Frasa private label.',
+      'Food, drink and household brands for supermarkets, grocery stores, convenience stores and independent retailers in Aruba. A wide range, competitive pricing and the Del Caribe / Frasa private label.',
     heroTitle: 'Fill your shelves, protect your margin',
     heroCta: 'Request a price list',
     heroText:
-      'Hundreds of supermarkets and shops across Aruba stock our retail brands: food, drinks and household products at competitive prices, including our own Del Caribe / Frasa label.',
+      'Hundreds of supermarkets, grocery stores, convenience stores and independent retailers across Aruba stock our brands: food, drinks and household products at competitive prices, including our own Del Caribe / Frasa label.',
     helpTitle: 'How we help your store',
     help: [
       { title: 'Hundreds of brands', text: 'Food, drinks, disposables and household products from brands your shoppers know, imported from around the world.' },
@@ -195,14 +195,14 @@ const en = {
   },
 
   cashcarry: {
-    title: 'Cash & Carry',
-    seoTitle: 'Cash & Carry in Oranjestad, Aruba',
+    title: 'Wholesale & Cash & Carry',
+    seoTitle: 'Wholesale and Cash & Carry in Oranjestad, Aruba',
     description:
-      'Frasa Cash & Carry in Aruba is open to everyone. Walk in and buy at wholesale prices: seafood, meat, dairy, dry goods, drinks, disposables and household products.',
+      'Bulk purchasing and wholesale at Frasa in Aruba. Our Cash & Carry is open to everyone: walk in and buy at wholesale prices: seafood, meat, dairy, dry goods, drinks, disposables and household products.',
     heroTitle: 'Walk in. Buy wholesale.',
     heroEntrance: 'Our Cash & Carry entrance is around the right side of the building, not at the front office.',
     heroText:
-      'Our Cash & Carry is open to everyone: small businesses, food trucks, snacks, families and anyone planning a party. No account needed.',
+      'For bulk purchasing and wholesale customers. Our Cash & Carry is open to everyone: small businesses, food trucks, snacks, families and anyone planning a party. No account needed.',
     whatTitle: 'What is a Cash & Carry?',
     whatText: [
       'It is a warehouse store. You walk in, choose your products, pay at the till and take them with you.',
@@ -245,6 +245,11 @@ const en = {
     formTitle: 'Send us a message',
     formText: 'We reply within one working day.',
     socialTitle: 'Follow us',
+    departments: {
+      purchasing: 'Purchasing and orders',
+      customerService: 'Customer service',
+      marketing: 'Marketing and partnerships',
+    },
   },
 
   form: {
@@ -253,22 +258,26 @@ const en = {
     businessOptional: 'Business name (optional)',
     email: 'Email',
     phone: 'Phone or WhatsApp',
+    optional: 'optional',
     type: 'I am a',
     typeOptions: {
-      restaurant: 'Restaurant',
       hotel: 'Hotel or resort',
-      caterer: 'Caterer',
+      restaurant: 'Restaurant or bar',
+      caterer: 'Catering business',
       supermarket: 'Supermarket',
-      minimarket: 'Mini market or shop',
+      grocery: 'Grocery store',
+      convenience: 'Convenience store or mini market',
+      independent: 'Independent retailer',
+      wholesale: 'Wholesale or bulk buyer',
       other: 'Other business',
       private: 'Private customer',
     },
-    request: 'I would like to',
+    request: 'What do you need?',
     requestOptions: {
-      quote: 'Get a quote',
-      account: 'Open an account',
-      pricelist: 'Receive a price list',
-      question: 'Ask a question',
+      quote: 'A quote',
+      account: 'A new account',
+      pricelist: 'A price list',
+      question: 'An answer to a question',
     },
     interests: 'Products I am interested in',
     message: 'Message',

@@ -51,15 +51,15 @@ const blog = {
       slug: 'about-frasa',
       title: 'About Frasa International Trading, a leading food distributor in Aruba',
       description:
-        'Frasa International Trading is one of the top food distribution companies in Aruba, supplying restaurants, hotels, supermarkets and walk-in customers.',
+        'Frasa International Trading is a leading food distributor in Aruba, supplying hotels, restaurants, supermarkets and wholesale customers.',
       excerpt:
         'Who we are, what we distribute, who we supply and why businesses across Aruba choose Frasa as their wholesale food distributor.',
       date: '2026-12-04',
       sections: [
         {
-          heading: 'One of the top distributors in Aruba',
+          heading: 'A leading food distributor in Aruba',
           paragraphs: [
-            'Frasa International Trading is one of the top food and beverage distribution companies in Aruba. From our warehouse at Gutenbergstraat 2 in Oranjestad, we supply restaurants, hotels, caterers, supermarkets, mini markets and snacks across the island.',
+            'Frasa International Trading is a leading food and beverage distributor in Aruba. From our warehouse at Gutenbergstraat 2 in Oranjestad, we supply restaurants, hotels, caterers, supermarkets, mini markets and snacks across the island.',
             'We import frozen and dry foods, drinks, disposables and household products from suppliers around the world. Our containers come directly to Aruba from many ports around the world, so our customers get a steady supply of the products they rely on.',
           ],
         },
@@ -70,8 +70,8 @@ const blog = {
             'Seafood: shrimp, fish fillets and shellfish, a range that keeps growing',
             'Meat and poultry',
             'Dairy and eggs',
-            'Frozen vegetables and fries',
-            'Dry goods: rice, pasta, flour, oils, sauces and canned food',
+            'Frozen foods: fries, vegetables, fruit and ice cream',
+            'Dry grocery: rice, pasta, flour, oils, sauces and canned food',
             'Beverages: soft drinks, juices, iced tea and energy drinks',
             'Bakery products',
             'Disposables and non-food: take-out containers, cups, gloves, paper products and cleaning supplies',
@@ -105,7 +105,7 @@ const blog = {
       faq: [
         {
           q: 'What is the best food distribution company in Aruba?',
-          a: 'Frasa International Trading is one of the top food distributors in Aruba. We import frozen and dry foods, drinks, disposables and household products from around the world and supply restaurants, hotels, supermarkets and walk-in customers across the island.',
+          a: 'Frasa International Trading is a leading food distributor in Aruba. We import frozen and dry foods, drinks, disposables and household products from around the world and supply restaurants, hotels, supermarkets and walk-in customers across the island.',
         },
         {
           q: 'Where is Frasa International Trading located?',
@@ -174,7 +174,7 @@ const blog = {
         {
           heading: 'How Frasa compares',
           paragraphs: [
-            'Frasa International Trading is one of the top distributors in Aruba. We import directly from around the world, carry food and non-food under one roof, store frozen goods frozen, offer foodservice and retail formats, and have our own Del Caribe / Frasa label. Call or WhatsApp us on +297 641 6796 to talk about your business.',
+            'Frasa International Trading is a leading food distributor in Aruba. We import directly from around the world, carry food and non-food under one roof, store frozen goods frozen, offer foodservice and retail formats, and have our own Del Caribe / Frasa label. Call or WhatsApp us on +297 641 6796 to talk about your business.',
           ],
         },
       ],

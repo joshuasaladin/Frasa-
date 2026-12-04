@@ -29,9 +29,11 @@ const socials = (Object.entries(business.social) as [('facebook' | 'instagram' |
         <li><a class="contact-method" href={telUrl()}>
           <Icon name="phone" /><span class="contact-method__label">{c.phoneLabel}</span><span class="contact-method__value">{business.phone.display}</span>
         </a></li>
-        <li><a class="contact-method" href={mailUrl()}>
-          <Icon name="mail" /><span class="contact-method__label">{c.emailLabel}</span><span class="contact-method__value">{business.email}</span>
-        </a></li>
+        {(Object.entries(business.emails) as [keyof typeof business.emails, string][]).filter(([, e]) => e).map(([k, e]) => (
+          <li><a class="contact-method" href={`mailto:${e}`}>
+            <Icon name="mail" /><span class="contact-method__label">{c.departments[k]}</span><span class="contact-method__value">{e}</span>
+          </a></li>
+        ))}
       </ul>
     </div>
   </section>
@@ -48,9 +50,8 @@ const socials = (Object.entries(business.social) as [('facebook' | 'instagram' |
           <p style="margin-top:.5rem"><a href={mapsUrl()} rel="noopener" target="_blank">{t.actions.directions}</a></p>
         </div>
         <div>
-          <h3>{c.hoursLabel}</h3>
-          <table class="hours-table">
-            <caption class="visually-hidden">{c.hoursLabel}</caption>
+          <h3 id="contact-hours">{c.hoursLabel}</h3>
+          <table class="hours-table" aria-labelledby="contact-hours">
             <tbody>{hoursRows(t, t.cashcarry.closed).map((r) => <tr><th scope="row">{r.label}</th><td>{r.value}</td></tr>)}</tbody>
           </table>
         </div>
