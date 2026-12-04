@@ -261,4 +261,11 @@ export const settings = {
    * at a glance which photos still need replacing. Set to false before launch.
    */
   markPlaceholderPhotos: false,
+  /**
+   * Google Search Console verification code (the content="…" value of the
+   * HTML tag method). Leave empty if you verify with DNS instead.
+   */
+  googleSiteVerification: '',
+  /** Bing Webmaster Tools verification code (msvalidate.01), optional. */
+  bingSiteVerification: '',
 };

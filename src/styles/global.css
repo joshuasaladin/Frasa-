@@ -644,3 +644,30 @@ fieldset.field { border: 0; padding: 0; min-width: 0; }
 .socials a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.3); }
 .socials svg { width: 1.2rem; height: 1.2rem; }
 .footer-bottom { margin-top: var(--space-xl); padding-top: var(--space-m); border-top: 1px solid rgba(255, 255, 255, 0.12); display: flex; flex-wrap: wrap; gap: var(--space-s); justify-content: space-between; font-size: 0.875rem; }
+
+/* ---------------------------------------------------------------------------
+   Blog
+   --------------------------------------------------------------------------- */
+.post-list { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--space-m); }
+@media (min-width: 768px) { .post-list { grid-template-columns: repeat(2, 1fr); } }
+.post-card { display: flex; flex-direction: column; gap: 0.6rem; padding: var(--space-m); border-radius: var(--radius-photo); background: var(--white); box-shadow: 0 0 0 1px var(--frost-line); }
+.post-card h2, .post-card h3 { font-size: var(--step-1); line-height: 1.2; }
+.post-card h2 a, .post-card h3 a { color: var(--reef); text-decoration: none; }
+.post-card h2 a:hover, .post-card h3 a:hover { text-decoration: underline; }
+.post-card p { color: var(--ink-soft); }
+.post-more { margin-top: auto; color: var(--lagoon); font-weight: 600; }
+.post-meta { font-size: var(--step--1); color: var(--ink-soft); }
+.post-meta--dark { margin-top: var(--space-m); color: #d3e3e6; }
+.page-hero h1.post-title { max-width: 24ch; font-size: var(--step-3); line-height: 1.05; }
+.breadcrumb { margin-bottom: var(--space-m); font-size: var(--step--1); color: #d3e3e6; }
+.breadcrumb a { color: var(--flame-light); }
+.prose { max-width: 46rem; }
+.prose section + section { margin-top: var(--space-l); }
+.prose h2 { font-size: var(--step-2); margin-bottom: var(--space-s); }
+.prose p + p, .prose p + ul, .prose ul + p { margin-top: var(--space-s); }
+.prose ul { padding-left: 1.25rem; display: grid; gap: 0.4rem; margin-top: var(--space-s); }
+.prose .btn-row { margin-top: var(--space-xl); }
+.faq details { border-top: 1px solid var(--frost-line); padding-block: var(--space-s); }
+.faq details:last-of-type { border-bottom: 1px solid var(--frost-line); }
+.faq summary { cursor: pointer; font-weight: 700; color: var(--reef); min-height: 44px; display: flex; align-items: center; }
+.faq details p { margin-top: var(--space-xs); }

@@ -10,7 +10,7 @@ const t = useStrings(locale);
 const c = t.cashcarry;
 const a = business.address;
 ---
-<Base locale={locale} route="cashcarry" title={c.title} description={c.description}>
+<Base locale={locale} route="cashcarry" title={c.seoTitle ?? c.title} description={c.description}>
   <section class="page-hero page-hero--split">
     <div class="container">
       <div>

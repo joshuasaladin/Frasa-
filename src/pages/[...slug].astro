@@ -11,18 +11,26 @@ import Brands from '../views/Brands.astro';
 import Audience from '../views/Audience.astro';
 import CashCarry from '../views/CashCarry.astro';
 import Contact from '../views/Contact.astro';
-import { enabledLocales, defaultLocale, routes, type RouteKey, type Locale } from '../i18n';
+import Blog from '../views/Blog.astro';
+import BlogPost from '../views/BlogPost.astro';
+import { enabledLocales, defaultLocale, routes, useBlog, type RouteKey, type Locale } from '../i18n';
 
 export function getStaticPaths() {
-  return enabledLocales.flatMap((locale) =>
-    (Object.keys(routes) as RouteKey[]).map((route) => {
-      const parts = [locale === defaultLocale ? '' : locale, routes[route]].filter(Boolean);
-      return { params: { slug: parts.length ? parts.join('/') : undefined }, props: { locale, route } };
-    }),
-  );
+  return enabledLocales.flatMap((locale) => {
+    const prefix = locale === defaultLocale ? '' : locale;
+    const pages = (Object.keys(routes) as RouteKey[]).map((route) => {
+      const parts = [prefix, routes[route]].filter(Boolean);
+      return { params: { slug: parts.length ? parts.join('/') : undefined }, props: { locale, route, post: undefined } };
+    });
+    const posts = useBlog(locale).posts.map((p) => ({
+      params: { slug: [prefix, routes.blog, p.slug].filter(Boolean).join('/') },
+      props: { locale, route: 'blog' as RouteKey, post: p.slug },
+    }));
+    return [...pages, ...posts];
+  });
 }
 
-const { locale, route } = Astro.props as { locale: Locale; route: RouteKey };
+const { locale, route, post } = Astro.props as { locale: Locale; route: RouteKey; post?: string };
 ---
 {route === 'home' && <Home locale={locale} />}
 {route === 'whatWeDo' && <WhatWeDo locale={locale} />}
@@ -32,3 +40,5 @@ const { locale, route } = Astro.props as { locale: Locale; route: RouteKey };
 {route === 'retail' && <Audience locale={locale} kind="retail" />}
 {route === 'cashcarry' && <CashCarry locale={locale} />}
 {route === 'contact' && <Contact locale={locale} />}
+{route === 'blog' && !post && <Blog locale={locale} />}
+{route === 'blog' && post && <BlogPost locale={locale} slug={post} />}

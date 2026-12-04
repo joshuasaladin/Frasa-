@@ -11,7 +11,7 @@ const c = t.contact;
 const a = business.address;
 const socials = (Object.entries(business.social) as [('facebook' | 'instagram' | 'linkedin'), string][]).filter(([, url]) => url);
 ---
-<Base locale={locale} route="contact" title={c.title} description={c.description} hideCta>
+<Base locale={locale} route="contact" title={c.seoTitle ?? c.title} description={c.description} hideCta>
   <section class="page-hero">
     <div class="container">
       <h1>{c.title}</h1>

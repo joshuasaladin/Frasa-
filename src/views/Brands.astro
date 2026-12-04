@@ -8,7 +8,7 @@ const { locale } = Astro.props as { locale: Locale };
 const t = useStrings(locale);
 const b = t.brands;
 ---
-<Base locale={locale} route="brands" title={b.title} description={b.description}>
+<Base locale={locale} route="brands" title={b.seoTitle ?? b.title} description={b.description}>
   <section class="page-hero">
     <div class="container">
       <h1>{b.title}</h1>

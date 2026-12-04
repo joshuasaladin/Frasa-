@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import { useBlog, postPath, path, type Locale } from '../i18n';
+import { business } from '../data/site';
+const { locale } = Astro.props as { locale: Locale };
+const b = useBlog(locale);
+const posts = [...b.posts].sort((x, y) => y.date.localeCompare(x.date));
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(locale === 'pap' ? 'nl' : locale, { day: 'numeric', month: 'long', year: 'numeric' });
+const listSchema = {
+  '@type': 'Blog',
+  '@id': `${new URL(path(locale, 'blog'), business.url).href}#blog`,
+  name: `${b.index.title} | ${business.name}`,
+  publisher: { '@id': `${business.url}/#business` },
+  blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: new URL(postPath(locale, p.slug), business.url).href, datePublished: p.date })),
+};
+---
+<Base locale={locale} route="blog" title={b.index.title} description={b.index.description} schema={[listSchema]}>
+  <section class="page-hero">
+    <div class="container">
+      <h1>{b.index.title}</h1>
+      <p class="lead">{b.index.lead}</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <ul class="post-list" role="list">
+        {posts.map((p) => (
+          <li class="post-card">
+            <p class="post-meta"><time datetime={p.date}>{fmt(p.date)}</time></p>
+            <h2><a href={postPath(locale, p.slug)}>{p.title}</a></h2>
+            <p>{p.excerpt}</p>
+            <a class="post-more" href={postPath(locale, p.slug)} aria-hidden="true" tabindex="-1">{b.index.readMore}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Base>

@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { business } from '../data/site';
-import { useStrings, path, enabledLocales, localeNames, type Locale, type RouteKey } from '../i18n';
+import { useStrings, path, postPath, enabledLocales, localeNames, type Locale, type RouteKey } from '../i18n';
 import { telUrl, whatsappUrl, mailUrl, hoursRows, fullAddress, mapsUrl } from '../lib/helpers';
 const { locale, current } = Astro.props as { locale: Locale; current: RouteKey };
 const t = useStrings(locale);
@@ -45,6 +45,8 @@ const year = new Date().getFullYear();
         <h2>{t.footer.pagesTitle}</h2>
         <ul class="footer-list">
           {pages.map((k) => <li><a href={path(locale, k)}>{(t.nav as Record<string, string>)[k]}</a></li>)}
+          <li><a href={postPath(locale, 'about-frasa')}>{t.footer.about}</a></li>
+          <li><a href={path(locale, 'blog')}>{t.footer.blog}</a></li>
         </ul>
       </nav>
     </div>

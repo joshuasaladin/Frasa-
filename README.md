@@ -22,6 +22,8 @@ to call, WhatsApp, email or send a form.
 | `/supermarkets/` | Retail page with its own form |
 | `/cash-and-carry/` | Entrance directions, address, hours, Google Map, "what you'll find" gallery |
 | `/contact/` | Phone, WhatsApp, email, address, form |
+| `/blog/` | News and guides (linked from the footer, not the main menu) |
+| `/blog/about-frasa/` | About Frasa, with FAQ |
 
 On phones, a fixed **Call / WhatsApp** bar is always visible at the bottom of the screen.
 
@@ -216,15 +218,44 @@ Cloudflare Pages, GitHub Pages or any web server, using the same build command.
 
 ## SEO and accessibility built in
 
-- A unique title and description on every page, a canonical URL, and Open Graph
+- A keyword-focused title and description on every page ("food distributor in
+  Aruba", "wholesale", "foodservice supplier"…), a canonical URL, and Open Graph
   and Twitter tags.
-- `WholesaleStore` (a schema.org LocalBusiness type) structured data with the
-  address, geo coordinates and opening hours for Aruba.
+- Structured data (JSON-LD) on every page: the business as a `WholesaleStore`
+  with address, map, hours, phone, brands, product categories and social links;
+  the website; breadcrumbs; and on articles `BlogPosting` and `FAQPage`.
+- A blog at `/blog/`, written in `src/i18n/blog.en.ts`. Add articles there; each
+  one is added to the sitemap automatically.
 - `sitemap-index.xml` and `robots.txt`.
+- Search Console and Bing verification: paste the code into
+  `settings.googleSiteVerification` / `settings.bingSiteVerification` in
+  `src/data/site.ts`.
 - Semantic HTML, one `h1` per page, a skip link, visible keyboard focus, a
   keyboard-friendly menu (Esc closes it, focus stays inside), form labels and
   error messages, alt text on every photo, WCAG AA contrast, and full support
   for `prefers-reduced-motion`.
+
+### Getting found on Google: what to do outside the website
+
+The website is ready for search engines, but most of the ranking for "food
+distributor Aruba" comes from these steps:
+
+1. **Google Business Profile** (https://business.google.com): claim or create
+   "Frasa International Trading" at Gutenbergstraat 2, category "Food products
+   supplier" / "Wholesale food store", add photos, hours and the website link.
+   This is what puts Frasa on Google Maps and in the local results.
+2. **Ask customers for Google reviews.** Reviews are the biggest local ranking
+   factor. Never write them yourself.
+3. **Google Search Console** (https://search.google.com/search-console): add the
+   site, verify it, and submit `sitemap-index.xml`.
+4. **Use the real domain** (frasaaruba.com) on Render, see Custom domain above.
+5. **Get links from other sites:** Aruba business directories, the Chamber of
+   Commerce, suppliers' "where to buy" pages, and the Facebook and Instagram
+   profiles should all link to the website.
+6. **Publish a new article now and then** in `src/i18n/blog.en.ts`.
+
+Do not add hidden text or keyword lists: Google treats that as spam and can
+remove the site from its results.
 
 ## Project structure
 

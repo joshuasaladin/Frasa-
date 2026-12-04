@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import { useBlog, useStrings, postPath, path, type Locale } from '../i18n';
+import { business, photos } from '../data/site';
+import { imgUrl, faqSchema } from '../lib/helpers';
+const { locale, slug } = Astro.props as { locale: Locale; slug: string };
+const b = useBlog(locale);
+const t = useStrings(locale);
+const post = b.posts.find((p) => p.slug === slug)!;
+const others = b.posts.filter((p) => p.slug !== slug);
+const url = new URL(postPath(locale, slug), business.url).href;
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(locale === 'pap' ? 'nl' : locale, { day: 'numeric', month: 'long', year: 'numeric' });
+const schema: Record<string, unknown>[] = [
+  {
+    '@type': 'BlogPosting',
+    '@id': `${url}#article`,
+    headline: post.title,
+    description: post.description,
+    datePublished: post.date,
+    dateModified: post.updated ?? post.date,
+    inLanguage: locale,
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+    image: imgUrl(photos.hero.src, 1200, 630),
+    author: { '@id': `${business.url}/#business` },
+    publisher: { '@id': `${business.url}/#business` },
+    about: { '@id': `${business.url}/#business` },
+  },
+  ...(post.faq?.length ? [faqSchema(post.faq)] : []),
+];
+const crumbs = [
+  { name: b.index.title, path: path(locale, 'blog') },
+  { name: post.title, path: postPath(locale, slug) },
+];
+---
+<Base locale={locale} route="blog" pagePath={postPath(locale, slug)} title={post.title} description={post.description} schema={schema} crumbs={crumbs} ogType="article">
+  <article>
+    <header class="page-hero">
+      <div class="container">
+        <nav aria-label="Breadcrumb" class="breadcrumb">
+          <a href={path(locale, 'home')}>{b.index.breadcrumbHome}</a> / <a href={path(locale, 'blog')}>{b.index.title}</a>
+        </nav>
+        <h1 class="post-title">{post.title}</h1>
+        <p class="post-meta post-meta--dark">{b.index.published} <time datetime={post.date}>{fmt(post.date)}</time></p>
+      </div>
+    </header>
+    <div class="section">
+      <div class="container prose">
+        {post.sections.map((s) => (
+          <section>
+            <h2>{s.heading}</h2>
+            {s.paragraphs.map((p) => <p>{p}</p>)}
+            {s.list && <ul>{s.list.map((li) => <li>{li}</li>)}</ul>}
+          </section>
+        ))}
+        {post.faq && post.faq.length > 0 && (
+          <section class="faq">
+            <h2>{b.index.faqTitle}</h2>
+            {post.faq.map((f) => (
+              <details>
+                <summary>{f.q}</summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </section>
+        )}
+        <div class="btn-row">
+          <a class="btn btn--primary btn--lg" href={path(locale, 'contact')}>{t.nav.contact}</a>
+          <a class="btn btn--ghost-dark btn--lg" href={path(locale, 'categories')}>{t.actions.seeProducts}</a>
+        </div>
+      </div>
+    </div>
+  </article>
+  {others.length > 0 && (
+    <section class="section section--frost" aria-labelledby="related-title">
+      <div class="container">
+        <div class="section-head"><h2 id="related-title">{b.index.relatedTitle}</h2></div>
+        <ul class="post-list" role="list">
+          {others.map((p) => (
+            <li class="post-card">
+              <h3><a href={postPath(locale, p.slug)}>{p.title}</a></h3>
+              <p>{p.excerpt}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+</Base>

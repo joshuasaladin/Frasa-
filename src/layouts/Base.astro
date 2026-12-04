@@ -4,9 +4,9 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import ActionBar from '../components/ActionBar.astro';
 import CtaBand from '../components/CtaBand.astro';
-import { business, photos } from '../data/site';
+import { business, photos, settings } from '../data/site';
 import { useStrings, htmlLang, path, enabledLocales, defaultLocale, type Locale, type RouteKey } from '../i18n';
-import { imgUrl, localBusinessSchema } from '../lib/helpers';
+import { imgUrl, localBusinessSchema, websiteSchema, breadcrumbSchema } from '../lib/helpers';
 
 interface Props {
   locale: Locale;
@@ -16,13 +16,43 @@ interface Props {
   ogImage?: string;
   /** Hide the closing call-to-action band (the contact page uses its own) */
   hideCta?: boolean;
+  /** Path for pages that are not in `routes`, such as blog articles */
+  pagePath?: string;
+  /** Extra schema.org objects for this page (FAQ, article…) */
+  schema?: Record<string, unknown>[];
+  /** Breadcrumb trail after "Home", for structured data */
+  crumbs?: { name: string; path: string }[];
+  ogType?: 'website' | 'article';
 }
-const { locale, route, title, description, ogImage, hideCta = false } = Astro.props;
+const { locale, route, title, description, ogImage, hideCta = false, pagePath, schema: extraSchema = [], crumbs, ogType = 'website' } = Astro.props;
 const t = useStrings(locale);
-const fullTitle = route === 'home' ? `${t.meta.siteTitle} | ${title}` : `${title} | ${t.meta.siteTitle}`;
-const canonical = new URL(path(locale, route), business.url).href;
+const fullTitle = route === 'home' ? `${t.meta.siteTitle} | ${title}` : title.includes(t.meta.siteTitle) || title.includes('Frasa') ? title : `${title} | ${t.meta.siteTitle}`;
+const canonical = new URL(pagePath ?? path(locale, route), business.url).href;
 const image = ogImage ?? imgUrl(photos.hero.src, 1200, 630);
-const schema = localBusinessSchema(t.meta.defaultDescription, image);
+const trail = crumbs ?? (route === 'home' ? [] : [{ name: title, path: path(locale, route) }]);
+const graph: Record<string, unknown>[] = [
+  localBusinessSchema(t.meta.defaultDescription, imgUrl(photos.hero.src, 1200, 630)),
+  websiteSchema(t.meta.defaultDescription),
+  {
+    '@type': 'WebPage',
+    '@id': `${canonical}#webpage`,
+    url: canonical,
+    name: fullTitle,
+    description,
+    inLanguage: htmlLang[locale],
+    isPartOf: { '@id': `${business.url}/#website` },
+    about: { '@id': `${business.url}/#business` },
+    primaryImageOfPage: image,
+  },
+  ...(trail.length
+    ? [breadcrumbSchema([
+        { name: t.nav.home, url: new URL(path(locale, 'home'), business.url).href },
+        ...trail.map((c) => ({ name: c.name, url: new URL(c.path, business.url).href })),
+      ])]
+    : []),
+  ...extraSchema,
+];
+const schema = { '@context': 'https://schema.org', '@graph': graph };
 ---
 <!doctype html>
 <html lang={htmlLang[locale]}>
@@ -40,7 +70,7 @@ const schema = localBusinessSchema(t.meta.defaultDescription, image);
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content={business.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
@@ -53,8 +83,14 @@ const schema = localBusinessSchema(t.meta.defaultDescription, image);
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={image} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content={business.name} />
+    {settings.googleSiteVerification && <meta name="google-site-verification" content={settings.googleSiteVerification} />}
+    {settings.bingSiteVerification && <meta name="msvalidate.01" content={settings.bingSiteVerification} />}
     <meta name="geo.region" content="AW" />
     <meta name="geo.placename" content={business.address.city} />
+    <meta name="geo.position" content={`${business.geo.lat};${business.geo.lng}`} />
+    <meta name="ICBM" content={`${business.geo.lat}, ${business.geo.lng}`} />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

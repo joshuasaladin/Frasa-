@@ -2,12 +2,12 @@
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
 import { photos } from '../data/site';
-import { useStrings, path, type Locale } from '../i18n';
+import { useStrings, path, postPath, type Locale } from '../i18n';
 const { locale } = Astro.props as { locale: Locale };
 const t = useStrings(locale);
 const w = t.whatWeDo;
 ---
-<Base locale={locale} route="whatWeDo" title={w.title} description={w.description}>
+<Base locale={locale} route="whatWeDo" title={w.seoTitle ?? w.title} description={w.description}>
   <section class="page-hero">
     <div class="container">
       <h1>{w.title}</h1>
@@ -20,6 +20,7 @@ const w = t.whatWeDo;
       <div class="stack-l">
         <h2 class="big-quote">{w.storyHeading}</h2>
         {w.story.map((p) => <p>{p}</p>)}
+        <p><a href={postPath(locale, 'about-frasa')}>{w.aboutLink}</a></p>
       </div>
       <Photo photo={photos.story} locale={locale} sizes="(min-width: 900px) 50vw, 100vw" />
     </div>

@@ -1,4 +1,4 @@
-import { business, hours, forms } from '../data/site';
+import { business, hours, forms, brands, categories } from '../data/site';
 import type { Dictionary } from '../i18n';
 
 /** Build an image URL at a given width. Unsplash URLs get resized; local files pass through. */
@@ -62,17 +62,19 @@ const schemaDays: Record<string, string> = {
 export function localBusinessSchema(description: string, image: string) {
   const sameAs = Object.values(business.social).filter(Boolean);
   return {
-    '@context': 'https://schema.org',
-    '@type': 'WholesaleStore',
+    '@type': ['WholesaleStore', 'Organization'],
     '@id': `${business.url}/#business`,
     name: business.name,
+    alternateName: ['Frasa', 'Frasa Aruba', 'Frasa International Trading Aruba'],
     description,
-    url: business.url,
+    slogan: "One of the top distributors in Aruba",
+    url: `${business.url}/`,
     image,
-    logo: `${business.url}/logo@2x.png`,
+    logo: { '@type': 'ImageObject', url: `${business.url}/logo@2x.png`, width: 960, height: 200 },
     telephone: business.phone.tel,
     email: business.email,
     priceRange: '$$',
+    currenciesAccepted: 'AWG, USD',
     address: {
       '@type': 'PostalAddress',
       streetAddress: business.address.street,
@@ -80,7 +82,38 @@ export function localBusinessSchema(description: string, image: string) {
       addressCountry: business.address.countryCode,
     },
     geo: { '@type': 'GeoCoordinates', latitude: business.geo.lat, longitude: business.geo.lng },
+    hasMap: mapsUrl(),
     areaServed: { '@type': 'Country', name: 'Aruba' },
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        telephone: business.phone.tel,
+        email: business.email,
+        areaServed: 'AW',
+        availableLanguage: ['English', 'Papiamento', 'Spanish', 'Dutch'],
+      },
+    ],
+    knowsAbout: [
+      'Food distribution in Aruba',
+      'Wholesale food',
+      'Foodservice supply',
+      'Frozen food distribution',
+      'Seafood wholesale',
+      'Beverage distribution',
+      'Disposables and packaging',
+      'Cash & Carry',
+      'Food import',
+    ],
+    brand: brands.map((b) => ({ '@type': 'Brand', name: b.name })),
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Wholesale food, drinks and disposables',
+      itemListElement: categories.map((c) => ({
+        '@type': 'OfferCatalog',
+        name: c.name.en,
+      })),
+    },
     openingHoursSpecification: hours
       .filter((h) => !('closed' in h && h.closed))
       .map((h: any) => ({
@@ -90,5 +123,32 @@ export function localBusinessSchema(description: string, image: string) {
         closes: h.closes,
       })),
     ...(sameAs.length ? { sameAs } : {}),
+  };
+}
+
+export function websiteSchema(description: string) {
+  return {
+    '@type': 'WebSite',
+    '@id': `${business.url}/#website`,
+    url: `${business.url}/`,
+    name: business.name,
+    alternateName: 'Frasa Aruba',
+    description,
+    inLanguage: 'en',
+    publisher: { '@id': `${business.url}/#business` },
+  };
+}
+
+export function breadcrumbSchema(items: { name: string; url: string }[]) {
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: it.url })),
+  };
+}
+
+export function faqSchema(faq: { q: string; a: string }[]) {
+  return {
+    '@type': 'FAQPage',
+    mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
   };
 }

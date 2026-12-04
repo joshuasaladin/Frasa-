@@ -12,7 +12,7 @@ const c = t.categories;
 const featured = categories.find((x) => x.featured);
 const rest = categories.filter((x) => !x.featured);
 ---
-<Base locale={locale} route="categories" title={c.title} description={c.description}>
+<Base locale={locale} route="categories" title={c.seoTitle ?? c.title} description={c.description}>
   <section class="page-hero">
     <div class="container">
       <h1>{c.title}</h1>

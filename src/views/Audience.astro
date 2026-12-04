@@ -16,7 +16,7 @@ const a = t[kind];
 const heroPhoto = kind === 'foodservice' ? photos.foodservice : photos.retail;
 const cats = categories.filter((c) => c.audiences.includes(kind));
 ---
-<Base locale={locale} route={kind} title={a.title} description={a.description}>
+<Base locale={locale} route={kind} title={a.seoTitle ?? a.title} description={a.description}>
   <section class="page-hero page-hero--split">
     <div class="container">
       <div>
