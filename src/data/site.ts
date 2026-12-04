@@ -180,13 +180,6 @@ export interface Category {
 // PLACEHOLDER: confirm the final category list with Frasa
 export const categories: Category[] = [
   {
-    id: 'frozen-foods',
-    name: { en: 'Frozen foods' },
-    line: { en: 'Fries, vegetables, fruit, ice cream and ready-to-cook items, kept frozen all the way.' },
-    photo: { src: unsplash('1590779033100-9f60a05a013d'), alt: { en: 'Broccoli, sweet potato, peppers and other vegetables' }, placeholder: true },
-    audiences: ['foodservice', 'retail', 'cashcarry'],
-  },
-  {
     id: 'seafood',
     name: { en: 'Seafood' },
     line: { en: 'Shrimp, fish fillets and shellfish, frozen at sea and kept frozen all the way to Aruba.' },
@@ -209,8 +202,15 @@ export const categories: Category[] = [
     audiences: ['foodservice', 'retail', 'cashcarry'],
   },
   {
-    id: 'dry-grocery',
-    name: { en: 'Dry grocery' },
+    id: 'frozen-vegetables',
+    name: { en: 'Frozen vegetables' },
+    line: { en: 'Fries, mixed vegetables and fruit, ready when you are.' },
+    photo: { src: unsplash('1590779033100-9f60a05a013d'), alt: { en: 'Broccoli, sweet potato, peppers and other vegetables' }, placeholder: true },
+    audiences: ['foodservice', 'retail', 'cashcarry'],
+  },
+  {
+    id: 'dry-goods',
+    name: { en: 'Dry goods' },
     line: { en: 'Rice, flour, pasta, oils, sauces and canned goods by the case.' },
     photo: { src: unsplash('1586201375761-83865001e31c'), alt: { en: 'Close-up of uncooked white rice' }, placeholder: true },
     audiences: ['foodservice', 'retail', 'cashcarry'],

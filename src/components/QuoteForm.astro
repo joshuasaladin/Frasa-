@@ -13,9 +13,9 @@ const { locale, kind, id } = Astro.props;
 const t = useStrings(locale);
 const f = t.form;
 const typeOptions =
-  kind === 'foodservice' ? (['hotel', 'restaurant', 'caterer', 'other'] as const)
-  : kind === 'retail' ? (['supermarket', 'grocery', 'convenience', 'independent', 'other'] as const)
-  : (['hotel', 'restaurant', 'caterer', 'supermarket', 'grocery', 'convenience', 'independent', 'wholesale', 'other', 'private'] as const);
+  kind === 'foodservice' ? (['restaurant', 'hotel', 'caterer', 'other'] as const)
+  : kind === 'retail' ? (['supermarket', 'minimarket', 'other'] as const)
+  : (['restaurant', 'hotel', 'caterer', 'supermarket', 'minimarket', 'other', 'private'] as const);
 const requestOptions = kind === 'retail' ? (['pricelist', 'account', 'quote', 'question'] as const) : kind === 'foodservice' ? (['quote', 'account', 'question'] as const) : (['question', 'quote', 'account', 'pricelist'] as const);
 const subject = `${f.subject}: ${kind === 'foodservice' ? t.nav.foodservice : kind === 'retail' ? t.nav.retail : t.nav.contact}`;
 ---

@@ -18,9 +18,9 @@ to call, WhatsApp, email or send a form.
 | `/what-we-do/` | Story, the route from suppliers worldwide to Aruba, strengths |
 | `/categories/` | Product categories, with seafood featured |
 | `/brands/` | Del Caribe / Frasa private label and the brand logo wall |
-| `/restaurants-hotels/` | HORECA: hotels, resorts, restaurants, bars and catering, with a quote / account form |
-| `/supermarkets/` | Retail: supermarkets, grocery, convenience stores and independent retailers, with its own form |
-| `/cash-and-carry/` | Wholesale & Cash & Carry: Entrance directions, address, hours, Google Map, "what you'll find" gallery |
+| `/restaurants-hotels/` | Foodservice page with a quote / account form |
+| `/supermarkets/` | Retail page with its own form |
+| `/cash-and-carry/` | Entrance directions, address, hours, Google Map, "what you'll find" gallery |
 | `/contact/` | Phone, WhatsApp, email, address, form |
 | `/blog/` | News and guides (linked from the footer, not the main menu) |
 | `/blog/about-frasa/` | About Frasa, with FAQ |
