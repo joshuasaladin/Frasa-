@@ -5,7 +5,7 @@ import { telUrl, whatsappUrl } from '../lib/helpers';
 interface Props { locale: Locale; current: RouteKey }
 const { locale, current } = Astro.props;
 const t = useStrings(locale);
-const items: RouteKey[] = ['whatWeDo', 'categories', 'brands', 'foodservice', 'retail', 'cashcarry'];
+const items: RouteKey[] = ['whatWeDo', 'categories', 'brands', 'cashcarry'];
 const label = (k: RouteKey) => (t.nav as Record<string, string>)[k];
 ---
 <header class="site-header" data-header>
