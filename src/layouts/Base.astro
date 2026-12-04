@@ -142,7 +142,7 @@ const schema = { '@context': 'https://schema.org', '@graph': graph };
           else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
         }
       });
-      window.matchMedia('(min-width: 1140px)').addEventListener('change', (e) => {
+      window.matchMedia('(min-width: 900px)').addEventListener('change', (e) => {
         if (e.matches && panel?.classList.contains('is-open')) setOpen(false);
       });
 
