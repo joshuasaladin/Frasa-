@@ -10,7 +10,7 @@ CSS custom property in `src/styles/global.css`, which uses the same names.
 
 **"Cold chain, warm island."**
 
-Frasa ships frozen and dry food, drinks and non-food products to Aruba in containers that come directly from around the world: Miami and many other ports.
+Frasa ships frozen and dry food, drinks and non-food products to Aruba in containers that come directly from suppliers around the world.
 The visual language comes from two things a Frasa buyer sees every day:
 
 1. **The sea route and the cargo.** Deep reef blue, container markings,
@@ -187,7 +187,7 @@ quote form beside a contact aside.
 
 ### Cash & Carry
 
-Hero with a walk-in message → info grid (address, hours table, map placeholder)
+Hero with a walk-in message → entrance directions → info grid (address, hours table, Google Map)
 → "What you'll find" photo gallery → walk-in FAQ lines.
 
 ### Contact
@@ -203,12 +203,12 @@ Big tap targets for phone, WhatsApp and email first, then the form and the addre
 | `Header` | Sticky and white, so the orange logo sits on the background it was designed for. Logo on the left, nav, then an orange "Contact us" pill. Below 1080px the nav collapses into a menu button that opens a full-height panel, keeps focus inside, and closes with Esc. |
 | `MobileActionBar` | Fixed to the bottom below 768px: "Call" and "WhatsApp", each half the width and 56px tall. Respects the safe-area inset. |
 | `Button` | Variants: `primary` (orange, `--flame-deep`), `whatsapp`, `ghost-light` (white outline on dark), `ghost-dark`. At least 48px tall. |
-| `AudiencePanel` | Tall photo with a reef text block at the bottom. The whole panel is a link. |
+| `AudiencePanel` | Photo on top at a fixed 4:3 ratio (16:9 on phones) with a reef text block below; all three panels are the same height. The whole panel is a link. |
 | `CategoryTile` | Photo, name and one line. Seafood has a `featured` variant. |
-| `BrandLogo` | Shows the logo image when supplied, otherwise a clearly labelled dashed placeholder box with the brand name. |
+| `BrandLogo` | Shows the logo image when supplied, otherwise a tile with the brand name (and parent company, if set). |
 | `PrivateLabelFeature` | Del Caribe / Frasa highlight: a large split panel on frost. |
 | `QuoteForm` | Name, business, email, phone, what you need, message. Posts to a form service if one is configured, otherwise opens a pre-filled email. |
-| `RouteLine` | The US → Aruba sequence. |
+| `RouteLine` | The suppliers worldwide → Aruba sequence. |
 | `CtaBand` | Frasa-orange closing band on every page (not on Contact). |
 
 ---

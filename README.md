@@ -15,12 +15,12 @@ to call, WhatsApp, email or send a form.
 | URL | Page |
 |-----|------|
 | `/` | Home: hero, audience panels, brand strip, product mosaic |
-| `/what-we-do/` | Story, the US → Aruba route, strengths |
+| `/what-we-do/` | Story, the route from suppliers worldwide to Aruba, strengths |
 | `/categories/` | Product categories, with seafood featured |
 | `/brands/` | Del Caribe / Frasa private label and the brand logo wall |
 | `/restaurants-hotels/` | Foodservice page with a quote / account form |
 | `/supermarkets/` | Retail page with its own form |
-| `/cash-and-carry/` | Address, hours, map placeholder, "what you'll find" gallery |
+| `/cash-and-carry/` | Entrance directions, address, hours, Google Map, "what you'll find" gallery |
 | `/contact/` | Phone, WhatsApp, email, address, form |
 
 On phones, a fixed **Call / WhatsApp** bar is always visible at the bottom of the screen.
@@ -82,7 +82,8 @@ background) in `public/brands/`, then set the brand's logo path:
 { name: 'Acme Foods', logo: '/brands/acme.svg' },
 ```
 
-Brands without a logo show a dashed "Logo placeholder" box.
+Brands without a logo show a simple tile with the brand name. Set
+`showOnHome: true` on a brand to show it in the home page brand strip.
 
 **Changing categories:** edit, add or remove entries in `categories`. The one
 with `featured: true` (Seafood) gets the large tile and its own section on the
@@ -199,7 +200,7 @@ Or choose **New → Blueprint** and point it at this repository to use `render.y
 ### Custom domain
 
 In the Render service go to **Settings → Custom Domains**, add your domain
-(for example `www.frasa.aw`) and follow the DNS instructions. Then update the
+(for example `www.frasaaruba.com`) and follow the DNS instructions. Then update the
 site address in three places so search engines and share links use it:
 
 - `business.url` in `src/data/site.ts`
