@@ -1,0 +1,8 @@
+{
+  "name": "frasa-brand-catalog",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Internal Frasa brand catalog for the sales team",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

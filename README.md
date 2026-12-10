@@ -31,3 +31,13 @@ and the label shows the brand and product name.
 To use a real photo, save it in `photos/` named after the item number
 (`photos/111173.jpg`, `.png` or `.webp`, ideally on a white background) and run the
 build script again. Real photos always replace the drawn image.
+
+## Hosting on Render
+The site runs on Render as a small Node web service (`server.js`) that asks for a
+username and password before showing anything. Set these in the Render dashboard
+under the service's **Environment**:
+
+- `SITE_USER`: login name (default `frasa`)
+- `SITE_PASSWORD`: the shared password for the sales team (required)
+
+Render redeploys automatically when this branch changes.
