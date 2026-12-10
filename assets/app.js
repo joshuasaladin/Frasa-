@@ -2,7 +2,9 @@
   "use strict";
   const C = window.CATALOG;
   const $ = (id) => document.getElementById(id);
-  const money = (v) => (v == null ? "—" : "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }));
+  const amount = (v) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const money = (v) => (v == null ? "—" : "AWG " + amount(v));
+  const moneyHtml = (v) => (v == null ? "—" : `<small>AWG</small>${amount(v)}`);
   const num = (v) => (v == null || v === "" ? "—" : Number(v).toLocaleString("en-US"));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmtDate = (d) => (d ? new Date(d + "T00:00:00").toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }) : "—");
@@ -51,7 +53,7 @@
         <div class="item">Item # ${esc(p.id)}</div>
         <div class="desc">${esc(p.d)}</div>
         <div class="pack">${esc(p.p || "—")} · ${esc(p.u || "")}</div>
-        <div class="row"><span class="price">${money(p.$)}</span>${stockBadge(p.q)}</div>
+        <div class="row"><span class="price">${moneyHtml(p.$)}</span>${stockBadge(p.q)}</div>
       </div>
     </button>`;
   }
