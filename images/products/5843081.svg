@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Betty Crocker MASHED POTATO BUDS">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M100.0,60.0 L116.7,53.0 L133.3,60.0 L150.0,53.0 L166.7,60.0 L183.3,53.0 L200.0,60.0 L216.7,53.0 L233.3,60.0 L250.0,53.0 L266.7,60.0 L283.3,53.0 L300.0,60.0 Q310,202.5 300,345 L300.0,345.0 L283.3,352.0 L266.7,345.0 L250.0,352.0 L233.3,345.0 L216.7,352.0 L200.0,345.0 L183.3,352.0 L166.7,345.0 L150.0,352.0 L133.3,345.0 L116.7,352.0 L100.0,345.0 Q90,202.5 100,60 Z" fill="#d71920"/>
+<rect x="100" y="60" width="200" height="16" fill="#ac141a" opacity="0.6"/>
+<rect x="100" y="329" width="200" height="16" fill="#ac141a" opacity="0.6"/>
+<ellipse cx="200" cy="283" rx="70" ry="34" fill="#efe3c4" stroke="#ffffff" stroke-width="4"/>
+<circle cx="164" cy="265" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="202" cy="288" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="169" cy="290" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="253" cy="293" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="191" cy="294" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="229" cy="299" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="191" cy="270" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="227" cy="302" r="7" fill="#cbc1a7" opacity="0.6"/>
+<circle cx="197" cy="289" r="7" fill="#cbc1a7" opacity="0.6"/>
+<rect x="118" y="94" width="164" height="142.5" rx="10" fill="#ffffff"/>
+<text x="200.0" y="113.6" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="15.6" fill="#d71920" letter-spacing="0.5">BETTY CROCKER</text>
+<text x="200.0" y="166.3" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">MASHED POTATO</text>
+<text x="200.0" y="184.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">BUDS</text>
+<text x="200.0" y="230.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">6/28 OZ</text>
+</svg>

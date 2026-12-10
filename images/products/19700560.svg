@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Par Excellence RICE WHITE LONG GRAIN">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M100.0,60.0 L116.7,53.0 L133.3,60.0 L150.0,53.0 L166.7,60.0 L183.3,53.0 L200.0,60.0 L216.7,53.0 L233.3,60.0 L250.0,53.0 L266.7,60.0 L283.3,53.0 L300.0,60.0 Q310,202.5 300,345 L300.0,345.0 L283.3,352.0 L266.7,345.0 L250.0,352.0 L233.3,345.0 L216.7,352.0 L200.0,345.0 L183.3,352.0 L166.7,345.0 L150.0,352.0 L133.3,345.0 L116.7,352.0 L100.0,345.0 Q90,202.5 100,60 Z" fill="#1d4f91"/>
+<rect x="100" y="60" width="200" height="16" fill="#173f74" opacity="0.6"/>
+<rect x="100" y="329" width="200" height="16" fill="#173f74" opacity="0.6"/>
+<rect x="118" y="94" width="164" height="193.8" rx="10" fill="#ffffff"/>
+<text x="200.0" y="112.5" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="14.5" fill="#1d4f91" letter-spacing="0.5">PAR EXCELLENCE</text>
+<text x="200.0" y="191.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">RICE WHITE LONG</text>
+<text x="200.0" y="209.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">GRAIN</text>
+<text x="200.0" y="281.8" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">1/50 LB</text>
+</svg>

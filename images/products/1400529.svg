@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Badia PARSLEY FLAKES">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<rect x="125" y="120" width="150" height="220" rx="26" fill="#73ad58" stroke="#4c8631" stroke-width="2"/>
+<rect x="135" y="134" width="14" height="180" rx="7" fill="#ffffff" opacity="0.35"/>
+<rect x="133" y="76" width="134" height="48" rx="8" fill="#c8102e"/>
+<rect x="133" y="76" width="134" height="10" rx="5" fill="#d8586d"/>
+<line x1="139" y1="90" x2="139" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="151" y1="90" x2="151" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="163" y1="90" x2="163" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="175" y1="90" x2="175" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="187" y1="90" x2="187" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="199" y1="90" x2="199" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="211" y1="90" x2="211" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="223" y1="90" x2="223" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="235" y1="90" x2="235" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="247" y1="90" x2="247" y2="120" stroke="#960c22" stroke-width="2"/>
+<line x1="259" y1="90" x2="259" y2="120" stroke="#960c22" stroke-width="2"/>
+<rect x="125" y="160" width="150" height="140" fill="#ffffff"/>
+<rect x="125" y="160" width="150" height="8" fill="#c8102e"/>
+<rect x="125" y="292" width="150" height="8" fill="#c8102e"/>
+<text x="200.0" y="194.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="22.0" fill="#c8102e" letter-spacing="0.5">BADIA</text>
+<text x="200.0" y="242.2" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">PARSLEY FLAKES</text>
+<text x="200.0" y="284.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">6/3 OZ</text>
+</svg>

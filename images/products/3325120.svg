@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Jumex JUICE PEAR MINI">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M130,110 L200.0,62 L270,110 Z" fill="#339d64"/>
+<rect x="192.0" y="48" width="16" height="18" fill="#006a31"/>
+<path d="M270,110 l22,-11.0 v235 l-22,11.0 z" fill="#005c2b"/>
+<path d="M270,110 L200.0,62 l22,-11.0 L292,99.0 Z" fill="#007034"/>
+<rect x="130" y="110" width="140" height="235" fill="#00843d"/>
+<rect x="130" y="274.5" width="140" height="70.5" fill="#5a9e3a"/>
+<rect x="140" y="128" width="120" height="145.7" rx="6" fill="#ffffff"/>
+<text x="200.0" y="154.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="22.0" fill="#00843d" letter-spacing="0.5">JUMEX</text>
+<text x="200.0" y="205.2" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">JUICE PEAR</text>
+<text x="200.0" y="222.8" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">MINI</text>
+<text x="200.0" y="267.7" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">24/200ML</text>
+</svg>

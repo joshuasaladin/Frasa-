@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Jones Dairy Farm SAUSAGE LINK CKD GLD BRN S/L 0.8 OZ">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M60,200 L340,200 L318,320 L82,320 Z" fill="#2b2b2b"/>
+<path d="M78,200 L322,200 L306,300 L94,300 Z" fill="#3c3c3c"/>
+<path d="M100,215 Q150,180 210,205 Q260,185 300,215 Q310,260 290,290 Q200,305 110,290 Q90,260 100,215 Z" fill="#b23a3a"/>
+<path d="M120,230 Q170,215 220,235 M150,265 Q200,250 260,268" stroke="#ffffff" stroke-width="5" opacity="0.5" fill="none"/>
+<rect x="120" y="60" width="160" height="130" rx="8" fill="#ffffff" stroke="#7c2529" stroke-width="4"/>
+<rect x="120" y="60" width="160" height="12" rx="4" fill="#7c2529"/>
+<text x="200.0" y="88.3" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="12.3" fill="#7c2529" letter-spacing="0.5">JONES DAIRY FARM</text>
+<text x="200.0" y="120.6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">SAUSAGE LINK CKD</text>
+<text x="200.0" y="138.3" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">GLD BRN S/L 0.8</text>
+<text x="200.0" y="156.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">OZ</text>
+<text x="200.0" y="182.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">1/10 LB</text>
+</svg>

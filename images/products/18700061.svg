@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="OH EXTRA VIRGIN OLIVE OIL 3L">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<rect x="179.0" y="40" width="42" height="34" rx="5" fill="#5a7d2a"/>
+<path d="M183.0,72 L183.0,95 C183.0,125 140.0,120 140.0,150 L140.0,341 Q140.0,355 154.0,355 L246.0,355 Q260.0,355 260.0,341 L260.0,150 C260.0,120 217.0,125 217.0,95 L217.0,72 Z" fill="#6aa84e" stroke="#487e2e" stroke-width="2"/>
+<rect x="150.0" y="155" width="12" height="180" rx="6" fill="#ffffff" opacity="0.35"/>
+<rect x="140.0" y="173" width="120" height="150" fill="#ffffff"/>
+<rect x="140.0" y="173" width="120" height="9" fill="#5a7d2a"/>
+<rect x="140.0" y="314" width="120" height="9" fill="#5a7d2a"/>
+<text x="200.0" y="209.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="22.0" fill="#5a7d2a" letter-spacing="0.5">OH</text>
+<text x="200.0" y="251.3" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">EXTRA VIRGIN</text>
+<text x="200.0" y="269.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">OLIVE OIL 3L</text>
+<text x="200.0" y="305.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">3/3 L</text>
+</svg>

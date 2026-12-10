@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Frasa Brand Catalog</title>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top">
+  <button class="menu-btn" id="menuBtn" aria-label="Show brands">☰</button>
+  <div class="logo">FRASA <span>Brand Catalog</span></div>
+  <div class="search">
+    <input id="search" type="search" placeholder="Search products, item #, brand…" autocomplete="off">
+  </div>
+  <label class="toggle"><input type="checkbox" id="inStock"> In stock only</label>
+  <select id="sort" aria-label="Sort products">
+    <option value="name">Sort: Name A–Z</option>
+    <option value="item">Sort: Item #</option>
+    <option value="priceAsc">Sort: Price low → high</option>
+    <option value="priceDesc">Sort: Price high → low</option>
+    <option value="stock">Sort: Most in stock</option>
+    <option value="ytd">Sort: Best sellers (YTD)</option>
+  </select>
+</header>
+
+<div class="layout">
+  <nav class="brands" id="brandNav" aria-label="Brands">
+    <div class="brands-head">Brands <span id="brandCount"></span></div>
+    <input id="brandFilter" type="search" placeholder="Find a brand…" autocomplete="off">
+    <ul id="brandList"></ul>
+  </nav>
+
+  <main id="main">
+    <div class="summary" id="summary"></div>
+    <div id="sections"></div>
+    <p class="empty" id="empty" hidden>No products match your search.</p>
+  </main>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="close" id="mClose" aria-label="Close">×</button>
+    <div class="m-img"><img id="mImg" alt=""></div>
+    <div class="m-info">
+      <div class="m-brand" id="mBrand"></div>
+      <h2 id="mTitle"></h2>
+      <dl id="mFacts"></dl>
+    </div>
+  </div>
+</div>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="data/catalog.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

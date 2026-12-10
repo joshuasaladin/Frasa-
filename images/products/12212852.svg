@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Daily Dut MELK VOL 3,5%">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M130,110 L200.0,62 L270,110 Z" fill="#558ce2"/>
+<rect x="192.0" y="48" width="16" height="18" fill="#2259af"/>
+<path d="M270,110 l22,-11.0 v235 l-22,11.0 z" fill="#1d4e99"/>
+<path d="M270,110 L200.0,62 l22,-11.0 L292,99.0 Z" fill="#245eba"/>
+<rect x="130" y="110" width="140" height="235" fill="#2a6fdb"/>
+<rect x="130" y="274.5" width="140" height="70.5" fill="#efe3c4"/>
+<rect x="140" y="128" width="120" height="145.7" rx="6" fill="#ffffff"/>
+<text x="200.0" y="149.3" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="17.3" fill="#2a6fdb" letter-spacing="0.5">DAILY DUT</text>
+<text x="200.0" y="211.7" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">MELK VOL 3,5%</text>
+<text x="200.0" y="267.7" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">12/1LT</text>
+</svg>

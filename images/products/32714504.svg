@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="BON COPA CHOCO CHIPS">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M115,110 L285,110 L265,340 L135,340 Z" fill="#e30613"/>
+<path d="M115,110 L285,110 L281,150 L119,150 Z" fill="#6b3a22"/>
+<ellipse cx="200" cy="110" rx="88" ry="20" fill="#b6050f"/>
+<ellipse cx="200" cy="104" rx="88" ry="20" fill="#e93842"/>
+<rect x="138" y="160" width="124" height="150" rx="8" fill="#ffffff"/>
+<text x="200.0" y="186.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="22.0" fill="#e30613" letter-spacing="0.5">BON</text>
+<text x="200.0" y="238.3" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">COPA CHOCO</text>
+<text x="200.0" y="256.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">CHIPS</text>
+<text x="200.0" y="302.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">16/6.5 OZ</text>
+</svg>

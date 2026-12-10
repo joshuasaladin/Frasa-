@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="BON CREAM BAR PASSION FRUIT &amp; CREAM">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<g transform="rotate(-12 200 210)">
+<path d="M40,150 L60,150 L60,270 L40,270 L48,255 L40,240 L48,225 L40,210 L48,195 L40,180 L48,165 Z" fill="#b6050f"/>
+<path d="M360,150 L340,150 L340,270 L360,270 L352,255 L360,240 L352,225 L360,210 L352,195 L360,180 L352,165 Z" fill="#b6050f"/>
+<rect x="58" y="150" width="284" height="120" rx="6" fill="#e30613"/>
+<rect x="58" y="244" width="284" height="26" fill="#efe3c4"/>
+<rect x="90" y="160" width="220" height="80" rx="8" fill="#ffffff"/>
+</g>
+<g transform="rotate(-12 200 210)">
+<text x="200" y="184.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="22.0" fill="#e30613" letter-spacing="0.5">BON</text>
+<text x="200" y="210.3" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">CREAM BAR PASSION FRUIT</text>
+<text x="200" y="228.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">&amp; CREAM</text>
+</g>
+</svg>

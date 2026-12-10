@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Santo Domingo ROASTED GROUND COFFEE POUCH">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M120,70 L280,70 Q292,207.5 286,345 L114,345 Q108,207.5 120,70 Z" fill="#6b3e26"/>
+<rect x="120" y="70" width="160" height="20" fill="#56321e"/>
+<circle cx="134" cy="100" r="5" fill="#ffffff"/>
+<rect x="132" y="118" width="136" height="165" rx="8" fill="#ffffff"/>
+<ellipse cx="200" cy="315" rx="48" ry="16" fill="#6b3a22"/>
+<text x="200.0" y="135.2" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="13.2" fill="#6b3e26" letter-spacing="0.5">SANTO DOMINGO</text>
+<text x="200.0" y="199.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">ROASTED GROUND</text>
+<text x="200.0" y="217.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">COFFEE POUCH</text>
+<text x="200.0" y="275.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">64/3 OZ</text>
+</svg>

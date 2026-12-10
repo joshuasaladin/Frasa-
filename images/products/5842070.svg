@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Betty Crocker BISQUICK">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M285,55 l26,-15.6 v290 l-26,15.6 z" fill="#961216"/>
+<path d="M115,55 l26,-15.6 h170 l-26,15.6 z" fill="#e15258"/>
+<rect x="115" y="55" width="170" height="290" fill="#d71920"/>
+<rect x="115" y="311" width="170" height="34" fill="#e77579" opacity="0.9"/>
+<rect x="127" y="95" width="146" height="200" rx="8" fill="#ffffff"/>
+<text x="200.0" y="115.6" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="14.6" fill="#d71920" letter-spacing="0.5">BETTY CROCKER</text>
+<text x="200.0" y="205.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">BISQUICK</text>
+<text x="200.0" y="289.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">12/20 OZ</text>
+</svg>

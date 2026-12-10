@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Old El Paso CARB ADV. SHELLS 10CT">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M285,55 l26,-15.6 v290 l-26,15.6 z" fill="#8c0b20"/>
+<path d="M115,55 l26,-15.6 h170 l-26,15.6 z" fill="#d64c62"/>
+<rect x="115" y="55" width="170" height="290" fill="#c8102e"/>
+<rect x="115" y="311" width="170" height="34" fill="#de7082" opacity="0.9"/>
+<rect x="127" y="95" width="146" height="200" rx="8" fill="#ffffff"/>
+<text x="200.0" y="118.3" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="17.3" fill="#c8102e" letter-spacing="0.5">OLD EL PASO</text>
+<text x="200.0" y="197.9" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">CARB ADV. SHELLS</text>
+<text x="200.0" y="215.6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">10CT</text>
+<text x="200.0" y="289.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">6/4.6 OZ</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Häagen-Dazs CARAMEL WAFFLE">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M115,110 L285,110 L265,340 L135,340 Z" fill="#5b1f3a"/>
+<path d="M115,110 L285,110 L281,150 L119,150 Z" fill="#f2c12e"/>
+<ellipse cx="200" cy="110" rx="88" ry="20" fill="#49192e"/>
+<ellipse cx="200" cy="104" rx="88" ry="20" fill="#7c4c61"/>
+<rect x="138" y="160" width="124" height="150" rx="8" fill="#ffffff"/>
+<text x="200.0" y="178.2" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="14.2" fill="#5b1f3a" letter-spacing="0.5">HÄAGEN-DAZS</text>
+<text x="200.0" y="234.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">CARAMEL</text>
+<text x="200.0" y="252.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">WAFFLE</text>
+<text x="200.0" y="302.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">8/PINT</text>
+</svg>

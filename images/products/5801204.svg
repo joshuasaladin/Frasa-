@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Häagen-Dazs RUM RAISIN BULK">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<path d="M95,120 Q200,10 305,120" fill="none" stroke="#9aa0a6" stroke-width="6"/>
+<path d="M95,120 L305,120 L285,345 L115,345 Z" fill="#5b1f3a"/>
+<rect x="92" y="108" width="216" height="24" rx="6" fill="#49192e"/>
+<rect x="120" y="150" width="160" height="160" rx="10" fill="#ffffff"/>
+<rect x="120" y="292" width="160" height="18" rx="4" fill="#5b6fd6"/>
+<text x="200.0" y="174.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="18.0" fill="#5b1f3a" letter-spacing="0.5">HÄAGEN-DAZS</text>
+<text x="200.0" y="233.1" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">RUM RAISIN BULK</text>
+<text x="200.0" y="286.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">2 1/2 GAL</text>
+</svg>

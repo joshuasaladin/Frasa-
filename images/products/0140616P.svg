@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Badia CAJUN SEASONING">
+<rect width="400" height="400" fill="#ffffff"/>
+<ellipse cx="200" cy="362" rx="140" ry="14" fill="#000000" opacity="0.08"/>
+<rect x="110" y="115" width="180" height="225" rx="26" fill="#e38595" stroke="#bd5f6e" stroke-width="2"/>
+<rect x="120" y="129" width="14" height="185" rx="7" fill="#ffffff" opacity="0.35"/>
+<rect x="118" y="71" width="164" height="48" rx="8" fill="#c8102e"/>
+<rect x="118" y="71" width="164" height="10" rx="5" fill="#d8586d"/>
+<line x1="124" y1="85" x2="124" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="136" y1="85" x2="136" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="148" y1="85" x2="148" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="160" y1="85" x2="160" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="172" y1="85" x2="172" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="184" y1="85" x2="184" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="196" y1="85" x2="196" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="208" y1="85" x2="208" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="220" y1="85" x2="220" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="232" y1="85" x2="232" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="244" y1="85" x2="244" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="256" y1="85" x2="256" y2="115" stroke="#960c22" stroke-width="2"/>
+<line x1="268" y1="85" x2="268" y2="115" stroke="#960c22" stroke-width="2"/>
+<rect x="110" y="155" width="180" height="145" fill="#ffffff"/>
+<rect x="110" y="155" width="180" height="8" fill="#c8102e"/>
+<rect x="110" y="292" width="180" height="8" fill="#c8102e"/>
+<text x="200.0" y="189.0" text-anchor="middle" font-family="Arial Black, Helvetica, Arial, sans-serif" font-weight="900" font-size="22.0" fill="#c8102e" letter-spacing="0.5">BADIA</text>
+<text x="200.0" y="239.7" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="15" fill="#1d1d1f">CAJUN SEASONING</text>
+<text x="200.0" y="284.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#1d1d1f" opacity="0.7">1/23 OZ</text>
+</svg>
