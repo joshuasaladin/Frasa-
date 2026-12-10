@@ -17,7 +17,7 @@
   const byId = new Map(products.map((p) => [p.id, p]));
 
   const state = { q: "", brand: "", inStock: false, sort: "name", photo: "" };
-  const hasPhoto = (p) => p.img.startsWith("photos/");
+  const hasPhoto = (p) => p.ph;
 
   function stockBadge(q) {
     const n = Number(q) || 0;

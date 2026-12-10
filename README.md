@@ -24,13 +24,25 @@ or database is needed.
 This rebuilds `data/catalog.js` and the product images.
 
 ## Product images
-Every product gets a drawn image on a white background in `images/products/`.
-The package shape (jar, can, bottle, bag, box, …) is chosen from the description,
-and the label shows the brand and product name.
+Each product shows a real photo when there is one in `photos/` named after its item
+number (`photos/111173.jpg`, `.png`, `.jpeg` or `.webp`); otherwise it shows a drawn
+placeholder from `images/products/`.
 
-To use a real photo, save it in `photos/` named after the item number
-(`photos/111173.jpg`, `.png` or `.webp`, ideally on a white background) and run the
-build script again. Real photos always replace the drawn image.
+**To fix a wrong photo or add a missing one** (no tools needed):
+1. On GitHub, open the `photos/` folder on the branch Render deploys.
+2. Choose **Add file → Upload files** and upload the photo named with the item
+   number, for example `7100075.jpg`. To replace a wrong photo, upload one with the
+   same name (it overwrites the old one).
+3. Commit. Render redeploys within a few minutes and the new photo shows.
+
+To remove a wrong photo without a replacement, delete its file from `photos/`.
+
+Photos were collected from manufacturers' public product pages and Target's public
+product listing; `data/photo_sources.json` records where each one came from and
+what it matched. Use the "Still needs photo" filter on the site to see products
+without one. The tools in `tools/` (`crawl_site.py`, `slug_match.py`,
+`match_brand.py`, `fetch_photos.py`, `share_photos.py`) can collect more; photos
+you upload yourself are never overwritten by them.
 
 ## Hosting on Render
 The site runs on Render as a small Node web service (`server.js`) that asks for a

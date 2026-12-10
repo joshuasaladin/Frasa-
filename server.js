@@ -20,7 +20,8 @@ function authorized(req) {
   const h = req.headers.authorization || "";
   if (!h.startsWith("Basic ")) return false;
   const [u, ...rest] = Buffer.from(h.slice(6), "base64").toString().split(":");
-  return safeEq(u, USER) & safeEq(rest.join(":"), PASS);
+  const okUser = safeEq(u, USER), okPass = safeEq(rest.join(":"), PASS);
+  return okUser && okPass;
 }
 
 http.createServer((req, res) => {
@@ -31,6 +32,12 @@ http.createServer((req, res) => {
     return res.end("Login required");
   }
   let rel = decodeURIComponent(new URL(req.url, "http://x").pathname).replace(/^\/+/, "") || "index.html";
+  // /img/<item>: a real photo from photos/ if one exists, otherwise the drawn image.
+  const m = rel.match(/^img\/([A-Za-z0-9_-]+)$/);
+  if (m) {
+    const found = ["jpg", "jpeg", "png", "webp"].map((e) => `photos/${m[1]}.${e}`).find((f) => fs.existsSync(path.join(ROOT, f)));
+    rel = found || `images/products/${m[1]}.svg`;
+  }
   const file = path.normalize(path.join(ROOT, rel));
   const allowed = file.startsWith(ROOT + path.sep) && PUBLIC.some((p) => rel === p || rel.startsWith(p + "/"));
   if (!allowed) { res.writeHead(404, headers); return res.end("Not found"); }
@@ -38,7 +45,7 @@ http.createServer((req, res) => {
     if (err) { res.writeHead(404, headers); return res.end("Not found"); }
     const ext = path.extname(file).toLowerCase();
     res.writeHead(200, { ...headers, "Content-Type": TYPES[ext] || "application/octet-stream",
-      "Cache-Control": ext === ".html" || rel === "data/catalog.js" ? "no-cache" : "private, max-age=86400" });
+      "Cache-Control": ext === ".html" || rel === "data/catalog.js" || m ? "no-cache" : "private, max-age=86400" });
     res.end(buf);
   });
 }).listen(PORT, () => console.log("Frasa catalog listening on " + PORT));

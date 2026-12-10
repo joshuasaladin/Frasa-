@@ -13,6 +13,14 @@
   "source": "rolandfoods.com",
   "url": "https://rolandfoods.com/product_images/71520-bamboo-skewers-10-x-4mm-main-600.png"
  },
+ "0051822P": {
+  "match": "Flat Fillets of Anchovies in Olive Oil",
+  "page": "https://rolandfoods.com/product/18220-flat-fillets-of-anchovies-in-olive-oil",
+  "score": 2.0,
+  "shared_from": "518220",
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/18220-flat-fillets-of-anchovies-in-olive-oil-main-600.png"
+ },
  "0051824P": {
   "match": "Rolled Anchovies with Capers in Olive Oil",
   "page": "https://rolandfoods.com/product/18226-rolled-anchovies-with-capers-in-olive-oil",
@@ -69,6 +77,14 @@
   "source": "rolandfoods.com",
   "url": "https://rolandfoods.com/product_images/72270-pork-flavor-ramen-main-600.png"
  },
+ "0052400P": {
+  "match": "Smoked Mussels",
+  "page": "https://rolandfoods.com/product/24002-smoked-mussels",
+  "score": 2.0,
+  "shared_from": "524002",
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/24002-smoked-mussels-main-600.png"
+ },
  "0052452P": {
   "match": "Premium Smoked Oysters",
   "page": "https://rolandfoods.com/product/24520-premium-smoked-oysters",
@@ -90,6 +106,14 @@
   "source": "rolandfoods.com",
   "url": "https://rolandfoods.com/product_images/12510-sardines-in-soybean-oil-main-600.png"
  },
+ "0053116P": {
+  "match": "Sardines with Chili Pepper",
+  "page": "https://rolandfoods.com/product/13116-sardines-with-chili-pepper",
+  "score": 2.0,
+  "shared_from": "513116",
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/13116-sardines-with-chili-pepper-main-600.png"
+ },
  "0053310P": {
   "match": "Skinless & Boneless Mackerel Fillets in Soybean Oil |\u2026",
   "page": "https://rolandfoods.com/product/23310-skinless-boneless-mackerel-fillets-in-soybean-oil",
@@ -103,6 +127,14 @@
   "score": 1.25,
   "source": "rolandfoods.com",
   "url": "https://rolandfoods.com/product_images/74026-bamboo-toothpicks-main-600.png"
+ },
+ "0055220P": {
+  "match": "Skinless & Boneless Sardines in Olive Oil",
+  "page": "https://rolandfoods.com/product/15220-skinless-boneless-sardines-in-olive-oil",
+  "score": 2.0,
+  "shared_from": "515220",
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/15220-skinless-boneless-sardines-in-olive-oil-main-600.png"
  },
  "0056062P": {
   "match": "Escargots, Very Large Snails",
@@ -131,6 +163,14 @@
   "score": 1.05,
   "source": "rolandfoods.com",
   "url": "https://rolandfoods.com/product_images/87187-sweet-thai-style-chili-sauce-main-600.png"
+ },
+ "0058710P": {
+  "match": "Hoisin Sauce",
+  "page": "https://rolandfoods.com/product/87100-hoisin-sauce",
+  "score": 2.0,
+  "shared_from": "587100",
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87100-hoisin-sauce-main-600.png"
  },
  "0140294P": {
   "match": "Chocolate Sprinkles",
@@ -2995,6 +3035,62 @@
   "source": "sparklingice.com",
   "url": "https://www.sparklingice.com/wp-content/uploads/2024/11/Classics-Fruit-Punch-02-1.webp"
  },
+ "3311020": {
+  "match": "Jugo Jumex Tomate",
+  "page": "https://jumex.com/producto/jumex-tomate/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2025/05/flavorTomate-format960-1.png"
+ },
+ "3320602": {
+  "match": "Jumex N\u00e9ctar\u00ae Manzana",
+  "page": "https://jumex.com/producto/jumex-nectar-manzana/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2026/11/Jumex-05-scaled.png"
+ },
+ "3320605": {
+  "match": "Jugo Jumex Durazno",
+  "page": "https://jumex.com/producto/jumex-durazno/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2025/05/flavorDurazno-format460-1.png"
+ },
+ "3320606": {
+  "match": "Jumex\u00ae Guayaba",
+  "page": "https://jumex.com/producto/jumex-guayaba/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2025/05/flavorGuayaba-format413-1.png"
+ },
+ "3320611": {
+  "match": "Jugo Jumex Pi\u00f1a",
+  "page": "https://jumex.com/producto/jumex-coco-pina/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2025/05/flavorPina-coco-format475-1.png"
+ },
+ "3320614": {
+  "match": "Jumex\u00ae Uva",
+  "page": "https://jumex.com/producto/jumex-uva/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2025/05/flavorUva-format1890-1.png"
+ },
+ "3325102": {
+  "match": "Jumex N\u00e9ctar\u00ae Manzana",
+  "page": "https://jumex.com/producto/jumex-nectar-manzana/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2026/11/Jumex-05-scaled.png"
+ },
+ "3340207": {
+  "match": "Jumex N\u00e9ctar\u00ae Manzana",
+  "page": "https://jumex.com/producto/jumex-nectar-manzana/",
+  "score": 1.25,
+  "source": "jumex.com",
+  "url": "https://jumex.com/wp-content/uploads/2026/11/Jumex-05-scaled.png"
+ },
  "3901472": {
   "match": "Pear Halves in 100% Juice",
   "page": "https://www.delmonte.com/products/fruits/pears/pear-halves-100-juice",
@@ -3260,6 +3356,14 @@
   "score": 2.0,
   "source": "rolandfoods.com (item code)",
   "url": "https://rolandfoods.com/product_images/42533-sliced-water-chestnuts-main-600.png"
+ },
+ "544040": {
+  "match": "Button Mushrooms Pieces and Stems",
+  "page": "https://rolandfoods.com/product/44300-button-mushrooms-pieces-and-stems",
+  "score": 2.0,
+  "shared_from": "544300",
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/44300-button-mushrooms-pieces-and-stems-main-600.png"
  },
  "544300": {
   "match": "Button Mushrooms Pieces and Stems",

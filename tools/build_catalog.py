@@ -112,7 +112,8 @@ def main():
             "$": round(float(price), 2) if isinstance(price, (int, float)) else None,
             "y": get(r, "Item YTD Quantity"),
             "l": last,
-            "img": find_photo(item) or f"images/products/{fname}",
+            "img": f"img/{item}",
+            "ph": bool(find_photo(item)),
         })
         ps = photo_src.get(item)
         if find_photo(item) and ps:
