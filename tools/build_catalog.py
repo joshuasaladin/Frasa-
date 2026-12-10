@@ -71,6 +71,9 @@ def main():
         i = col.get(name)
         return r[i] if i is not None and i < len(r) else None
 
+    srcfile = os.path.join(ROOT, "data", "photo_sources.json")
+    photo_src = json.load(open(srcfile)) if os.path.exists(srcfile) else {}
+
     out_dir = os.path.join(ROOT, "images", "products")
     os.makedirs(out_dir, exist_ok=True)
     keep = set()
@@ -111,6 +114,10 @@ def main():
             "l": last,
             "img": find_photo(item) or f"images/products/{fname}",
         })
+        ps = photo_src.get(item)
+        if find_photo(item) and ps:
+            products[-1]["src"] = {"m": ps.get("match"), "s": ps.get("source"), "pg": ps.get("page"),
+                                   "k": ps.get("score"), "lock": ps.get("locked", False)}
 
     for f in os.listdir(out_dir):  # drop images of items no longer in the sheet
         if f.endswith(".svg") and f not in keep:

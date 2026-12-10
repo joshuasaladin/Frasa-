@@ -16,7 +16,8 @@
   const brandCodes = Object.keys(C.brands).sort((a, b) => brandName(a).localeCompare(brandName(b)));
   const byId = new Map(products.map((p) => [p.id, p]));
 
-  const state = { q: "", brand: "", inStock: false, sort: "name" };
+  const state = { q: "", brand: "", inStock: false, sort: "name", photo: "" };
+  const hasPhoto = (p) => p.img.startsWith("photos/");
 
   function stockBadge(q) {
     const n = Number(q) || 0;
@@ -39,6 +40,7 @@
     return products.filter((p) =>
       (!state.brand || p.b === state.brand) &&
       (!state.inStock || (Number(p.q) || 0) > 0) &&
+      (!state.photo || (state.photo === "real") === hasPhoto(p)) &&
       terms.every((t) => p.hay.includes(t)));
   }
 
@@ -109,6 +111,7 @@
       ["On hand", num(p.q)],
       ["YTD qty sold", num(p.y)],
       ["Last sold", fmtDate(p.l)],
+      ["Image", hasPhoto(p) ? (p.src && p.src.s ? `Photo from ${p.src.s}` + (p.src.m ? ` (matched “${p.src.m}”)` : "") : "Photo") : "Drawn placeholder (no photo yet)"],
     ];
     $("mFacts").innerHTML = facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("");
     $("modal").hidden = false;
@@ -121,6 +124,7 @@
   $("search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; render(); }, 120); });
   $("inStock").addEventListener("change", (e) => { state.inStock = e.target.checked; render(); });
   $("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+  $("photoFilter").addEventListener("change", (e) => { state.photo = e.target.value; render(); });
   $("brandFilter").addEventListener("input", renderNav);
   $("brandList").addEventListener("click", (e) => {
     const a = e.target.closest("a[data-brand]");
