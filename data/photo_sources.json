@@ -1,4 +1,137 @@
 {
+ "0051504P": {
+  "match": "Bamboo Skewers 10\" x 4mm",
+  "page": "https://rolandfoods.com/product/71520-bamboo-skewers-10-x-4mm",
+  "score": 0.67,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/71520-bamboo-skewers-10-x-4mm-main-600.png"
+ },
+ "0051508P": {
+  "match": "Bamboo Skewers 10\" x 4mm",
+  "page": "https://rolandfoods.com/product/71520-bamboo-skewers-10-x-4mm",
+  "score": 0.67,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/71520-bamboo-skewers-10-x-4mm-main-600.png"
+ },
+ "0051824P": {
+  "match": "Rolled Anchovies with Capers in Olive Oil",
+  "page": "https://rolandfoods.com/product/18226-rolled-anchovies-with-capers-in-olive-oil",
+  "score": 1.05,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/18226-rolled-anchovies-with-capers-in-olive-oil-main-600.png"
+ },
+ "0052120P": {
+  "match": "Sardines in Olive Oil",
+  "page": "https://rolandfoods.com/product/12122-plain-sardines-in-olive-oil",
+  "score": 1.25,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/12122-sardines-in-olive-oil-main-600.png"
+ },
+ "0052200P": {
+  "match": "Chicken Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72200-chicken-flavor-ramen",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/72200-chicken-flavor-ramen-main-600.png"
+ },
+ "0052210P": {
+  "match": "Beef Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72210-beef-flavor-ramen",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/72210-beef-flavor-ramen-main-600.png"
+ },
+ "0052220P": {
+  "match": "Shrimp Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72220-shrimp-flavor-ramen",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/72220-shrimp-flavor-ramen-main-600.png"
+ },
+ "0052230P": {
+  "match": "Mushroom Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72230-mushroom-flavor-ramen",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/72230-mushroom-flavor-ramen-main-600.png"
+ },
+ "0052240P": {
+  "match": "Crab Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72240-crab-flavor-ramen",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/72240-crab-flavor-ramen-main-600.png"
+ },
+ "0052270P": {
+  "match": "Pork Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72270-pork-flavor-ramen",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/72270-pork-flavor-ramen-main-600.png"
+ },
+ "0052452P": {
+  "match": "Premium Smoked Oysters",
+  "page": "https://rolandfoods.com/product/24520-premium-smoked-oysters",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/24520-premium-smoked-oysters-main-600.png"
+ },
+ "0052454P": {
+  "match": "Medium Smoked Oysters in Oil",
+  "page": "https://rolandfoods.com/product/24540-medium-smoked-oysters-in-oil",
+  "score": 1.25,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/24540-medium-smoked-oysters-in-oil-main-600.png"
+ },
+ "0052510P": {
+  "match": "Sardines in Soybean Oil",
+  "page": "https://rolandfoods.com/product/12510-sardines-in-soybean-oil",
+  "score": 0.94,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/12510-sardines-in-soybean-oil-main-600.png"
+ },
+ "0053310P": {
+  "match": "Skinless & Boneless Mackerel Fillets in Soybean Oil |\u2026",
+  "page": "https://rolandfoods.com/product/23310-skinless-boneless-mackerel-fillets-in-soybean-oil",
+  "score": 0.62,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/23310-skinless-boneless-mackerel-fillets-in-soybean-oil-main-600.png"
+ },
+ "0054026P": {
+  "match": "Bamboo Toothpicks",
+  "page": "https://rolandfoods.com/product/74026-bamboo-toothpicks",
+  "score": 1.25,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/74026-bamboo-toothpicks-main-600.png"
+ },
+ "0056062P": {
+  "match": "Escargots, Very Large Snails",
+  "page": "https://rolandfoods.com/product/26062-very-large-snails",
+  "score": 0.94,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/26062-escargots-very-large-snails-main-600.png"
+ },
+ "0057142P": {
+  "match": "Toasted Sesame Oil",
+  "page": "https://rolandfoods.com/product/87162-toasted-sesame-oil",
+  "score": 0.92,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/87162-toasted-sesame-oil-main-600.png"
+ },
+ "0057150P": {
+  "match": "Bamboo Skewers 10\" x 4mm",
+  "page": "https://rolandfoods.com/product/71520-bamboo-skewers-10-x-4mm",
+  "score": 0.67,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/71520-bamboo-skewers-10-x-4mm-main-600.png"
+ },
+ "0057192P": {
+  "match": "Sweet Thai-Style Chili Sauce",
+  "page": "https://rolandfoods.com/product/87187-sweet-thai-style-chili-sauce",
+  "score": 1.05,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/87187-sweet-thai-style-chili-sauce-main-600.png"
+ },
  "0140294P": {
   "match": "Chocolate Sprinkles",
   "page": "https://badiaspices.com/product/chocolate-sprinkles-123-oz/",
@@ -2862,12 +2995,82 @@
   "source": "sparklingice.com",
   "url": "https://www.sparklingice.com/wp-content/uploads/2024/11/Classics-Fruit-Punch-02-1.webp"
  },
+ "3901472": {
+  "match": "Pear Halves in 100% Juice",
+  "page": "https://www.delmonte.com/products/fruits/pears/pear-halves-100-juice",
+  "score": 0.92,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/pearhalves-100juice.png"
+ },
+ "3902184": {
+  "match": "Peas & Carrots",
+  "page": "https://www.delmonte.com/products/vegetables/peas/peas-carrots",
+  "score": 1.25,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/f7cb81800958a86ed34dc5422d49229e8e469e87.jpg"
+ },
+ "3902195": {
+  "match": "Sliced Carrots",
+  "page": "https://www.delmonte.com/products/vegetables/carrots/sliced-carrots",
+  "score": 1.25,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/0d1a2ff9bb217c3c7cb61ea0f45267bc64e1235f.jpg"
+ },
+ "3902198": {
+  "match": "Sliced Beets",
+  "page": "https://www.delmonte.com/products/vegetables/beets/sliced-beets",
+  "score": 1.25,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/37871bb52b7fd8e515852c277d2dc21b1486512a.jpg"
+ },
+ "3904724": {
+  "match": "Sliced Beets",
+  "page": "https://www.delmonte.com/products/vegetables/beets/sliced-beets",
+  "score": 1.25,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/37871bb52b7fd8e515852c277d2dc21b1486512a.jpg"
+ },
+ "3911770": {
+  "match": "Peas & Carrots",
+  "page": "https://www.delmonte.com/products/vegetables/peas/peas-carrots",
+  "score": 1.25,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/f7cb81800958a86ed34dc5422d49229e8e469e87.jpg"
+ },
  "3913867": {
   "match": "del monte golden sweet whole kernel corn",
   "page": "https://www.target.com/p/del-monte-golden-sweet-whole-kernel-corn/-/A-94669612",
   "score": 0.85,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_ac01f32c-595a-413f-b6b3-905575656565?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "3914067": {
+  "match": "Harvest Selects\u00ae Blue Lake\u00ae Whole Green Beans",
+  "page": "https://www.delmonte.com/products/vegetables/beans/blue-laker-whole-green-beans",
+  "score": 0.68,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/bluelakewholegreenbeans.png"
+ },
+ "3916289": {
+  "match": "Fresh Cut\u00ae Blue Lake\u00ae French Style Green Beans",
+  "page": "https://www.delmonte.com/products/vegetables/beans/blue-laker-french-style-green-beans",
+  "score": 0.62,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/9e032bb31ec35e6436d5057ad4e27126214d854a.jpg"
+ },
+ "3916301": {
+  "match": "Golden Sweet Corn Cream Style",
+  "page": "https://www.delmonte.com/products/vegetables/corn/cream-style-golden-sweet-corn",
+  "score": 0.69,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/db61facee60e4613833184aecfeed050caf54173.jpg"
+ },
+ "3916302": {
+  "match": "Golden Sweet Whole Kernel Corn No Salt Added",
+  "page": "https://www.delmonte.com/products/vegetables/corn/golden-sweet-whole-kernel-corn-no-salt-added",
+  "score": 0.88,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/38c8dd15e7814ca826e059317122161ec9a333d2.jpg"
  },
  "3916308": {
   "match": "del monte sweet peas",
@@ -2876,12 +3079,439 @@
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_146695bc-047a-40c7-9be1-0077a147e29f?wid=800&hei=800&qlt=85&fmt=pjpeg"
  },
+ "3916499": {
+  "match": "Fresh Cut\u00ae Blue Lake\u00ae Cut Green Beans",
+  "page": "https://www.delmonte.com/products/vegetables/beans/blue-laker-cut-green-beans",
+  "score": 0.75,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/5981ba9e9e69251a0ee3beeb64f9a96cd000cc81.jpg"
+ },
+ "3916507": {
+  "match": "Golden Sweet Corn Cream Style",
+  "page": "https://www.delmonte.com/products/vegetables/corn/cream-style-golden-sweet-corn",
+  "score": 0.69,
+  "source": "delmonte.com",
+  "url": "https://www.delmonte.com/sites/default/files/db61facee60e4613833184aecfeed050caf54173.jpg"
+ },
  "3916515": {
   "match": "del monte sweet peas",
   "page": "https://www.target.com/p/del-monte-sweet-peas/-/A-94669608",
   "score": 1.25,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_146695bc-047a-40c7-9be1-0077a147e29f?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "512120": {
+  "match": "Sardines in Olive Oil",
+  "page": "https://rolandfoods.com/product/12120-sardines-in-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/12120-sardines-in-olive-oil-main-600.png"
+ },
+ "513116": {
+  "match": "Sardines with Chili Pepper",
+  "page": "https://rolandfoods.com/product/13116-sardines-with-chili-pepper",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/13116-sardines-with-chili-pepper-main-600.png"
+ },
+ "515220": {
+  "match": "Skinless & Boneless Sardines in Olive Oil",
+  "page": "https://rolandfoods.com/product/15220-skinless-boneless-sardines-in-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/15220-skinless-boneless-sardines-in-olive-oil-main-600.png"
+ },
+ "516010": {
+  "match": "Sardines in Tomato Sauce",
+  "page": "https://rolandfoods.com/product/16010-sardines-in-tomato-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/16010-sardines-in-tomato-sauce-main-600.png"
+ },
+ "516020": {
+  "match": "Sardines in Tomato Sauce",
+  "page": "https://rolandfoods.com/product/16010-sardines-in-tomato-sauce",
+  "score": 1.25,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/16010-sardines-in-tomato-sauce-main-600.png"
+ },
+ "516037": {
+  "match": "Sardines in Tomato Sauce",
+  "page": "https://rolandfoods.com/product/16037-sardines-in-tomato-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/16037-sardines-in-tomato-sauce-main-600.png"
+ },
+ "518200": {
+  "match": "Flat Fillets of Anchovies in Olive Oil",
+  "page": "https://rolandfoods.com/product/18200-flat-fillets-of-anchovies-in-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/18200-flat-fillets-of-anchovies-in-olive-oil-main-600.png"
+ },
+ "518220": {
+  "match": "Flat Fillets of Anchovies in Olive Oil",
+  "page": "https://rolandfoods.com/product/18220-flat-fillets-of-anchovies-in-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/18220-flat-fillets-of-anchovies-in-olive-oil-main-600.png"
+ },
+ "518224": {
+  "match": "Rolled Fillets of Anchovies with Capers in Olive Oil |\u2026",
+  "page": "https://rolandfoods.com/product/18224-rolled-anchovies-with-capers-in-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/18224-rolled-fillets-of-anchovies-with-capers-in-olive-oil-main-600.png"
+ },
+ "521204": {
+  "match": "Boiled Baby Clams",
+  "page": "https://rolandfoods.com/product/21204-boiled-baby-clams",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/21204-boiled-baby-clams-main-600.png"
+ },
+ "522101": {
+  "match": "Crab Meat in Water",
+  "page": "https://rolandfoods.com/product/22101-crab-meat-in-water",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/22101-crab-meat-in-water-main-600.png"
+ },
+ "522180": {
+  "match": "White Crab Meat",
+  "page": "https://rolandfoods.com/product/22180-white-crab-meat",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/22180-white-crab-meat-main-600.png"
+ },
+ "523310": {
+  "match": "Skinless & Boneless Mackerel Fillets in Soybean Oil |\u2026",
+  "page": "https://rolandfoods.com/product/23310-skinless-boneless-mackerel-fillets-in-soybean-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/23310-skinless-boneless-mackerel-fillets-in-soybean-oil-main-600.png"
+ },
+ "523432": {
+  "match": "Jack Mackerel in Water",
+  "page": "https://rolandfoods.com/product/23432-jack-mackerel-in-water",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/23432-jack-mackerel-in-water-main-600.png"
+ },
+ "524002": {
+  "match": "Smoked Mussels",
+  "page": "https://rolandfoods.com/product/24002-smoked-mussels",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/24002-smoked-mussels-main-600.png"
+ },
+ "524540": {
+  "match": "Medium Smoked Oysters in Oil",
+  "page": "https://rolandfoods.com/product/24540-medium-smoked-oysters-in-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/24540-medium-smoked-oysters-in-oil-main-600.png"
+ },
+ "524812": {
+  "match": "Boiled Oysters in Water",
+  "page": "https://rolandfoods.com/product/24812-boiled-oysters-in-water",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/24812-boiled-oysters-in-water-main-600.png"
+ },
+ "525138": {
+  "match": "Picnic Shrimp in Water",
+  "page": "https://rolandfoods.com/product/25138-picnic-shrimp-in-water",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/25138-picnic-shrimp-in-water-main-600.png"
+ },
+ "526062": {
+  "match": "Escargots, Very Large Snails",
+  "page": "https://rolandfoods.com/product/26062-very-large-snails",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/26062-escargots-very-large-snails-main-600.png"
+ },
+ "540242": {
+  "match": "Jumbo Artichoke Hearts",
+  "page": "https://rolandfoods.com/product/40242-jumbo-artichoke-hearts",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/40242-jumbo-artichoke-hearts-main-600.png"
+ },
+ "540540": {
+  "match": "Medium Artichoke Hearts",
+  "page": "https://rolandfoods.com/product/40540-medium-artichoke-hearts",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/40540-medium-artichoke-hearts-main-600.png"
+ },
+ "542000": {
+  "match": "Sliced Bamboo Shoots",
+  "page": "https://rolandfoods.com/product/42000-sliced-bamboo-shoots",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/42000-sliced-bamboo-shoots-main-600.png"
+ },
+ "542533": {
+  "match": "Sliced Water Chestnuts",
+  "page": "https://rolandfoods.com/product/42533-sliced-water-chestnuts",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/42533-sliced-water-chestnuts-main-600.png"
+ },
+ "544300": {
+  "match": "Button Mushrooms Pieces and Stems",
+  "page": "https://rolandfoods.com/product/44300-button-mushrooms-pieces-and-stems",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/44300-button-mushrooms-pieces-and-stems-main-600.png"
+ },
+ "544400": {
+  "match": "Button Mushrooms Pieces and Stems",
+  "page": "https://rolandfoods.com/product/44400-button-mushrooms-pieces-and-stems",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/44400-button-mushrooms-pieces-and-stems-main-600.png"
+ },
+ "545100": {
+  "match": "Small Baby Corn",
+  "page": "https://rolandfoods.com/product/45100-small-baby-corn",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/45100-small-baby-corn-main-600.png"
+ },
+ "545106": {
+  "match": "Cut Baby Corn",
+  "page": "https://rolandfoods.com/product/45106-cut-baby-corn",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/45106-cut-baby-corn-main-600.png"
+ },
+ "545430": {
+  "match": "Cocktail Onions",
+  "page": "https://rolandfoods.com/product/45430-cocktail-onions",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/45430-cocktail-onions-main-600.png"
+ },
+ "561210": {
+  "match": "Mango Slices in Light Syrup",
+  "page": "https://rolandfoods.com/product/61210-mango-slices-in-light-syrup",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/61210-mango-slices-in-light-syrup-main-600.png"
+ },
+ "570032": {
+  "match": "Capote Capers",
+  "page": "https://rolandfoods.com/product/70032-capote-capers",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70032-capote-capers-main-600.png"
+ },
+ "570034": {
+  "match": "Surfine Capers",
+  "page": "https://rolandfoods.com/product/70034-surfine-capers",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70034-surfine-capers-main-600.png"
+ },
+ "570050": {
+  "match": "Capote Capers",
+  "page": "https://rolandfoods.com/product/70050-capote-capers",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70050-capote-capers-main-600.png"
+ },
+ "570246": {
+  "match": "Major Grey's Mango Chutney",
+  "page": "https://rolandfoods.com/product/70246-major-greys-mango-chutney",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70246-major-greys-mango-chutney-main-600.png"
+ },
+ "570540": {
+  "match": "Balsamic Vinegar of Modena",
+  "page": "https://rolandfoods.com/product/70540-balsamic-vinegar-of-modena",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70540-balsamic-vinegar-of-modena-main-600.png"
+ },
+ "570542": {
+  "match": "Balsamic Vinegar of Modena",
+  "page": "https://rolandfoods.com/product/70542-balsamic-vinegar-of-modena",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70542-balsamic-vinegar-of-modena-main-600.png"
+ },
+ "570626": {
+  "match": "Olive Oil",
+  "page": "https://rolandfoods.com/product/70626-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70626-olive-oil-main-600.png"
+ },
+ "570628": {
+  "match": "Extra Virgin Olive Oil",
+  "page": "https://rolandfoods.com/product/70628-extra-virgin-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70628-extra-virgin-olive-oil-main-600.png"
+ },
+ "570632": {
+  "match": "Extra Virgin Olive Oil",
+  "page": "https://rolandfoods.com/product/70632-extra-virgin-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70632-extra-virgin-olive-oil-main-600.png"
+ },
+ "570644": {
+  "match": "Extra Virgin Olive Oil",
+  "page": "https://rolandfoods.com/product/70644-extra-virgin-olive-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/70644-extra-virgin-olive-oil-main-600.png"
+ },
+ "571500": {
+  "match": "Bamboo Skewers 8\" x 2.5mm",
+  "page": "https://rolandfoods.com/product/71500-bamboo-skewers-8-x-2-5mm",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/71500-bamboo-skewers-8-x-2-5mm--main-600.png"
+ },
+ "571504": {
+  "match": "Bamboo Skewers 6\" x 2.5mm",
+  "page": "https://rolandfoods.com/product/71504-bamboo-skewers-6-x-2-5mm",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/71504-bamboo-skewers-6-x-2-5mm-main-600.png"
+ },
+ "571508": {
+  "match": "Bamboo Skewers 4\" x 2mm",
+  "page": "https://rolandfoods.com/product/71508-bamboo-skewers-4-x-2mm",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/71508-bamboo-skewers-4-x-2mm--main-600.png"
+ },
+ "571860": {
+  "match": "Spanish Pimiento-Stuffed Manzanilla Olives",
+  "page": "https://rolandfoods.com/product/71860-spanish-pimiento-stuffed-manzanilla-olives-340-360",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/71860-spanish-pimiento-stuffed-manzanilla-olives-340-360-main-600.png"
+ },
+ "571866": {
+  "match": "Spanish Pitted Manzanilla Olives",
+  "page": "https://rolandfoods.com/product/71866-spanish-pitted-manzanilla-olives-340-360",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/71866-spanish-pitted-manzanilla-olives-340-360-main-600.png"
+ },
+ "571876": {
+  "match": "Manzanilla Olives Stuffed with Anchovies",
+  "page": "https://rolandfoods.com/product/71402-anchovy-stuffed-manzanilla-olives",
+  "score": 0.79,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/71402-manzanilla-olives-stuffed-with-anchovies-main-600.png"
+ },
+ "571880": {
+  "match": "Manzanilla Olives Stuffed with Anchovies",
+  "page": "https://rolandfoods.com/product/71402-anchovy-stuffed-manzanilla-olives",
+  "score": 0.79,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/71402-manzanilla-olives-stuffed-with-anchovies-main-600.png"
+ },
+ "571894": {
+  "match": "Manzanilla Olives Stuffed with Anchovies",
+  "page": "https://rolandfoods.com/product/71402-anchovy-stuffed-manzanilla-olives",
+  "score": 0.79,
+  "source": "rolandfoods.com",
+  "url": "https://rolandfoods.com/product_images/71402-manzanilla-olives-stuffed-with-anchovies-main-600.png"
+ },
+ "572104": {
+  "match": "Traditional Couscous",
+  "page": "https://rolandfoods.com/product/72104-quick-cooking-couscous",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72104-traditional-couscous-main-600.png"
+ },
+ "572148": {
+  "match": "White Quinoa",
+  "page": "https://rolandfoods.com/product/72148-white-quinoa",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72148-white-quinoa-main-600.png"
+ },
+ "572200": {
+  "match": "Chicken Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72200-chicken-flavor-ramen",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72200-chicken-flavor-ramen-main-600.png"
+ },
+ "572210": {
+  "match": "Beef Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72210-beef-flavor-ramen",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72210-beef-flavor-ramen-main-600.png"
+ },
+ "572220": {
+  "match": "Shrimp Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72220-shrimp-flavor-ramen",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72220-shrimp-flavor-ramen-main-600.png"
+ },
+ "572230": {
+  "match": "Mushroom Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72230-mushroom-flavor-ramen",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72230-mushroom-flavor-ramen-main-600.png"
+ },
+ "572240": {
+  "match": "Crab Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72240-crab-flavor-ramen",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72240-crab-flavor-ramen-main-600.png"
+ },
+ "572270": {
+  "match": "Pork Flavor Ramen",
+  "page": "https://rolandfoods.com/product/72270-pork-flavor-ramen",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72270-pork-flavor-ramen-main-600.png"
+ },
+ "572274": {
+  "match": "Beef Flavor Noodles Cup",
+  "page": "https://rolandfoods.com/product/72274-beef-flavor-noodles-cup",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72274-beef-flavor-noodles-cup-main-600.png"
+ },
+ "572286": {
+  "match": "Chicken Flavor Noodles Cup",
+  "page": "https://rolandfoods.com/product/72286-chicken-flavor-noodles-cup",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72286-chicken-flavor-noodles-cup-main-600.png"
+ },
+ "572292": {
+  "match": "Vegetables Flavor Noodles Cup",
+  "page": "https://rolandfoods.com/product/72292-vegetables-flavor-noodles-cup",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/72292-vegetables-flavor-noodles-cup-main-600.png"
+ },
+ "574026": {
+  "match": "Bamboo Toothpicks",
+  "page": "https://rolandfoods.com/product/74026-bamboo-toothpicks",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/74026-bamboo-toothpicks-main-600.png"
  },
  "5801101": {
   "match": "haagen dazs vanilla ice cream 14oz",
@@ -2931,6 +3561,13 @@
   "score": 0.67,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_88aa1c27-b448-4fb5-a520-1fd4d80887a9?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5801446": {
+  "match": "Lemon Sorbet",
+  "page": "https://www.icecream.com/us/en/brands/haagen-dazs/products/retired-flavors/lemon-sorbet",
+  "score": 0.83,
+  "source": "icecream.com",
+  "url": "https://www.icecream.com/content/dam/dreyersgrandicecreaminc/us/en/haagen-dazs/products/pints/Haagen-dazs-lemon-sorbet-pint-1500x1140.png"
  },
  "5803272": {
   "match": "haagen dazs dulce de leche caramel ice cream 14oz",
@@ -3002,6 +3639,27 @@
   "source": "oldelpaso.com",
   "url": "https://mojo.generalmills.com/api/public/content/P0vMn_oYzU6AJVCgiArmUA_gmi_hi_res_jpeg_16x9.jpeg?v=86daafb5&t=16x9w800"
  },
+ "5814344": {
+  "match": "FiberOne Oats & Chocolate Chewy Bars",
+  "page": "https://www.fiberone.com/products/oats-chocolate-chewy-bars",
+  "score": 0.69,
+  "source": "fiberone.com",
+  "url": "https://mojo.generalmills.com/api/public/content/e6rAiqIFTcGnvwHw0ESe1g_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=72e36ffe&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5816894": {
+  "match": "Sweet and Salty Almond Granola Bar",
+  "page": "https://www.naturevalley.com/products/almond-sweet-salty-granola-bars-15ct",
+  "score": 0.69,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/JoknQpJQP0iAYMGUMTJDjw_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=d632e6fd&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5820701": {
+  "match": "Chex Mix Traditional Snack Mix",
+  "page": "https://www.chexmix.com/products/chex-mix-traditional",
+  "score": 0.75,
+  "source": "chexmix.com",
+  "url": "https://mojo.generalmills.com/api/public/content/-DKG4ltTQIipJNVFZe7hcQ_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=8ddec089&t=04c57eea66a245cda3f2ecd27146a451"
+ },
  "5820711": {
   "match": "betty crocker cake mix",
   "page": "https://www.target.com/p/betty-crocker-cake-mix/-/A-95094560",
@@ -3016,12 +3674,47 @@
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_110917da-0cbf-4b6a-9f9d-fe4769d33701?wid=800&hei=800&qlt=85&fmt=pjpeg"
  },
+ "5820757": {
+  "match": "Betty Crocker\u2122 Rainbow Chip Cake Mix Mug Treats with Rainbow Chip Topping",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-mug-treats/rainbow-chip-cake-mix-with-rainbow-mix-topping",
+  "score": 0.7,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/NjE_069TB0WuCqp2nqU2Bg_gmi_hi_res_jpeg_16x9.jpeg?v=6995bc39&t=16x9w800"
+ },
+ "5820761": {
+  "match": "Betty Crocker Super Moist Butter Recipe Yellow Cake Mix, Dessert Baking Mix, 1 Box, 13.25 oz",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-baking-and-cake-mixes/butter-recipe-yellow",
+  "score": 0.75,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/3q-iUjr5TreINc1_T1kVDg_gmi_hi_res_jpeg_16x9.jpeg?v=2bcf7712&t=16x9w800"
+ },
  "5820774": {
   "match": "betty crocker cake mix",
   "page": "https://www.target.com/p/betty-crocker-cake-mix/-/A-95094560",
   "score": 0.83,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_003d803b-4776-4cd2-bcac-be2b147a3d64?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5821497": {
+  "match": "Chex Mix Traditional Snack Mix",
+  "page": "https://www.chexmix.com/products/chex-mix-traditional",
+  "score": 0.75,
+  "source": "chexmix.com",
+  "url": "https://mojo.generalmills.com/api/public/content/-DKG4ltTQIipJNVFZe7hcQ_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=8ddec089&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5821555": {
+  "match": "Chex Mix Cheddar Snack Mix",
+  "page": "https://www.chexmix.com/products/chex-mix-cheddar",
+  "score": 0.75,
+  "source": "chexmix.com",
+  "url": "https://www.chexmix.com/images/product-fallback.png"
+ },
+ "5821655": {
+  "match": "Betty Crocker\u2122 Supreme Fudge Brownie Mix",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-brownies-and-dessert-bars/ultimate-fudge-brownie",
+  "score": 1.0,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/lGlBUF0mQdSzn_qSsYiFDg_gmi_hi_res_jpeg_16x9.jpeg?v=a421ce2d&t=16x9w800"
  },
  "5826460": {
   "match": "nature valley protein oats n honey crunchy granola",
@@ -3030,12 +3723,40 @@
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_271032bb-25f7-4ae5-85b9-554cf12c18de?wid=800&hei=800&qlt=85&fmt=pjpeg"
  },
+ "5827706": {
+  "match": "Sweet & Salty Nut Bars",
+  "page": "https://www.naturevalley.com/products/sweet-salty-bars",
+  "score": 0.79,
+  "source": "naturevalley.com",
+  "url": "https://prodcontent.naturevalley.com/wp-content/uploads/2020/08/NV_Website_Images_ProductSubCategoryPage_SweetAndSalty.jpg"
+ },
+ "5827707": {
+  "match": "Peanut Sweet & Salty Granola Bars, 15 ct",
+  "page": "https://www.naturevalley.com/products/peanut-sweet-salty-granola-bars-15ct",
+  "score": 0.85,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/_f9PoVM7LEynA7bIIZQUbA_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=8462f8da&t=04c57eea66a245cda3f2ecd27146a451"
+ },
  "5827855": {
   "match": "nature valley dark chocolate peanut almond sweet and salty nut snack bars 28 8oz",
   "page": "https://www.target.com/p/nature-valley-dark-chocolate-peanut-almond-sweet-and-salty-nut-snack-bars-28-8oz/-/A-95012746",
   "score": 0.81,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_2b7dd026-6ee7-462e-b2f0-ea4ecdcd8cdd?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5828372": {
+  "match": "Cranberry & Pomegranate Fruit & Nut Bars",
+  "page": "https://www.naturevalley.com/products/cranberry-pomegranate-fruit-nut-bars",
+  "score": 1.05,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/tc4KpSy070u2i9IROLeH7w_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=66dc89a1&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5828415": {
+  "match": "Pecan Crunchy Granola Bar",
+  "page": "https://www.naturevalley.com/products/pecan-crunchy-granola-bars",
+  "score": 0.75,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/PgEgLshkRPazWex4wZxXWw_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=c92bc2d5&t=04c57eea66a245cda3f2ecd27146a451"
  },
  "5828869": {
   "match": "Old El Paso Taco Seasoning Mix, Original Flavor, 1 oz.",
@@ -3051,6 +3772,20 @@
   "source": "oldelpaso.com",
   "url": "https://mojo.generalmills.com/api/public/content/pbDYQoP8IEGQKJMyME-zZA_gmi_hi_res_jpeg_16x9.jpeg?v=82eba2d0&t=16x9w800"
  },
+ "5830650": {
+  "match": "Betty Crocker\u2122 Chocolate Chip Cookie Mix",
+  "page": "https://www.bettycrocker.com/products/cookiemix/chocolatechip",
+  "score": 1.0,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/h7fdt7mpRraP8vzMaHfnQg_gmi_hi_res_jpeg_16x9.jpeg?v=d63c4fd6&t=16x9w800"
+ },
+ "5840155": {
+  "match": "Betty Crocker Complete Buttermilk Pancake Mix, Just Add Water, 37 oz.",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-pancake-mix/betty-crocker-pancake-mix-buttermilk",
+  "score": 0.6,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/tUKCwlsYbUelobaEEkkQIA_gmi_hi_res_jpeg_16x9.jpeg?v=608ad4a7&t=16x9w800"
+ },
  "5841221": {
   "match": "betty crocker squeezable vanilla frosting 14 5oz",
   "page": "https://www.target.com/p/betty-crocker-squeezable-vanilla-frosting-14-5oz/-/A-1006143461",
@@ -3058,12 +3793,117 @@
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_2c3cb171-54da-466c-b6a7-3e022ca8db90?wid=800&hei=800&qlt=85&fmt=pjpeg"
  },
+ "5841269": {
+  "match": "Salted Caramel 16g Protein Bar",
+  "page": "https://www.naturevalley.com/products/salted-caramel-bars-5-ct",
+  "score": 0.9,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/gYeTAKAIQl2lfDhQAlvqpg_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=4566e630&t=04c57eea66a245cda3f2ecd27146a451"
+ },
  "5841314": {
   "match": "nature valley protein oats n dark chocolate crunchy granola",
   "page": "https://www.target.com/p/nature-valley-protein-oats-n-dark-chocolate-crunchy-granola/-/A-94797932",
   "score": 0.62,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_b14dc9a9-eb58-4747-9352-1b2a5d255649?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5842070": {
+  "match": "Bisquick\u2122",
+  "page": "https://www.bettycrocker.com/products/bisquick",
+  "score": 1.25,
+  "source": "bettycrocker.com",
+  "url": "https://edge.sitecorecloud.io/generalmill1621-cmsplatforme170-production28a1-f426/media/Project/GMI/CoreSites/BettyCrocker/Images/BC/products/bisquick/images/Bisquick.png?h=450&iar=0&w=800"
+ },
+ "5843081": {
+  "match": "Unflavored Mashed (Potato Buds)",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-potatoes/potato-buds",
+  "score": 1.0,
+  "source": "bettycrocker.com",
+  "url": "https://edge.sitecorecloud.io/generalmill1621-cmsplatforme170-production28a1-f426/media/Project/GMI/CoreSites/BettyCrocker/Images/BC/products/potatoes/images/buds1375oz.jpg?h=562&iar=0&w=1000"
+ },
+ "5843082": {
+  "match": "Unflavored Mashed (Potato Buds)",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-potatoes/potato-buds",
+  "score": 1.0,
+  "source": "bettycrocker.com",
+  "url": "https://edge.sitecorecloud.io/generalmill1621-cmsplatforme170-production28a1-f426/media/Project/GMI/CoreSites/BettyCrocker/Images/BC/products/potatoes/images/buds1375oz.jpg?h=562&iar=0&w=1000"
+ },
+ "5843980": {
+  "match": "Trail Mix Fruit & Nut Bars 15ct",
+  "page": "https://www.naturevalley.com/products/trail-mix-fruit-nut-bars-15ct",
+  "score": 1.05,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/Gnoq2_Xi0UChqJh4O5H1Tw_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=a6e0463f&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5845272": {
+  "match": "Betty Crocker\u2122 Triple Berry Pouch Muffin Mix",
+  "page": "https://www.bettycrocker.com/products/muffin-mixes/triple-berry-pouch",
+  "score": 1.05,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/wHhEFSl9RDKe6R6YAcq5uQ_gmi_hi_res_jpeg_16x9.jpeg?v=6789f1a8&t=16x9w800"
+ },
+ "5845273": {
+  "match": "Betty Crocker\u2122 Pizza Crust Mix",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-pizza-mix/betty-crocker-pizza-crust-mix",
+  "score": 1.25,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/k-oSotGFT1q2-XVyG44wcw_gmi_hi_res_jpeg_16x9.jpeg?v=547dc39f&t=16x9w800"
+ },
+ "5845275": {
+  "match": "Betty Crocker\u2122 Chocolate Chip Pouch Muffin Mix",
+  "page": "https://www.bettycrocker.com/products/muffin-mixes/chocolate-chip-pouch",
+  "score": 1.05,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/YO6PJulvQ9-vfSwMp837_g_gmi_hi_res_jpeg_16x9.jpeg?v=87c22dfe&t=16x9w800"
+ },
+ "5845276": {
+  "match": "Betty Crocker\u2122 Blueberry Pouch Muffin Mix",
+  "page": "https://www.bettycrocker.com/products/muffin-mixes/blueberry-pouch",
+  "score": 1.0,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/RIbitQPaTvu2CNL9yCCoqQ_gmi_hi_res_jpeg_16x9.jpeg?v=3423a557&t=16x9w800"
+ },
+ "5845278": {
+  "match": "Betty Crocker\u2122 Pouch Cornbread & Muffin Mix",
+  "page": "https://www.bettycrocker.com/products/muffin-mixes/betty-crocker-cornbread-and-muffin-mix",
+  "score": 1.0,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/KK83Uy50Qf-hp2J2wfQ5VQ_gmi_hi_res_jpeg_16x9.jpeg?v=41056b33&t=16x9w800"
+ },
+ "5845510": {
+  "match": "Betty Crocker Complete Buttermilk Pancake Mix, Just Add Water, 37 oz.",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-pancake-mix/betty-crocker-pancake-mix-buttermilk",
+  "score": 0.93,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/tUKCwlsYbUelobaEEkkQIA_gmi_hi_res_jpeg_16x9.jpeg?v=608ad4a7&t=16x9w800"
+ },
+ "5845530": {
+  "match": "Betty Crocker Original Complete Pancake Mix, Just Add Water, 37 oz.",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-pancake-mix/betty-crocker-pancake-mix-original",
+  "score": 0.93,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/9H5PYBx8r0-S3nh5G3Sylw_gmi_hi_res_jpeg_16x9.jpeg?v=77cbcbbc&t=16x9w800"
+ },
+ "5845723": {
+  "match": "Dark Chocolate Peanut Butter 16g Protein Bar",
+  "page": "https://www.naturevalley.com/products/peanut-butter-dark-chocolate-bars-5-ct",
+  "score": 0.98,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/VYkF7gtURQK41PWYBGiunQ_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=5de0834b&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5845724": {
+  "match": "Peanut, Almond & Dark Chocolate Protein Chewy Bars",
+  "page": "https://www.naturevalley.com/products/peanut-almond-dark-chocolate-protein-chewy-bars",
+  "score": 0.96,
+  "source": "naturevalley.com",
+  "url": "https://mojo.generalmills.com/api/public/content/PVp7LNf_Re-7W48G8_NErg_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=675339b4&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "5845984": {
+  "match": "Betty Crocker Bisquick Shake 'n Pour, Buttermilk Pancake Mix, 10.6 oz",
+  "page": "https://www.bettycrocker.com/products/bisquick/betty-crocker-bisquick-shake-n-pour-buttermilk-pancake-mix-1",
+  "score": 0.82,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/2dKfNqXv9U6mDY8kkuePsg_gmi_hi_res_jpeg_16x9.jpeg?v=3926e754&t=16x9w800"
  },
  "5847971": {
   "match": "Old El Paso Stand 'N Stuff Taco Shells, Zesty Ranch, Gluten Free Crunchy Corn Taco Shells, 10 Ct, 5.4 oz",
@@ -3079,6 +3919,76 @@
   "source": "oldelpaso.com",
   "url": "https://mojo.generalmills.com/api/public/content/wWt6djR0RqKaqt0iQRR1uw_gmi_hi_res_jpeg_16x9.jpeg?v=de4ea0ad&t=16x9w800"
  },
+ "5849455": {
+  "match": "FiberOne Chocolate Fudge 70 Cal Brownies",
+  "page": "https://www.fiberone.com/products/chocolate-fudge-70-calorie-brownies",
+  "score": 1.05,
+  "source": "fiberone.com",
+  "url": "https://mojo.generalmills.com/api/public/content/OYhdxs24RIyd2tg4d9AG7g_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=551c9bbd&t=04c57eea66a245cda3f2ecd27146a451"
+ },
+ "586002": {
+  "match": "Unsweetened Coconut Milk",
+  "page": "https://rolandfoods.com/product/86002-classic-coconut-milk",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/86002-unsweetened-coconut-milk-main-600.png"
+ },
+ "586012": {
+  "match": "Lite Unsweetened Coconut Milk",
+  "page": "https://rolandfoods.com/product/86012-lite-coconut-milk",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/86012-lite-unsweetened-coconut-milk-main-600.png"
+ },
+ "587030": {
+  "match": "Oyster Flavored Sauce",
+  "page": "https://rolandfoods.com/product/87030-oyster-flavored-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87030-oyster-flavored-sauce-main-600.png"
+ },
+ "587040": {
+  "match": "Oyster Flavored Sauce",
+  "page": "https://rolandfoods.com/product/87040-oyster-flavored-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87040-oyster-flavored-sauce-main-600.png"
+ },
+ "587100": {
+  "match": "Hoisin Sauce",
+  "page": "https://rolandfoods.com/product/87100-hoisin-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87100-hoisin-sauce-main-600.png"
+ },
+ "587142": {
+  "match": "Toasted Sesame Oil",
+  "page": "https://rolandfoods.com/product/87142-toasted-sesame-oil",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87142-toasted-sesame-oil-main-600.png"
+ },
+ "587192": {
+  "match": "Thai Style Sweet Chili Sauce",
+  "page": "https://rolandfoods.com/product/87192-thai-style-spicy-sweet-chili-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87192-thai-style-sweet-chili-sauce-main-600.png"
+ },
+ "587198": {
+  "match": "Thai Style Sweet Chili Sauce",
+  "page": "https://rolandfoods.com/product/87198-thai-style-sweet-chili-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87198-thai-style-sweet-chili-sauce-main-600.png"
+ },
+ "587420": {
+  "match": "Fish Sauce",
+  "page": "https://rolandfoods.com/product/87420-fish-sauce",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/87420-fish-sauce-main-600.png"
+ },
  "5881101": {
   "match": "Old El Paso Stand 'N Stuff Taco Shells, Gluten Free, Meal Prep, 10 Ct, 4.7 oz",
   "page": "https://www.oldelpaso.com/products/taco-shells-stand-n-stuff-10-count",
@@ -3093,6 +4003,13 @@
   "source": "oldelpaso.com",
   "url": "https://mojo.generalmills.com/api/public/content/4LiLAcbqS_iy9bRKMhntVg_gmi_hi_res_jpeg_16x9.jpeg?v=f2c37838&t=16x9w800"
  },
+ "5881331": {
+  "match": "Betty Crocker\u2122 Supreme Chocolate Chunk Brownie Mix",
+  "page": "https://www.bettycrocker.com/products/betty-crocker-brownies-and-dessert-bars/chocolate-chunk-brownie",
+  "score": 1.25,
+  "source": "bettycrocker.com",
+  "url": "https://mojo.generalmills.com/api/public/content/gxsTcHaeRmums7sGocc73A_gmi_hi_res_jpeg_16x9.jpeg?v=eb40fb1d&t=16x9w800"
+ },
  "5881784": {
   "match": "haagen dazs strawberry ice cream 14oz",
   "page": "https://www.target.com/p/haagen-dazs-strawberry-ice-cream-14oz/-/A-15022513",
@@ -3106,6 +4023,20 @@
   "score": 0.82,
   "source": "oldelpaso.com",
   "url": "https://mojo.generalmills.com/api/public/content/7umsYIgxSs-rX1uK4aCZ9Q_gmi_hi_res_jpeg_16x9.jpeg?v=7c7ee096&t=16x9w800"
+ },
+ "5887404": {
+  "match": "Dark Chocolate Almond Bar",
+  "page": "https://www.icecream.com/us/en/brands/haagen-dazs/products/retired-flavors/dark-chocolate-almond-bar",
+  "score": 1.0,
+  "source": "icecream.com",
+  "url": "https://www.icecream.com/content/dam/dreyersgrandicecreaminc/us/en/haagen-dazs/products/retired/haagen-dazs-chocolate-dark-chocolate-almond-ice-cream-bar-1500x1140.png"
+ },
+ "590010": {
+  "match": "Lychees in Heavy Syrup",
+  "page": "https://rolandfoods.com/product/90010-lychees-in-heavy-syrup",
+  "score": 2.0,
+  "source": "rolandfoods.com (item code)",
+  "url": "https://rolandfoods.com/product_images/90010-lychees-in-heavy-syrup-main-600.png"
  },
  "7100075": {
   "match": "Apricot Preserves",
@@ -3211,6 +4142,13 @@
   "score": 1.25,
   "source": "jif.com",
   "url": "http://www.jif.com/jif/products/creamy-peanut-butter/105471/image-thumb__105471__schema_image/creamy-peanut-butter_00051500255162_C1C1.22b301aa.jpg"
+ },
+ "7218501": {
+  "match": "Golden Brown All Natural Chicken Sausage Links",
+  "page": "https://www.jonesdairyfarm.com/products/golden-brown-all-natural-chicken-links/",
+  "score": 0.68,
+  "source": "jonesdairyfarm.com",
+  "url": "https://www.jonesdairyfarm.com/wp-content/uploads/2022/05/Jones-Dairy-Farm-Golden-Brown-All-Natural-Chicken-Sausage-Links-5-oz-Box.webp"
  },
  "7511895": {
   "match": "eggo protein blueberry waffles 12 3oz 10ct",

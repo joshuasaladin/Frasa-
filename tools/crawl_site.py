@@ -11,7 +11,6 @@ import json
 import re
 import sys
 import urllib.request
-import urllib.robotparser
 from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin, urlparse
 
@@ -28,6 +27,42 @@ def fetch(url, timeout=25):
     if data[:2] == b"\x1f\x8b":
         data = gzip.decompress(data)
     return data.decode("utf-8", "replace")
+
+
+class Robots:
+    """robots.txt rules for user-agent * with standard wildcard (*, $) and longest-match semantics."""
+
+    def __init__(self, base):
+        self.rules = []
+        try:
+            text = fetch(urljoin(base, "/robots.txt"))
+        except Exception:  # noqa: BLE001
+            return
+        agents, active, seen_rule = [], False, False
+        for raw in text.splitlines():
+            line = raw.split("#", 1)[0].strip()
+            if ":" not in line:
+                continue
+            k, v = (x.strip() for x in line.split(":", 1))
+            k = k.lower()
+            if k == "user-agent":
+                if seen_rule:
+                    agents, seen_rule = [], False
+                agents.append(v)
+                active = "*" in agents
+            elif k in ("allow", "disallow") and active:
+                seen_rule = True
+                if v:
+                    pat = re.escape(v if v.startswith(("/", "*")) else "/" + v).replace(r"\*", ".*")
+                    if pat.endswith(r"\$"):
+                        pat = pat[:-2] + "$"
+                    self.rules.append((len(v), k == "allow", re.compile(pat)))
+
+    def can_fetch(self, _ua, url):
+        u = urlparse(url)
+        path = (u.path or "/") + ("?" + u.query if u.query else "")
+        hits = [(n, allow) for n, allow, rx in self.rules if rx.match(path)]
+        return not hits or max(hits)[1]
 
 
 def sitemap_urls(base, rp):
@@ -83,11 +118,7 @@ def page_info(url):
 def main():
     base, pattern, out = sys.argv[1], re.compile(sys.argv[2], re.I), sys.argv[3]
     limit = int(sys.argv[4]) if len(sys.argv) > 4 else 600
-    rp = urllib.robotparser.RobotFileParser(urljoin(base, "/robots.txt"))
-    try:
-        rp.read()
-    except Exception:  # noqa: BLE001
-        rp = None
+    rp = Robots(base)
     host = urlparse(base).netloc.replace("www.", "")
     pages = [u for u in dict.fromkeys(sitemap_urls(base, rp)) if pattern.search(u) and host in u]
     pages = [u for u in pages if not rp or rp.can_fetch(UA, u)][:limit]
