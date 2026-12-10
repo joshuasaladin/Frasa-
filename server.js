@@ -44,8 +44,12 @@ http.createServer((req, res) => {
   fs.readFile(file, (err, buf) => {
     if (err) { res.writeHead(404, headers); return res.end("Not found"); }
     const ext = path.extname(file).toLowerCase();
-    res.writeHead(200, { ...headers, "Content-Type": TYPES[ext] || "application/octet-stream",
-      "Cache-Control": ext === ".html" || rel === "data/catalog.js" || m ? "no-cache" : "private, max-age=86400" });
+    // Always revalidate, so every change shows up on the next page load.
+    // The ETag lets unchanged files answer with a small 304.
+    const etag = '"' + crypto.createHash("sha1").update(buf).digest("base64url").slice(0, 20) + '"';
+    const common = { ...headers, "Cache-Control": "no-cache", ETag: etag };
+    if (req.headers["if-none-match"] === etag) { res.writeHead(304, common); return res.end(); }
+    res.writeHead(200, { ...common, "Content-Type": TYPES[ext] || "application/octet-stream" });
     res.end(buf);
   });
 }).listen(PORT, () => console.log("Frasa catalog listening on " + PORT));
