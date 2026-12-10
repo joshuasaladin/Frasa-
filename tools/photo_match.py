@@ -71,11 +71,15 @@ def score(desc, pack, cand):
         return 0
     if (a - GENERIC) and not ((a & b) - GENERIC):
         return 0  # only generic words in common (e.g. "leaf", "ground"): not the same product
+    key = {w for w in a - GENERIC if len(w) > 2}
+    if key and len(key & b) / len(key) < 0.6:
+        return 0  # most of the product's key words are missing: likely another flavor/variant
     inter = len(a & b)
     s = inter / len(a | b) + 0.25 * inter / len(a)
-    for flag in ("ORGANIC", "NO", "SALT", "SMOKED", "WHOLE", "GROUND", "SUGAR", "FREE", "LITE", "DECAF", "SPICY"):
+    for flag in ("ORGANIC", "NO", "SALT", "SMOKED", "WHOLE", "GROUND", "SUGAR", "FREE", "LITE", "DECAF", "SPICY",
+                 "CRUNCHY", "CREAMY", "CHILI", "BLACK", "REDUCED", "MINI", "LIGHT", "DIET", "ZERO"):
         if (flag in a) != (flag in b):
-            s -= 0.15
+            s -= 0.4
     us, cs = unit_size(pack), cand.get("size_oz")
     if us and cs:
         r = max(us, cs) / min(us, cs)
@@ -103,6 +107,7 @@ def save_sources(src):
 
 def download_photo(url, item, size=700):
     from PIL import Image
+    url = re.sub(r"^http://", "https://", url)
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (FrasaCatalog)"})
     data = urllib.request.urlopen(req, timeout=60).read()
     im = Image.open(io.BytesIO(data))
