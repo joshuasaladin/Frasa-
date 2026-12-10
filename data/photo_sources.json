@@ -2076,6 +2076,13 @@
   "source": "badiaspices.com",
   "url": "https://badiaspices.com/wp-content/uploads/2026/11/sazon-with-coriander-and-annatto-32-oz.jpg"
  },
+ "1460138": {
+  "match": "badia sazon seasoning with saffron 7 oz jar",
+  "page": "https://foodlion.com/groceries/product/badia-sazon-seasoning-with-saffron-7-oz-jar/268671",
+  "score": 1.17,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/75352d9d-c539-4eab-883c-7199fb5bae6a/fileType_jpg;size_600x600/75352d9d-c539-4eab-883c-7199fb5bae6a"
+ },
  "1460141": {
   "match": "Sesame Seed",
   "page": "https://badiaspices.com/product/sesame-seed-124-5/",
@@ -2460,6 +2467,13 @@
   "score": 1.25,
   "source": "badiaspices.com",
   "url": "https://badiaspices.com/wp-content/uploads/2026/11/table-salt.jpg"
+ },
+ "1480154": {
+  "match": "badia chili lime seasoning 6 5 oz btl",
+  "page": "https://foodlion.com/groceries/product/badia-chili-lime-seasoning-6-5-oz-btl/309058",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/e120fb08-c664-4f01-a971-63b0b82014d0/fileType_jpg;size_600x600/e120fb08-c664-4f01-a971-63b0b82014d0"
  },
  "1480162": {
   "match": "Organic Basil Leaves",
@@ -3035,6 +3049,20 @@
   "source": "sparklingice.com",
   "url": "https://www.sparklingice.com/wp-content/uploads/2024/11/Classics-Fruit-Punch-02-1.webp"
  },
+ "29500961": {
+  "match": "hungry jack original pancake syrup microwaveable 24 oz btl",
+  "page": "https://foodlion.com/groceries/product/hungry-jack-original-pancake-syrup-microwaveable-24-oz-btl/358553",
+  "score": 1.25,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/d0bf04fd-5dfa-4ee5-9477-bb5406ce18cc/fileType_jpg;size_600x600/d0bf04fd-5dfa-4ee5-9477-bb5406ce18cc"
+ },
+ "29592807": {
+  "match": "hungry jack original pancake syrup microwaveable 24 oz btl",
+  "page": "https://foodlion.com/groceries/product/hungry-jack-original-pancake-syrup-microwaveable-24-oz-btl/358553",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/d0bf04fd-5dfa-4ee5-9477-bb5406ce18cc/fileType_jpg;size_600x600/d0bf04fd-5dfa-4ee5-9477-bb5406ce18cc"
+ },
  "3311020": {
   "match": "Jugo Jumex Tomate",
   "page": "https://jumex.com/producto/jumex-tomate/",
@@ -3048,6 +3076,13 @@
   "score": 1.25,
   "source": "jumex.com",
   "url": "https://jumex.com/wp-content/uploads/2026/11/Jumex-05-scaled.png"
+ },
+ "3320603": {
+  "match": "jumex mango nectar 11 3 oz can",
+  "page": "https://foodlion.com/groceries/product/jumex-mango-nectar-11-3-oz-can/253041",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/c5850a92-463b-4fd5-9d11-c0c82b5b86c7/fileType_jpg;size_600x600/c5850a92-463b-4fd5-9d11-c0c82b5b86c7"
  },
  "3320605": {
   "match": "Jugo Jumex Durazno",
@@ -3084,12 +3119,467 @@
   "source": "jumex.com",
   "url": "https://jumex.com/wp-content/uploads/2026/11/Jumex-05-scaled.png"
  },
+ "3340203": {
+  "match": "jumex mango nectar 11 3 oz can",
+  "page": "https://foodlion.com/groceries/product/jumex-mango-nectar-11-3-oz-can/253041",
+  "score": 1.15,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/c5850a92-463b-4fd5-9d11-c0c82b5b86c7/fileType_jpg;size_600x600/c5850a92-463b-4fd5-9d11-c0c82b5b86c7"
+ },
  "3340207": {
   "match": "Jumex N\u00e9ctar\u00ae Manzana",
   "page": "https://jumex.com/producto/jumex-nectar-manzana/",
   "score": 1.25,
   "source": "jumex.com",
   "url": "https://jumex.com/wp-content/uploads/2026/11/Jumex-05-scaled.png"
+ },
+ "35700020": {
+  "match": "Producto Original Cold Water",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-original-cold-water.png"
+ },
+ "35700045": {
+  "match": "Producto Oxi Add",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-oxi-add.png"
+ },
+ "35700099": {
+  "match": "Producto Lime",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lime.png"
+ },
+ "35700110": {
+  "match": "Producto Original",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-original.png"
+ },
+ "35700111": {
+  "match": "Producto Violet Colors",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-violet-colors.png"
+ },
+ "35700113": {
+  "match": "Producto Sensitive Hypoallergenic",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-sensitive-hypoallergenic.png"
+ },
+ "35700129": {
+  "match": "Producto Caribbean",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-caribbean.png"
+ },
+ "35700136": {
+  "match": "Producto Caribbean",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-caribbean.png"
+ },
+ "35700143": {
+  "match": "Producto Lavender2",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lavender2.png"
+ },
+ "35700150": {
+  "match": "Producto Lavender2",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lavender2.png"
+ },
+ "35700204": {
+  "match": "Producto Eucalyptus Antibacterial",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-eucalyptus-antibacterial.png"
+ },
+ "35700211": {
+  "match": "Producto Eucalyptus Antibacterial",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-eucalyptus-antibacterial.png"
+ },
+ "35700303": {
+  "match": "Producto Oxi Add",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-oxi-add.png"
+ },
+ "35700310": {
+  "match": "Producto Oxi Add",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-oxi-add.png"
+ },
+ "35700341": {
+  "match": "Producto Oxi Add",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-oxi-add.png"
+ },
+ "35700355": {
+  "match": "Producto Liquid Detergents",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-liquid-detergents.png"
+ },
+ "35700358": {
+  "match": "Producto Original",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-original.png"
+ },
+ "35700365": {
+  "match": "Producto Violet Colors",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-violet-colors.png"
+ },
+ "35700372": {
+  "match": "Producto Original Cold Water",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-original-cold-water.png"
+ },
+ "35700389": {
+  "match": "Producto Caribbean",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-caribbean.png"
+ },
+ "35700396": {
+  "match": "Producto Fresh Touch Spring",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-fresh-touch-spring.png"
+ },
+ "35700402": {
+  "match": "Producto Fresh Touch Summer",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-fresh-touch-summer.png"
+ },
+ "35700419": {
+  "match": "Producto Winter Touch Summer",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-winter-touch-summer.png"
+ },
+ "35700488": {
+  "match": "Producto Fresh Touch Spring",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-fresh-touch-spring.png"
+ },
+ "35700525": {
+  "match": "Producto Fresh Touch Summer",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-fresh-touch-summer.png"
+ },
+ "35700532": {
+  "match": "Producto Winter Touch Summer",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-winter-touch-summer.png"
+ },
+ "35700556": {
+  "match": "Producto Violet Colors",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-violet-colors.png"
+ },
+ "35700563": {
+  "match": "Producto Original Cold Water",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-original-cold-water.png"
+ },
+ "35700564": {
+  "match": "Producto Roses Oxi",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-roses-oxi.png"
+ },
+ "35700570": {
+  "match": "Producto Fresh Touch Spring",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-fresh-touch-spring.png"
+ },
+ "35700587": {
+  "match": "Producto Toilet",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-toilet.png"
+ },
+ "35701023": {
+  "match": "Producto Lime",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lime.png"
+ },
+ "35701047": {
+  "match": "Producto Powder Detergents",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-powder-detergents.png"
+ },
+ "35701061": {
+  "match": "Producto Powder Detergents",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-powder-detergents.png"
+ },
+ "35701078": {
+  "match": "Producto Lavender",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lavender.png"
+ },
+ "35701085": {
+  "match": "Producto Powder Detergents",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-powder-detergents.png"
+ },
+ "35701092": {
+  "match": "Producto Lavender",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lavender.png"
+ },
+ "35701108": {
+  "match": "Producto Lavender",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lavender.png"
+ },
+ "35701153": {
+  "match": "Producto Floral W Softener",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-floral-w-softener.png"
+ },
+ "35701160": {
+  "match": "Producto Floral W Softener",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-floral-w-softener.png"
+ },
+ "35701177": {
+  "match": "Producto Sensitive",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-sensitive.png"
+ },
+ "35701283": {
+  "match": "Producto Caribbean",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-caribbean.png"
+ },
+ "35701306": {
+  "match": "Producto Lemon_1",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lemon_1.png"
+ },
+ "35701313": {
+  "match": "Producto Lime",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lime.png"
+ },
+ "35701320": {
+  "match": "Producto Floral W Softener",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-floral-w-softener.png"
+ },
+ "35701337": {
+  "match": "Producto Powder Detergents",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-powder-detergents.png"
+ },
+ "35701344": {
+  "match": "Producto Lavender",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lavender.png"
+ },
+ "35701351": {
+  "match": "Producto Floral W Softener",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-floral-w-softener.png"
+ },
+ "35701436": {
+  "match": "Producto Ultra",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-ultra.png"
+ },
+ "35701443": {
+  "match": "Producto Ultra",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-ultra.png"
+ },
+ "35701450": {
+  "match": "Producto Lemon_1",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lemon_1.png"
+ },
+ "35701467": {
+  "match": "Producto Winter Touch Summer",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-winter-touch-summer.png"
+ },
+ "35701610": {
+  "match": "Producto Extra Dark  Colors Care",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-extra-dark--colors-care.png"
+ },
+ "35701627": {
+  "match": "Producto Lemon_1",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lemon_1.png"
+ },
+ "35701764": {
+  "match": "Producto Ultra",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-ultra.png"
+ },
+ "35701771": {
+  "match": "Producto Extra Dark  Colors Care",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-extra-dark--colors-care.png"
+ },
+ "35701788": {
+  "match": "Producto Extra Dark  Colors Care",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-extra-dark--colors-care.png"
+ },
+ "35701795": {
+  "match": "Producto Extra Dark  Colors Care",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-extra-dark--colors-care.png"
+ },
+ "35701818": {
+  "match": "Producto Lime",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lime.png"
+ },
+ "35701832": {
+  "match": "Producto Lime",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lime.png"
+ },
+ "35701849": {
+  "match": "Producto Lemon",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lemon.png"
+ },
+ "35701856": {
+  "match": "Producto Lemon",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lemon.png"
+ },
+ "35701900": {
+  "match": "Producto Ultra",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-ultra.png"
+ },
+ "35701993": {
+  "match": "Producto Lemon_1",
+  "page": "https://www.americafreshclean.com/shop-by-products.html",
+  "score": 2.0,
+  "source": "americafreshclean.com",
+  "url": "https://www.americafreshclean.com/images/producto-lemon_1.png"
  },
  "3901472": {
   "match": "Pear Halves in 100% Juice",
@@ -3104,6 +3594,13 @@
   "score": 1.25,
   "source": "delmonte.com",
   "url": "https://www.delmonte.com/sites/default/files/f7cb81800958a86ed34dc5422d49229e8e469e87.jpg"
+ },
+ "3902193": {
+  "match": "del monte mixed vegetables 14 5 oz can",
+  "page": "https://foodlion.com/groceries/product/del-monte-mixed-vegetables-14-5-oz-can/15668",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/88506c65-7ba8-42c0-aae0-b8100c10f316/fileType_jpg;size_600x600/88506c65-7ba8-42c0-aae0-b8100c10f316"
  },
  "3902195": {
   "match": "Sliced Carrots",
@@ -3195,6 +3692,42 @@
   "score": 1.25,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_146695bc-047a-40c7-9be1-0077a147e29f?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "3983074": {
+  "match": "del monte mixed vegetables 14 5 oz can",
+  "page": "https://foodlion.com/groceries/product/del-monte-mixed-vegetables-14-5-oz-can/15668",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/88506c65-7ba8-42c0-aae0-b8100c10f316/fileType_jpg;size_600x600/88506c65-7ba8-42c0-aae0-b8100c10f316"
+ },
+ "4226000": {
+  "match": "domino premium pure cane dark brown sugar 16 oz box",
+  "page": "https://foodlion.com/groceries/product/domino-premium-pure-cane-dark-brown-sugar-16-oz-box/6867",
+  "score": 0.93,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/5eb47472-86d2-4f07-a2da-299ef1746f1c/fileType_jpg;size_600x600/5eb47472-86d2-4f07-a2da-299ef1746f1c"
+ },
+ "4226600": {
+  "match": "domino premium pure cane light brown sugar 16 oz box",
+  "page": "https://foodlion.com/groceries/product/domino-premium-pure-cane-light-brown-sugar-16-oz-box/6868",
+  "score": 0.93,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/bf5637d3-135e-4087-9739-545b8ebc7be5/fileType_jpg;size_600x600/bf5637d3-135e-4087-9739-545b8ebc7be5"
+ },
+ "4240350": {
+  "match": "domino premium pure cane granulated sugar 4 lb bag",
+  "page": "https://foodlion.com/groceries/product/domino-premium-pure-cane-granulated-sugar-4-lb-bag/128848",
+  "score": 0.7,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/dfbf8c01-a0ca-4443-a6d4-38d51723d3f6/fileType_jpg;size_600x600/dfbf8c01-a0ca-4443-a6d4-38d51723d3f6"
+ },
+ "4241152": {
+  "match": "domino premium pure cane granulated sugar 4 lb bag",
+  "page": "https://foodlion.com/groceries/product/domino-premium-pure-cane-granulated-sugar-4-lb-bag/128848",
+  "score": 0.7,
+  "shared_from": "4240350",
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/dfbf8c01-a0ca-4443-a6d4-38d51723d3f6/fileType_jpg;size_600x600/dfbf8c01-a0ca-4443-a6d4-38d51723d3f6"
  },
  "512120": {
   "match": "Sardines in Olive Oil",
@@ -3631,12 +4164,26 @@
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_d7172873-3cea-4c8c-8865-7d9f75dc0637?wid=800&hei=800&qlt=85&fmt=pjpeg"
  },
+ "5801104": {
+  "match": "haagen dazs rum raisin ice cream 14 oz ctn",
+  "page": "https://foodlion.com/groceries/product/haagen-dazs-rum-raisin-ice-cream-14-oz-ctn/23936",
+  "score": 0.92,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/3cad15d8-e064-4355-a2a2-8b3c595ae87f/fileType_jpg;size_600x600/3cad15d8-e064-4355-a2a2-8b3c595ae87f"
+ },
  "5801105": {
   "match": "haagen dazs strawberry ice cream 14oz",
   "page": "https://www.target.com/p/haagen-dazs-strawberry-ice-cream-14oz/-/A-15022513",
   "score": 1.25,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_edcac5a2-1f92-4ec2-a819-4447eacc0c1e?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5801113": {
+  "match": "haagen dazs belgian chocolate ice cream 14 oz ctn",
+  "page": "https://foodlion.com/groceries/product/haagen-dazs-belgian-chocolate-ice-cream-14-oz-ctn/217929",
+  "score": 0.92,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/dd5961a9-6f64-4611-9993-3158b572915f/fileType_jpg;size_600x600/dd5961a9-6f64-4611-9993-3158b572915f"
  },
  "5801152": {
   "match": "haagen dazs cookies 38 cream ice cream 14oz",
@@ -3651,6 +4198,27 @@
   "score": 1.0,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_ac9cbdbb-cb0a-4475-a1ee-9125643020c1?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5801176": {
+  "match": "haagen dazs new york strawberry cheesecake ice cream 14 oz ctn",
+  "page": "https://foodlion.com/groceries/product/haagen-dazs-new-york-strawberry-cheesecake-ice-cream-14-oz-ctn/354938",
+  "score": 0.65,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/4a22d709-7a79-4f94-8269-522ada9e4dbd/fileType_jpg;size_600x600/4a22d709-7a79-4f94-8269-522ada9e4dbd"
+ },
+ "5801204": {
+  "match": "haagen dazs rum raisin ice cream 14 oz ctn",
+  "page": "https://foodlion.com/groceries/product/haagen-dazs-rum-raisin-ice-cream-14-oz-ctn/23936",
+  "score": 0.67,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/3cad15d8-e064-4355-a2a2-8b3c595ae87f/fileType_jpg;size_600x600/3cad15d8-e064-4355-a2a2-8b3c595ae87f"
+ },
+ "5801254": {
+  "match": "haagen dazs belgian chocolate ice cream 14 oz ctn",
+  "page": "https://foodlion.com/groceries/product/haagen-dazs-belgian-chocolate-ice-cream-14-oz-ctn/217929",
+  "score": 0.67,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/dd5961a9-6f64-4611-9993-3158b572915f/fileType_jpg;size_600x600/dd5961a9-6f64-4611-9993-3158b572915f"
  },
  "5801443": {
   "match": "haagen dazs mango frozen sorbet 14oz",
@@ -3757,6 +4325,13 @@
   "source": "naturevalley.com",
   "url": "https://mojo.generalmills.com/api/public/content/JoknQpJQP0iAYMGUMTJDjw_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=d632e6fd&t=04c57eea66a245cda3f2ecd27146a451"
  },
+ "5820071": {
+  "match": "betty crocker loaded mashed potatoes 4 oz pkg",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-loaded-mashed-potatoes-4-oz-pkg/348009",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/d4299702-8cfb-4bb0-a614-45d7c1d258b6/fileType_jpg;size_600x600/d4299702-8cfb-4bb0-a614-45d7c1d258b6"
+ },
  "5820701": {
   "match": "Chex Mix Traditional Snack Mix",
   "page": "https://www.chexmix.com/products/chex-mix-traditional",
@@ -3785,6 +4360,13 @@
   "source": "bettycrocker.com",
   "url": "https://mojo.generalmills.com/api/public/content/NjE_069TB0WuCqp2nqU2Bg_gmi_hi_res_jpeg_16x9.jpeg?v=6995bc39&t=16x9w800"
  },
+ "5820759": {
+  "match": "betty crocker favorites super moist milk chocolate cake mix 13 25 oz box",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-favorites-super-moist-milk-chocolate-cake-mix-13-25-oz-box/351324",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/c07480cb-94c8-4379-a951-1d234f55bcbe/fileType_jpg;size_600x600/c07480cb-94c8-4379-a951-1d234f55bcbe"
+ },
  "5820761": {
   "match": "Betty Crocker Super Moist Butter Recipe Yellow Cake Mix, Dessert Baking Mix, 1 Box, 13.25 oz",
   "page": "https://www.bettycrocker.com/products/betty-crocker-baking-and-cake-mixes/butter-recipe-yellow",
@@ -3792,12 +4374,40 @@
   "source": "bettycrocker.com",
   "url": "https://mojo.generalmills.com/api/public/content/3q-iUjr5TreINc1_T1kVDg_gmi_hi_res_jpeg_16x9.jpeg?v=2bcf7712&t=16x9w800"
  },
+ "5820765": {
+  "match": "betty crocker favorites super moist chocolate fudge cake mix 13 25 oz box",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-favorites-super-moist-chocolate-fudge-cake-mix-13-25-oz-box/348918",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/6cd16b29-2a6b-491e-99f0-1d116b22a5ee/fileType_jpg;size_600x600/6cd16b29-2a6b-491e-99f0-1d116b22a5ee"
+ },
+ "5820769": {
+  "match": "betty crocker favorites super moist devils food cake mix 13 2 oz box",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-favorites-super-moist-devils-food-cake-mix-13-2-oz-box/1109",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/cc49545e-7218-4527-b035-9c021579f9fe/fileType_jpg;size_600x600/cc49545e-7218-4527-b035-9c021579f9fe"
+ },
+ "5820771": {
+  "match": "betty crocker delights super moist french vanilla cake mix 13 25 oz box",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-delights-super-moist-french-vanilla-cake-mix-13-25-oz-box/20853",
+  "score": 0.88,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/72e9f183-072b-447f-beeb-6a3e9943ca51/fileType_jpg;size_600x600/72e9f183-072b-447f-beeb-6a3e9943ca51"
+ },
  "5820774": {
   "match": "betty crocker cake mix",
   "page": "https://www.target.com/p/betty-crocker-cake-mix/-/A-95094560",
   "score": 0.83,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_003d803b-4776-4cd2-bcac-be2b147a3d64?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "5820777": {
+  "match": "betty crocker delights super moist strawberry cake mix 13 25 oz box",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-delights-super-moist-strawberry-cake-mix-13-25-oz-box/348907",
+  "score": 0.68,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/57462246-ce8c-4a75-9c66-77cbef75f5e0/fileType_jpg;size_600x600/57462246-ce8c-4a75-9c66-77cbef75f5e0"
  },
  "5821497": {
   "match": "Chex Mix Traditional Snack Mix",
@@ -3819,6 +4429,13 @@
   "score": 1.0,
   "source": "bettycrocker.com",
   "url": "https://mojo.generalmills.com/api/public/content/lGlBUF0mQdSzn_qSsYiFDg_gmi_hi_res_jpeg_16x9.jpeg?v=a421ce2d&t=16x9w800"
+ },
+ "5821952": {
+  "match": "chex mix bold party blend snack mix 8 oz bag",
+  "page": "https://foodlion.com/groceries/product/chex-mix-bold-party-blend-snack-mix-8-oz-bag/366819",
+  "score": 1.1,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/137cd08a-d927-4315-8fea-2d0cfc1b47d5/fileType_jpg;size_600x600/137cd08a-d927-4315-8fea-2d0cfc1b47d5"
  },
  "5826460": {
   "match": "nature valley protein oats n honey crunchy granola",
@@ -3889,6 +4506,20 @@
   "score": 0.6,
   "source": "bettycrocker.com",
   "url": "https://mojo.generalmills.com/api/public/content/tUKCwlsYbUelobaEEkkQIA_gmi_hi_res_jpeg_16x9.jpeg?v=608ad4a7&t=16x9w800"
+ },
+ "5841218": {
+  "match": "betty crocker hersheys milk chocolate frosting 16 oz can",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-hersheys-milk-chocolate-frosting-16-oz-can/289869",
+  "score": 1.1,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/0bdcd3d4-8827-4143-9615-527989d559ab/fileType_jpg;size_600x600/0bdcd3d4-8827-4143-9615-527989d559ab"
+ },
+ "5841219": {
+  "match": "betty crocker original rainbow chip frosting 16 oz can",
+  "page": "https://foodlion.com/groceries/product/betty-crocker-original-rainbow-chip-frosting-16-oz-can/1128",
+  "score": 1.1,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/64ab5c44-e926-4dd6-a18d-f5e4e3458b25/fileType_jpg;size_600x600/64ab5c44-e926-4dd6-a18d-f5e4e3458b25"
  },
  "5841221": {
   "match": "betty crocker squeezable vanilla frosting 14 5oz",
@@ -4030,6 +4661,13 @@
   "source": "fiberone.com",
   "url": "https://mojo.generalmills.com/api/public/content/OYhdxs24RIyd2tg4d9AG7g_04c57eea-66a2-45cd-a3f2-ecd27146a451_04c57eea-66a2-45cd-a3f2-ecd27146a451.png?v=551c9bbd&t=04c57eea66a245cda3f2ecd27146a451"
  },
+ "5849461": {
+  "match": "fiber one 70 calorie chocolate chip cookie brownies 6 ct 5 34 oz box",
+  "page": "https://foodlion.com/groceries/product/fiber-one-70-calorie-chocolate-chip-cookie-brownies-6-ct-5-34-oz-box/186834",
+  "score": 0.67,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/1038a147-bd54-466e-8161-44e5545496da/fileType_jpg;size_600x600/1038a147-bd54-466e-8161-44e5545496da"
+ },
  "586002": {
   "match": "Unsweetened Coconut Milk",
   "page": "https://rolandfoods.com/product/86002-classic-coconut-milk",
@@ -4128,6 +4766,13 @@
   "source": "oldelpaso.com",
   "url": "https://mojo.generalmills.com/api/public/content/7umsYIgxSs-rX1uK4aCZ9Q_gmi_hi_res_jpeg_16x9.jpeg?v=7c7ee096&t=16x9w800"
  },
+ "5885281": {
+  "match": "old el paso sliced hot jalapeno peppers 12 oz jar",
+  "page": "https://foodlion.com/groceries/product/old-el-paso-sliced-hot-jalapeno-peppers-12-oz-jar/154331",
+  "score": 1.0,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/d00a1913-395a-4ba5-b2ee-15479814510c/fileType_jpg;size_600x600/d00a1913-395a-4ba5-b2ee-15479814510c"
+ },
  "5887404": {
   "match": "Dark Chocolate Almond Bar",
   "page": "https://www.icecream.com/us/en/brands/haagen-dazs/products/retired-flavors/dark-chocolate-almond-bar",
@@ -4219,6 +4864,13 @@
   "source": "jif.com",
   "url": "http://www.jif.com/jif/products/creamy-peanut-butter/105471/image-thumb__105471__schema_image/creamy-peanut-butter_00051500255162_C1C1.22b301aa.jpg"
  },
+ "7124250": {
+  "match": "crisco all vegetable shortening 16 oz can",
+  "page": "https://foodlion.com/groceries/product/crisco-all-vegetable-shortening-16-oz-can/3624",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/8ade2175-b6dd-4526-b142-59f23d9b13c0/fileType_jpg;size_600x600/8ade2175-b6dd-4526-b142-59f23d9b13c0"
+ },
  "7125516": {
   "match": "Creamy Peanut Butter| Jif\u00ae",
   "page": "https://www.jif.com/products/creamy/creamy-peanut-butter",
@@ -4254,12 +4906,149 @@
   "source": "jonesdairyfarm.com",
   "url": "https://www.jonesdairyfarm.com/wp-content/uploads/2022/05/Jones-Dairy-Farm-Golden-Brown-All-Natural-Chicken-Sausage-Links-5-oz-Box.webp"
  },
+ "7511286": {
+  "match": "eggo minis homestyle waffles 10 ct 10 9 oz box",
+  "page": "https://foodlion.com/groceries/product/eggo-minis-homestyle-waffles-10-ct-10-9-oz-box/133615",
+  "score": 1.0,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/5f4fc034-76d5-4abc-9fc2-caef90a250e7/fileType_jpg;size_600x600/5f4fc034-76d5-4abc-9fc2-caef90a250e7"
+ },
  "7511895": {
   "match": "eggo protein blueberry waffles 12 3oz 10ct",
   "page": "https://www.target.com/p/eggo-protein-blueberry-waffles-12-3oz-10ct/-/A-94984020",
   "score": 0.82,
   "source": "target.com",
   "url": "https://target.scene7.com/is/image/Target/GUEST_075f4d85-076e-4288-ba32-039163f4b94c?wid=800&hei=800&qlt=85&fmt=pjpeg"
+ },
+ "7511896": {
+  "match": "eggo buttermilk waffles 10 ct frozen 12 3 oz box",
+  "page": "https://foodlion.com/groceries/product/eggo-buttermilk-waffles-10-ct-frozen-12-3-oz-box/3935",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/122d515d-d9d6-436e-92a2-ef56922ea21e/fileType_jpg;size_600x600/122d515d-d9d6-436e-92a2-ef56922ea21e"
+ },
+ "7513807": {
+  "match": "kelloggs rice krispies toasted rice cereal cup 1 3 oz cup",
+  "page": "https://foodlion.com/groceries/product/kelloggs-rice-krispies-toasted-rice-cereal-cup-1-3-oz-cup/254350",
+  "score": 0.65,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/174608a3-ffa4-411d-a954-a4713a135cb8/fileType_jpg;size_600x600/174608a3-ffa4-411d-a954-a4713a135cb8"
+ },
+ "7516095": {
+  "match": "kelloggs raisin bran touch of cinnamon 9g protein breakfast cereal 14 9 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-raisin-bran-touch-of-cinnamon-9g-protein-breakfast-cereal-14-9-oz-box/404737",
+  "score": 0.72,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/690faa4d-2a38-400b-954d-600a1a455ed9/fileType_jpg;size_600x600/690faa4d-2a38-400b-954d-600a1a455ed9"
+ },
+ "7517867": {
+  "match": "eggo homestyle waffles 10 ct frozen 12 3 oz box",
+  "page": "https://foodlion.com/groceries/product/eggo-homestyle-waffles-10-ct-frozen-12-3-oz-box/3937",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/f9c6ef5e-8078-408a-bcd3-1e655a959e61/fileType_jpg;size_600x600/f9c6ef5e-8078-408a-bcd3-1e655a959e61"
+ },
+ "7520368": {
+  "match": "special k red berries cereal cup 2 5 oz cup",
+  "page": "https://foodlion.com/groceries/product/special-k-red-berries-cereal-cup-2-5-oz-cup/254272",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/587ff09f-17f1-48a4-a685-f8730c635d41/fileType_jpg;size_600x600/587ff09f-17f1-48a4-a685-f8730c635d41"
+ },
+ "7520373": {
+  "match": "special k fruit yogurt cereal 12 6 oz box",
+  "page": "https://foodlion.com/groceries/product/special-k-fruit-yogurt-cereal-12-6-oz-box/361769",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/393f4615-0403-482b-9829-4343f92fed88/fileType_jpg;size_600x600/393f4615-0403-482b-9829-4343f92fed88"
+ },
+ "7520379": {
+  "match": "special k vanilla almond cereal 12 5 oz box",
+  "page": "https://foodlion.com/groceries/product/special-k-vanilla-almond-cereal-12-5-oz-box/361932",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/fd8ffb23-2709-4ab0-b9bd-6ec9f4ed92f2/fileType_jpg;size_600x600/fd8ffb23-2709-4ab0-b9bd-6ec9f4ed92f2"
+ },
+ "7520928": {
+  "match": "kelloggs corn pops cereal 8 8 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-pops-cereal-8-8-oz-box/355771",
+  "score": 1.17,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/54211086-b1fa-4c05-9223-91c609ca8863/fileType_jpg;size_600x600/54211086-b1fa-4c05-9223-91c609ca8863",
+  "shared_from": "7528420"
+ },
+ "7523467": {
+  "match": "kelloggs corn flakes cereal giant size 24 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-flakes-cereal-giant-size-24-oz-box/3873",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/54088988-45e2-44a7-930a-70ce98add2be/fileType_jpg;size_600x600/54088988-45e2-44a7-930a-70ce98add2be"
+ },
+ "7524712": {
+  "match": "eggo buttermilk pancakes 12 ct frozen 14 8 oz box",
+  "page": "https://foodlion.com/groceries/product/eggo-buttermilk-pancakes-12-ct-frozen-14-8-oz-box/309509",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/c439dd28-3f55-4230-9ead-336e4d73da04/fileType_jpg;size_600x600/c439dd28-3f55-4230-9ead-336e4d73da04"
+ },
+ "7527007": {
+  "match": "froot loops fruit flavor multigrain cereal giant size 23 oz box",
+  "page": "https://foodlion.com/groceries/product/froot-loops-fruit-flavor-multigrain-cereal-giant-size-23-oz-box/323741",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/982ba814-5565-4812-b722-9f62aa1d03eb/fileType_jpg;size_600x600/982ba814-5565-4812-b722-9f62aa1d03eb"
+ },
+ "7527010": {
+  "match": "kelloggs frosted flakes corn cereal 12 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-frosted-flakes-corn-cereal-12-oz-box/355773",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/603474f2-da60-40ce-bd64-71ec2d925040/fileType_jpg;size_600x600/603474f2-da60-40ce-bd64-71ec2d925040",
+  "shared_from": "7527074"
+ },
+ "7527074": {
+  "match": "kelloggs frosted flakes corn cereal 12 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-frosted-flakes-corn-cereal-12-oz-box/355773",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/603474f2-da60-40ce-bd64-71ec2d925040/fileType_jpg;size_600x600/603474f2-da60-40ce-bd64-71ec2d925040"
+ },
+ "7528189": {
+  "match": "kelloggs frosted flakes corn cereal 12 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-frosted-flakes-corn-cereal-12-oz-box/355773",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/603474f2-da60-40ce-bd64-71ec2d925040/fileType_jpg;size_600x600/603474f2-da60-40ce-bd64-71ec2d925040",
+  "shared_from": "7527074"
+ },
+ "7528418": {
+  "match": "froot loops fruit flavor multigrain cereal giant size 23 oz box",
+  "page": "https://foodlion.com/groceries/product/froot-loops-fruit-flavor-multigrain-cereal-giant-size-23-oz-box/323741",
+  "score": 0.75,
+  "shared_from": "7527007",
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/982ba814-5565-4812-b722-9f62aa1d03eb/fileType_jpg;size_600x600/982ba814-5565-4812-b722-9f62aa1d03eb"
+ },
+ "7528420": {
+  "match": "kelloggs corn pops cereal 8 8 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-pops-cereal-8-8-oz-box/355771",
+  "score": 1.17,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/54211086-b1fa-4c05-9223-91c609ca8863/fileType_jpg;size_600x600/54211086-b1fa-4c05-9223-91c609ca8863"
+ },
+ "7528422": {
+  "match": "kelloggs apple jacks apple cinnamon sweetened cereal 8 9 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-apple-jacks-apple-cinnamon-sweetened-cereal-8-9-oz-box/355621",
+  "score": 0.65,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/58164adb-1501-4931-9c6e-c1677a526339/fileType_jpg;size_600x600/58164adb-1501-4931-9c6e-c1677a526339"
+ },
+ "7556514": {
+  "match": "eggo strawberry waffles 10 ct 12 3 oz box",
+  "page": "https://foodlion.com/groceries/product/eggo-strawberry-waffles-10-ct-12-3-oz-box/3934",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/771eb88d-0cd5-430a-882a-abb18a748527/fileType_jpg;size_600x600/771eb88d-0cd5-430a-882a-abb18a748527"
  },
  "8337686": {
   "match": "DOVE Vanilla Ice Cream Bar Coated With Milk Chocolate, 2.89 Oz",
@@ -4309,5 +5098,69 @@
   "score": 0.83,
   "source": "otisspunkmeyer.com",
   "url": "https://www.otisspunkmeyer.com/sites/default/files/2026-08/BANNER_Cinnamon-Rolls.jpg"
+ },
+ "7506356": {
+  "match": "kelloggs corn pops cereal cup 1 5 oz cup",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-pops-cereal-cup-1-5-oz-cup/158521",
+  "score": 0.82,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/c687ea4a-4b20-4389-bbbf-c5b15291fad5/fileType_jpg;size_600x600/c687ea4a-4b20-4389-bbbf-c5b15291fad5",
+  "shared_from": "7520928"
+ },
+ "7506357": {
+  "match": "kelloggs frosted flakes corn cereal cup 2 1 oz cup",
+  "page": "https://foodlion.com/groceries/product/kelloggs-frosted-flakes-corn-cereal-cup-2-1-oz-cup/158523",
+  "score": 0.65,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/563e15ba-b54c-4f85-868d-def551dd98d7/fileType_jpg;size_600x600/563e15ba-b54c-4f85-868d-def551dd98d7",
+  "shared_from": "7527010"
+ },
+ "7510077": {
+  "match": "kelloggs corn flakes cereal giant size 24 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-flakes-cereal-giant-size-24-oz-box/3873",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/54088988-45e2-44a7-930a-70ce98add2be/fileType_jpg;size_600x600/54088988-45e2-44a7-930a-70ce98add2be",
+  "shared_from": "7523467"
+ },
+ "7525920": {
+  "match": "kelloggs corn flakes cereal giant size 24 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-flakes-cereal-giant-size-24-oz-box/3873",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/54088988-45e2-44a7-930a-70ce98add2be/fileType_jpg;size_600x600/54088988-45e2-44a7-930a-70ce98add2be",
+  "shared_from": "7523467"
+ },
+ "7526974": {
+  "match": "kelloggs corn flakes cereal giant size 24 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-corn-flakes-cereal-giant-size-24-oz-box/3873",
+  "score": 0.9,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/54088988-45e2-44a7-930a-70ce98add2be/fileType_jpg;size_600x600/54088988-45e2-44a7-930a-70ce98add2be",
+  "shared_from": "7523467"
+ },
+ "7501791": {
+  "match": "froot loops fruit flavor multigrain cereal giant size 23 oz box",
+  "page": "https://foodlion.com/groceries/product/froot-loops-fruit-flavor-multigrain-cereal-giant-size-23-oz-box/323741",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/982ba814-5565-4812-b722-9f62aa1d03eb/fileType_jpg;size_600x600/982ba814-5565-4812-b722-9f62aa1d03eb",
+  "shared_from": "7527007"
+ },
+ "7528571": {
+  "match": "froot loops fruit flavor multigrain cereal giant size 23 oz box",
+  "page": "https://foodlion.com/groceries/product/froot-loops-fruit-flavor-multigrain-cereal-giant-size-23-oz-box/323741",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/982ba814-5565-4812-b722-9f62aa1d03eb/fileType_jpg;size_600x600/982ba814-5565-4812-b722-9f62aa1d03eb",
+  "shared_from": "7527007"
+ },
+ "7521962": {
+  "match": "kelloggs frosted flakes corn cereal 12 oz box",
+  "page": "https://foodlion.com/groceries/product/kelloggs-frosted-flakes-corn-cereal-12-oz-box/355773",
+  "score": 0.75,
+  "source": "foodlion.com",
+  "url": "https://assets.syndigo.cloud/cdn/603474f2-da60-40ce-bd64-71ec2d925040/fileType_jpg;size_600x600/603474f2-da60-40ce-bd64-71ec2d925040",
+  "shared_from": "7527074"
  }
 }
