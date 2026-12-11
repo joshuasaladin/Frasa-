@@ -139,6 +139,14 @@ body.editing .brand-head { top: 103px; }
 .ba .after { position: relative; }
 .ba .after img { background: #fff; }
 .ba figcaption { text-align: center; font-size: 13px; color: var(--muted); margin-top: 6px; }
+#peCanvas { width: 100%; aspect-ratio: 1; display: block; border: 2px solid var(--brand); border-radius: 10px; cursor: crosshair; touch-action: none; background: #fff; }
+#peCanvas[hidden], .ba img[hidden] { display: none; }
+.dialog { user-select: none; }
+.dialog input, .dialog p { user-select: text; }
+.erase-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 10px; font-size: 14px; }
+.erase-bar[hidden] { display: none; }
+.erase-bar input[type=range] { accent-color: var(--brand); vertical-align: middle; }
+.pe-links { display: flex; align-items: center; gap: 14px; margin-top: 10px; }
 .working { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.7); border-radius: 10px; }
 .working[hidden] { display: none; }
 .spinner { width: 42px; height: 42px; border: 4px solid var(--brand-soft); border-top-color: var(--brand); border-radius: 50%; animation: spin 0.9s linear infinite; }

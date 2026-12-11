@@ -122,7 +122,7 @@ async function api(req, res, rel) {
 
   // Upload a photo; returns the cleaned 700x700 preview (not saved yet).
   if (rel === "api/admin/preview" && method === "POST") {
-    const mode = ["auto", "always", "never"].includes(req.headers["x-background"]) ? req.headers["x-background"] : "auto";
+    const mode = ["auto", "always", "never", "recenter"].includes(req.headers["x-background"]) ? req.headers["x-background"] : "auto";
     const buf = await readBody(req, MAX_UPLOAD);
     if (!buf.length) return json(req, res, 400, { error: "No file received." });
     const { jpeg, method: how } = await cleanPhoto(buf, mode);

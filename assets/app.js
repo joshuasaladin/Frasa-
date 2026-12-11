@@ -306,11 +306,14 @@
     $("peCurrent").src = imgUrl(p);
     $("pePick").hidden = false; $("peResult").hidden = true; $("peSave").disabled = true;
     $("peMsg").textContent = "";
+    if (er.on) stopErase();
+    $("peSave").disabled = true;
     document.querySelector('input[name="peBg"][value="auto"]').checked = true;
     $("photoEditor").hidden = false;
   }
   async function processPhoto() {
     if (!pe.file) return;
+    if (er.on) stopErase();
     const mode = document.querySelector('input[name="peBg"]:checked').value;
     $("pePick").hidden = true; $("peResult").hidden = false;
     $("peBefore").src = URL.createObjectURL(pe.file);
@@ -323,13 +326,72 @@
       pe.jpeg = await r.blob();
       $("peAfter").src = URL.createObjectURL(pe.jpeg);
       $("peSave").disabled = false;
-      const nice = { "removed background": "Background removed and replaced with white.", "already white": "Photo already had a white background; trimmed and centered.",
-        "used transparent background": "Used the transparent background; trimmed and centered.", "kept background": "Background kept; trimmed and centered." };
-      $("peMsg").textContent = (nice[pe.method] || pe.method) + " Not right? Try another background option above.";
+      $("peMsg").textContent = describeClean(pe.method);
     } catch (e) {
       $("peMsg").textContent = e.message;
     } finally { $("peWorking").hidden = true; }
   }
+  function describeClean(m) {
+    let msg = m.startsWith("removed background") ? "Background removed and replaced with white."
+      : m.startsWith("used transparent") ? "Used the photo's transparent background."
+      : m === "kept background" ? "Background kept; trimmed and centered."
+      : m.startsWith("background removal found no product") ? "Couldn't find the product, so the background was kept."
+      : m === "recentered" ? "Erased parts removed; photo trimmed and centered again." : m;
+    const extra = m.match(/removed (\d+) extra item/);
+    if (extra) msg += ` Also removed ${extra[1]} separate logo/label/icon${extra[1] === "1" ? "" : "s"}.`;
+    return msg + " Something left over? Use \u201cErase parts\u201d to paint it out.";
+  }
+
+  // ---- eraser: paint over leftovers (labels, stickers, watermarks) with white ----
+  const er = { on: false, drawing: false, undo: [], last: null };
+  function startErase() {
+    if (!pe.jpeg) return;
+    const c = $("peCanvas"), ctx = c.getContext("2d");
+    const img = new Image();
+    img.onload = () => {
+      ctx.drawImage(img, 0, 0, 700, 700);
+      er.on = true; er.undo = []; $("peUndo").disabled = true;
+      $("peAfter").hidden = true; c.hidden = false;
+      $("peEraseTools").hidden = false; $("peErase").hidden = true;
+      $("peSave").disabled = true;
+      $("peAfterCap").textContent = "Paint over anything that should be removed";
+      $("peMsg").textContent = "Paint over the parts you want gone, then click Apply.";
+    };
+    img.src = $("peAfter").src;
+  }
+  function stopErase() {
+    er.on = false;
+    $("peCanvas").hidden = true; $("peAfter").hidden = false;
+    $("peEraseTools").hidden = true; $("peErase").hidden = false;
+    $("peAfterCap").textContent = "How it will look";
+    $("peSave").disabled = !pe.jpeg;
+  }
+  function canvasPoint(e) {
+    const c = $("peCanvas"), r = c.getBoundingClientRect();
+    return { x: (e.clientX - r.left) * (c.width / r.width), y: (e.clientY - r.top) * (c.height / r.height) };
+  }
+  function paint(from, to) {
+    const ctx = $("peCanvas").getContext("2d");
+    const size = Number($("peBrush").value) * ($("peCanvas").width / $("peCanvas").getBoundingClientRect().width);
+    ctx.strokeStyle = "#fff"; ctx.fillStyle = "#fff"; ctx.lineCap = "round"; ctx.lineWidth = size;
+    ctx.beginPath(); ctx.moveTo(from.x, from.y); ctx.lineTo(to.x, to.y); ctx.stroke();
+    ctx.beginPath(); ctx.arc(to.x, to.y, size / 2, 0, Math.PI * 2); ctx.fill();
+  }
+  async function applyErase() {
+    const blob = await new Promise((r) => $("peCanvas").toBlob(r, "image/jpeg", 0.95));
+    stopErase();
+    $("peWorking").hidden = false; $("peSave").disabled = true;
+    $("peMsg").textContent = "Applying…";
+    try {
+      const r = await adminFetch("api/admin/preview", { method: "POST", headers: { "X-Background": "recenter" }, body: blob });
+      pe.jpeg = await r.blob();
+      pe.method = (pe.method ? pe.method + "; " : "") + "erased by hand";
+      $("peAfter").src = URL.createObjectURL(pe.jpeg);
+      $("peMsg").textContent = describeClean("recentered");
+    } catch (e) { $("peMsg").textContent = e.message; }
+    finally { $("peWorking").hidden = true; $("peSave").disabled = !pe.jpeg; }
+  }
+
   async function savePhoto() {
     if (!pe.jpeg || !pe.item) return;
     $("peSave").disabled = true;
@@ -439,6 +501,28 @@
   document.querySelectorAll('input[name="peBg"]').forEach((r) => r.addEventListener("change", processPhoto));
   $("peAgain").addEventListener("click", () => { $("pePick").hidden = false; $("peResult").hidden = true; $("peSave").disabled = true; $("peMsg").textContent = ""; });
   $("peSave").addEventListener("click", savePhoto);
+  $("peErase").addEventListener("click", startErase);
+  $("peEraseCancel").addEventListener("click", () => { stopErase(); $("peMsg").textContent = describeClean(pe.method); });
+  $("peEraseApply").addEventListener("click", applyErase);
+  $("peUndo").addEventListener("click", () => {
+    const prev = er.undo.pop();
+    if (prev) $("peCanvas").getContext("2d").putImageData(prev, 0, 0);
+    $("peUndo").disabled = !er.undo.length;
+  });
+  $("peCanvas").addEventListener("pointerdown", (e) => {
+    if (!er.on) return;
+    const ctx = $("peCanvas").getContext("2d");
+    er.undo.push(ctx.getImageData(0, 0, 700, 700)); if (er.undo.length > 20) er.undo.shift();
+    $("peUndo").disabled = false;
+    er.drawing = true; er.last = canvasPoint(e);
+    $("peCanvas").setPointerCapture(e.pointerId);
+    paint(er.last, er.last);
+  });
+  $("peCanvas").addEventListener("pointermove", (e) => {
+    if (!er.drawing) return;
+    const p = canvasPoint(e); paint(er.last, p); er.last = p;
+  });
+  ["pointerup", "pointercancel"].forEach((t) => $("peCanvas").addEventListener(t, () => { er.drawing = false; }));
   $("peCancel").addEventListener("click", () => { $("photoEditor").hidden = true; });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {

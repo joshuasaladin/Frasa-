@@ -32,9 +32,12 @@ placeholder from `images/products/`.
 1. Click **Edit** at the top right and enter the admin password.
 2. Click a product, then **Add photo** / **Change photo**. Choose a photo (or drag or
    paste one; on a phone you can take one with the camera).
-3. The site cleans it up automatically: it removes the background, puts the product
-   on white, centers it and sizes it like the other photos. Check the preview, try
-   another **Background** option if needed, then **Save photo**.
+3. The site cleans it up automatically: it removes the background, keeps only the
+   main product (separate logos, website labels, watermarks and icons are dropped),
+   puts it on white, centers it and sizes it like the other photos.
+4. If something is still left (for example a label that overlaps the product), click
+   **Erase parts**, paint over it, and click **Apply**; the photo is re-centered.
+   Then **Save photo**.
 
 In Edit mode you can also:
 - **Remove photo** (show the drawn placeholder) or **Go back to original photo**.

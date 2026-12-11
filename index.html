@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Frasa Brand Catalog</title>
-<link rel="icon" href="assets/frasa-logo.png?v=5">
+<link rel="icon" href="assets/frasa-logo.png?v=6">
 <meta name="theme-color" content="#fb4d00">
-<link rel="stylesheet" href="assets/styles.css?v=5">
+<link rel="stylesheet" href="assets/styles.css?v=6">
 </head>
 <body>
 <header class="top">
   <button class="menu-btn" id="menuBtn" aria-label="Show brands">☰</button>
-  <div class="logo"><img src="assets/frasa-logo.png?v=5" alt="Frasa"><span>Brand Catalog</span></div>
+  <div class="logo"><img src="assets/frasa-logo.png?v=6" alt="Frasa"><span>Brand Catalog</span></div>
   <div class="search">
     <input id="search" type="search" placeholder="Search products, item #, brand…" autocomplete="off">
   </div>
@@ -90,8 +90,7 @@
     <h3 id="peTitle">Change photo</h3>
     <fieldset class="bg-opts">
       <legend>Background</legend>
-      <label><input type="radio" name="peBg" value="auto" checked> Automatic (recommended)</label>
-      <label><input type="radio" name="peBg" value="always"> Always remove background</label>
+      <label><input type="radio" name="peBg" value="auto" checked> Remove background (recommended)</label>
       <label><input type="radio" name="peBg" value="never"> Keep background (only trim and center)</label>
     </fieldset>
     <div id="pePick">
@@ -105,9 +104,15 @@
     <div id="peResult" hidden>
       <div class="ba">
         <figure><img id="peBefore" alt="Uploaded photo"><figcaption>Your photo</figcaption></figure>
-        <figure><div class="after"><img id="peAfter" alt="Cleaned photo"><div class="working" id="peWorking" hidden><span class="spinner"></span></div></div><figcaption>How it will look</figcaption></figure>
+        <figure><div class="after"><img id="peAfter" alt="Cleaned photo"><canvas id="peCanvas" width="700" height="700" hidden></canvas><div class="working" id="peWorking" hidden><span class="spinner"></span></div></div><figcaption id="peAfterCap">How it will look</figcaption></figure>
       </div>
-      <button class="link" id="peAgain">Choose a different photo</button>
+      <div class="erase-bar" id="peEraseTools" hidden>
+        <label>Brush size <input type="range" id="peBrush" min="6" max="90" value="28"></label>
+        <button class="btn small" id="peUndo" disabled>Undo</button>
+        <button class="btn small" id="peEraseCancel">Cancel</button>
+        <button class="btn small primary" id="peEraseApply">Apply</button>
+      </div>
+      <div class="pe-links"><button class="btn small" id="peErase">✎ Erase parts</button><button class="link" id="peAgain">Choose a different photo</button></div>
     </div>
     <p class="pe-msg" id="peMsg"></p>
     <div class="dialog-btns"><button class="btn" id="peCancel">Cancel</button><button class="btn primary" id="peSave" disabled>Save photo</button></div>
@@ -129,6 +134,6 @@
 <footer class="foot" id="foot"></footer>
 
 <script src="data/catalog.js"></script>
-<script src="assets/app.js?v=5"></script>
+<script src="assets/app.js?v=6"></script>
 </body>
 </html>
