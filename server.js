@@ -215,6 +215,11 @@ function installDeps() {
   });
 }
 async function boot() {
+  // On Render the disk is wiped at every deploy, so edits must go to the database.
+  if (process.env.RENDER && !process.env.DATABASE_URL) {
+    console.log("Editing is off: set DATABASE_URL to the Postgres Internal Database URL to turn it on.");
+    return;
+  }
   if (!depsPresent()) await installDeps();
   const s = openStore();
   await s.init();
