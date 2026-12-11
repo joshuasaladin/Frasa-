@@ -3,6 +3,15 @@
   "private": true,
   "version": "1.0.0",
   "description": "Internal Frasa brand catalog for the sales team",
-  "scripts": { "start": "node server.js" },
-  "engines": { "node": ">=18" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.6"
+  }
 }

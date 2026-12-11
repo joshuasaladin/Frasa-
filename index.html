@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Frasa Brand Catalog</title>
-<link rel="icon" href="assets/frasa-logo.png?v=4">
+<link rel="icon" href="assets/frasa-logo.png?v=5">
 <meta name="theme-color" content="#fb4d00">
-<link rel="stylesheet" href="assets/styles.css?v=4">
+<link rel="stylesheet" href="assets/styles.css?v=5">
 </head>
 <body>
 <header class="top">
   <button class="menu-btn" id="menuBtn" aria-label="Show brands">☰</button>
-  <div class="logo"><img src="assets/frasa-logo.png?v=4" alt="Frasa"><span>Brand Catalog</span></div>
+  <div class="logo"><img src="assets/frasa-logo.png?v=5" alt="Frasa"><span>Brand Catalog</span></div>
   <div class="search">
     <input id="search" type="search" placeholder="Search products, item #, brand…" autocomplete="off">
   </div>
@@ -30,7 +30,10 @@
     <option value="stock">Sort: Most in stock</option>
     <option value="ytd">Sort: Best sellers (YTD)</option>
   </select>
+  <button class="btn ghost" id="removedBtn" hidden>Removed</button>
+  <button class="btn ghost" id="editBtn" hidden title="Change photos or remove items (admin password needed)">Edit</button>
 </header>
+<div class="edit-bar" id="editBar" hidden>Edit mode is on: click a product to change or remove its photo, or to remove the item. Use <b>Remove brand</b> next to a brand name to remove a whole brand.</div>
 
 <div class="layout">
   <nav class="brands" id="brandNav" aria-label="Brands">
@@ -54,13 +57,78 @@
       <div class="m-brand" id="mBrand"></div>
       <h2 id="mTitle"></h2>
       <dl id="mFacts"></dl>
+      <div class="m-edit" id="mEdit" hidden></div>
     </div>
   </div>
 </div>
 
+<!-- admin password -->
+<div class="dialog" id="login" hidden>
+  <div class="dialog-card small" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <h3 id="loginTitle">Turn on Edit mode</h3>
+    <p>Enter the admin password to change photos or remove items.</p>
+    <input type="password" id="loginPass" autocomplete="current-password" placeholder="Admin password">
+    <p class="err" id="loginMsg"></p>
+    <div class="dialog-btns"><button class="btn" id="loginCancel">Cancel</button><button class="btn primary" id="loginGo">Unlock</button></div>
+  </div>
+</div>
+
+<!-- step-by-step confirmation -->
+<div class="dialog" id="confirm" hidden>
+  <div class="dialog-card small" role="alertdialog" aria-modal="true" aria-labelledby="cTitle">
+    <div class="step" id="cStep"></div>
+    <h3 id="cTitle"></h3>
+    <p id="cText"></p>
+    <div id="cTypeWrap" hidden><label id="cTypeLabel" for="cType"></label><input id="cType" autocomplete="off" spellcheck="false"></div>
+    <div class="dialog-btns"><button class="btn" id="cCancel">Cancel</button><button class="btn danger" id="cOk"></button></div>
+  </div>
+</div>
+
+<!-- photo editor -->
+<div class="dialog" id="photoEditor" hidden>
+  <div class="dialog-card wide" role="dialog" aria-modal="true" aria-labelledby="peTitle">
+    <h3 id="peTitle">Change photo</h3>
+    <fieldset class="bg-opts">
+      <legend>Background</legend>
+      <label><input type="radio" name="peBg" value="auto" checked> Automatic (recommended)</label>
+      <label><input type="radio" name="peBg" value="always"> Always remove background</label>
+      <label><input type="radio" name="peBg" value="never"> Keep background (only trim and center)</label>
+    </fieldset>
+    <div id="pePick">
+      <label class="drop" id="peDrop">
+        <input type="file" id="peFile" accept="image/*">
+        <img id="peCurrent" alt="Current image">
+        <span><b>Choose a photo</b>, drag one here, or paste it (Ctrl+V).<br>
+        Any photo works: it is cleaned up automatically to a white background, centered and sized like the other products.</span>
+      </label>
+    </div>
+    <div id="peResult" hidden>
+      <div class="ba">
+        <figure><img id="peBefore" alt="Uploaded photo"><figcaption>Your photo</figcaption></figure>
+        <figure><div class="after"><img id="peAfter" alt="Cleaned photo"><div class="working" id="peWorking" hidden><span class="spinner"></span></div></div><figcaption>How it will look</figcaption></figure>
+      </div>
+      <button class="link" id="peAgain">Choose a different photo</button>
+    </div>
+    <p class="pe-msg" id="peMsg"></p>
+    <div class="dialog-btns"><button class="btn" id="peCancel">Cancel</button><button class="btn primary" id="peSave" disabled>Save photo</button></div>
+  </div>
+</div>
+
+<!-- removed items and brands -->
+<div class="dialog" id="removedPanel" hidden>
+  <div class="dialog-card" role="dialog" aria-modal="true" aria-labelledby="rmTitle">
+    <button class="close" id="rmClose" aria-label="Close">×</button>
+    <h3 id="rmTitle">Removed items and brands</h3>
+    <p>These are hidden from the catalog. Click <b>Restore</b> to bring one back.</p>
+    <ul class="rm-list" id="rmList"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
 <footer class="foot" id="foot"></footer>
 
 <script src="data/catalog.js"></script>
-<script src="assets/app.js?v=4"></script>
+<script src="assets/app.js?v=5"></script>
 </body>
 </html>
