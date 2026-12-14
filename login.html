@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Sign in · Frasa Brand Catalog</title>
+<meta name="theme-color" content="#fb4d00">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/assets/icons/favicon-64.png">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Frasa">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+  :root { --orange: #fb4d00; --orange-dark: #d94200; --gray: #858585; --ink: #1b1f24; --line: #e4e7ec; --err: #b42318; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body { margin: 0; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: var(--ink); background: #fff; }
+  .page { min-height: 100%; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(380px, 1fr); }
+
+  /* the shelf: real Frasa products standing on an orange wall */
+  .wall { position: relative; background: var(--orange); overflow: hidden; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 0 12vh; }
+  .wall p { position: absolute; top: 44px; left: 48px; right: 48px; margin: 0; color: #fff; font-size: clamp(26px, 2.6vw, 40px); line-height: 1.15; font-weight: 750; letter-spacing: -0.01em; max-width: 15ch; }
+  /* each product's share of the row = its width/height (--r), so they all fit */
+  .shelf { position: relative; display: flex; align-items: flex-end; gap: 1.4%; width: min(100% - 56px, 880px); margin: 0 auto; }
+  .shelf img { flex: var(--r) 1 0; width: 0; min-width: 0; height: auto; filter: drop-shadow(0 10px 8px rgba(80, 20, 0, .28)); transform-origin: bottom center; }
+  .board { height: 16px; width: min(100% - 28px, 920px); margin: 0 auto; background: #fff; border-radius: 3px; box-shadow: 0 14px 0 -6px rgba(0,0,0,.12); }
+  @media (prefers-reduced-motion: no-preference) {
+    .shelf img { animation: stock .6s cubic-bezier(.2,.9,.3,1.25) both; }
+    .shelf img:nth-child(2) { animation-delay: .06s } .shelf img:nth-child(3) { animation-delay: .12s }
+    .shelf img:nth-child(4) { animation-delay: .18s } .shelf img:nth-child(5) { animation-delay: .24s }
+    .shelf img:nth-child(6) { animation-delay: .30s } .shelf img:nth-child(7) { animation-delay: .36s }
+    .shelf img:nth-child(8) { animation-delay: .42s } .shelf img:nth-child(9) { animation-delay: .48s }
+    @keyframes stock { from { opacity: 0; transform: translateY(-40px); } }
+  }
+
+  .panel { display: flex; flex-direction: column; justify-content: center; padding: 48px clamp(28px, 6vw, 88px); }
+  .form { width: 100%; max-width: 360px; }
+  .logo { display: block; width: 210px; height: auto; margin: 0 0 28px -4px; }
+  h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .lede { color: #555c66; margin: 0 0 28px; }
+  label.f { display: block; font-size: 14px; font-weight: 600; margin: 0 0 6px; }
+  .field { position: relative; margin-bottom: 18px; }
+  input[type=text], input[type=password] { width: 100%; font: inherit; font-size: 17px; padding: 13px 14px; border: 1.5px solid #cfd4dc; border-radius: 10px; background: #fff; color: var(--ink); }
+  input[type=password], #password[type=text] { padding-right: 70px; }
+  input:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(251, 77, 0, .18); }
+  .show { position: absolute; right: 6px; bottom: 7px; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; color: var(--orange-dark); padding: 6px 10px; border-radius: 6px; cursor: pointer; }
+  .show:focus-visible { outline: 2px solid var(--orange); }
+  .keep { display: flex; gap: 10px; align-items: center; font-size: 15px; margin: 4px 0 24px; cursor: pointer; }
+  .keep input { width: 20px; height: 20px; accent-color: var(--orange); margin: 0; }
+  button.go { width: 100%; font: inherit; font-size: 17px; font-weight: 700; padding: 14px; border: 0; border-radius: 10px; background: var(--orange); color: #fff; cursor: pointer; }
+  button.go:hover { background: var(--orange-dark); }
+  button.go:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  button.go[disabled] { opacity: .7; cursor: progress; }
+  .err { display: flex; gap: 10px; align-items: flex-start; background: #fef3f2; color: var(--err); border-radius: 10px; padding: 12px 14px; margin: 0 0 20px; font-size: 15px; }
+  .err[hidden] { display: none; }
+  .foot { margin-top: 36px; color: var(--gray); font-size: 13px; }
+
+  @media (max-width: 820px) {
+    .page { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+    .wall { padding: calc(env(safe-area-inset-top) + 16px) 0 12px; min-height: 0; }
+    .wall p { position: static; padding: 0 22px 12px; font-size: 19px; max-width: none; }
+    .shelf { width: min(100% - 40px, 420px); }
+    .shelf img.x { display: none; }
+    .board { height: 9px; width: min(100% - 20px, 440px); }
+    .panel { justify-content: flex-start; padding: 22px 22px calc(env(safe-area-inset-bottom) + 22px); }
+    .form { max-width: 440px; margin: 0 auto; }
+    .logo { width: 128px; margin: 0 0 14px -2px; }
+    h1 { font-size: 21px; }
+    .lede { font-size: 15px; margin-bottom: 16px; }
+    .field { margin-bottom: 12px; }
+    input[type=text], input[type=password] { padding: 11px 13px; }
+    .keep { margin: 2px 0 16px; }
+    .foot { margin-top: 20px; }
+  }
+  @media (max-width: 820px) and (max-height: 620px) {
+    .wall p { display: none; }
+    .wall { padding-top: calc(env(safe-area-inset-top) + 12px); }
+    .panel { padding-top: 14px; }
+    .lede { margin-bottom: 12px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="wall" aria-hidden="true">
+    <p>Every brand Frasa carries, in your pocket.</p>
+    <div class="shelf">
+      <img src="/assets/login/7100075.webp" alt="" style="--r:0.530">
+      <img src="/assets/login/35700129.webp" alt="" style="--r:0.417">
+      <img class="s" src="/assets/login/3320611.webp" alt="" style="--r:0.290">
+      <img src="/assets/login/7527007.webp" alt="" style="--r:0.727">
+      <img class="s" src="/assets/login/1460401.webp" alt="" style="--r:0.298">
+      <img class="x" src="/assets/login/4241152.webp" alt="" style="--r:0.607">
+      <img class="s x" src="/assets/login/0140503P.webp" alt="" style="--r:0.245">
+      <img src="/assets/login/12200659.webp" alt="" style="--r:0.727">
+      <img class="s x" src="/assets/login/7520928.webp" alt="" style="--r:0.506">
+    </div>
+    <div class="board"></div>
+  </div>
+
+  <main class="panel">
+    <form class="form" method="post" action="/login" id="form">
+      <img class="logo" src="/assets/frasa-logo.png" alt="Frasa">
+      <h1>Sign in to the Brand Catalog</h1>
+      <p class="lede">Products, prices and stock for the Frasa sales team.</p>
+
+      <div class="err" id="err" role="alert" {{errorHidden}}>{{error}}</div>
+
+      <input type="hidden" name="next" value="{{next}}">
+      <div class="field">
+        <label class="f" for="username">Username</label>
+        <input type="text" id="username" name="username" value="{{user}}" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required {{focusUser}}>
+      </div>
+      <div class="field">
+        <label class="f" for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required {{focusPass}}>
+        <button type="button" class="show" id="show" aria-controls="password" aria-pressed="false">Show</button>
+      </div>
+      <label class="keep"><input type="checkbox" name="remember" value="1" checked> Keep me signed in on this device</label>
+      <button class="go" type="submit" id="go">Sign in</button>
+      <p class="foot">For Frasa staff only. Ask your manager for the login.</p>
+    </form>
+  </main>
+</div>
+<script>
+  (function () {
+    var pw = document.getElementById("password"), show = document.getElementById("show");
+    show.addEventListener("click", function () {
+      var on = pw.type === "password";
+      pw.type = on ? "text" : "password";
+      show.textContent = on ? "Hide" : "Show";
+      show.setAttribute("aria-pressed", String(on));
+      pw.focus();
+    });
+    var next = document.querySelector('input[name="next"]');
+    if (location.hash && next.value.indexOf("#") < 0) next.value += location.hash;
+    document.getElementById("form").addEventListener("submit", function () {
+      var b = document.getElementById("go"); b.disabled = true; b.textContent = "Signing in…";
+    });
+  })();
+</script>
+</body>
+</html>

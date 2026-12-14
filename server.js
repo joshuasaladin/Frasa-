@@ -2,7 +2,8 @@
 // admins change product photos and remove items or brands from the website.
 //
 // Environment (Render dashboard > Environment):
-//   SITE_USER / SITE_PASSWORD  login for everyone (sales team)
+//   SITE_USER / SITE_PASSWORD  login for everyone (sales team), on the /login page.
+//                              Changing SITE_PASSWORD signs everyone out.
 //   ADMIN_PASSWORD             extra password that unlocks Edit mode; editing is off if unset
 //   DATABASE_URL               Postgres where edits are kept (local runs use .data/ instead)
 const http = require("http");
@@ -19,8 +20,11 @@ const PASS = process.env.SITE_PASSWORD;
 const ADMIN_PASS = process.env.ADMIN_PASSWORD || "";
 if (!PASS) { console.error("SITE_PASSWORD is not set; refusing to start."); process.exit(1); }
 
-const PUBLIC = ["index.html", "assets", "data/catalog.js", "images", "photos"];
-const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
+const PUBLIC = ["index.html", "assets", "data/catalog.js", "images", "photos", "manifest.webmanifest", "sw.js"];
+// Served without signing in: the login page's own files and what phones need to
+// install the app (name, icons). Nothing about products, prices or stock.
+const OPEN = ["login", "logout", "healthz", "manifest.webmanifest", "sw.js", "assets/frasa-logo.png", "assets/icons/", "assets/login/"];
+const TYPES = { ".webmanifest": "application/manifest+json", ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
   ".svg": "image/svg+xml", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp", ".ico": "image/x-icon" };
 const MAX_UPLOAD = 25 * 1024 * 1024;
 
@@ -37,12 +41,96 @@ const getState = async () => (store ? (stateCache ||= await store.state()) : EMP
 const changed = () => { stateCache = null; };
 
 const safeEq = (a, b) => { const x = Buffer.from(String(a)), y = Buffer.from(String(b)); return x.length === y.length && crypto.timingSafeEqual(x, y); };
-function authorized(req) {
+// Sign-in: a signed cookie, so the login works inside home-screen apps (the
+// browser's own password popup does not). The signing key comes from the site
+// password, so changing SITE_PASSWORD signs everyone out.
+const SESSION_KEY = crypto.createHash("sha256").update("frasa-session\n" + USER + "\n" + PASS).digest();
+const COOKIE = "frasa_session";
+const DAY = 86400000, REMEMBER_DAYS = 180;
+const sign = (data) => crypto.createHmac("sha256", SESSION_KEY).update(data).digest("base64url");
+function makeToken(remember) {
+  const data = Buffer.from(JSON.stringify({ u: USER, r: remember ? 1 : 0, e: Date.now() + (remember ? REMEMBER_DAYS * DAY : DAY) })).toString("base64url");
+  return data + "." + sign(data);
+}
+function readSession(req) {
+  const m = (req.headers.cookie || "").match(new RegExp("(?:^|;\\s*)" + COOKIE + "=([^;]+)"));
+  if (!m) return null;
+  const [data, sig] = m[1].split(".");
+  if (!data || !sig || !safeEq(sig, sign(data))) return null;
+  try { const t = JSON.parse(Buffer.from(data, "base64url").toString()); return t.e > Date.now() && t.u === USER ? t : null; } catch { return null; }
+}
+const isHttps = (req) => (req.headers["x-forwarded-proto"] || "").split(",")[0].trim() === "https";
+function sessionCookie(req, token, remember) {
+  return `${COOKIE}=${token}; Path=/; HttpOnly; SameSite=Lax${isHttps(req) ? "; Secure" : ""}` + (remember ? `; Max-Age=${REMEMBER_DAYS * 86400}` : "");
+}
+function basicOk(req) {   // still accepted, for scripts and tools
   const h = req.headers.authorization || "";
   if (!h.startsWith("Basic ")) return false;
   const [u, ...rest] = Buffer.from(h.slice(6), "base64").toString().split(":");
   const okUser = safeEq(u, USER), okPass = safeEq(rest.join(":"), PASS);
   return okUser && okPass;
+}
+
+// Slow down password guessing: after 8 wrong tries from one address in 15 minutes,
+// that address must wait 15 minutes.
+const failures = new Map();
+const clientIp = (req) => (req.headers["x-forwarded-for"] || "").split(",")[0].trim() || req.socket.remoteAddress || "";
+function tooManyTries(ip) {
+  const f = failures.get(ip);
+  if (!f) return false;
+  if (Date.now() - f.first > 15 * 60000) { failures.delete(ip); return false; }
+  return f.n >= 8;
+}
+function noteFailure(ip) {
+  const f = failures.get(ip);
+  if (!f || Date.now() - f.first > 15 * 60000) failures.set(ip, { n: 1, first: Date.now() });
+  else f.n++;
+  if (failures.size > 5000) failures.clear();
+}
+
+const LOGIN_HTML = fs.readFileSync(path.join(ROOT, "login.html"), "utf8");
+const escHtml = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const safeNext = (n) => (typeof n === "string" && /^\/(?!\/)[^\\]*$/.test(n) && !n.startsWith("/login") ? n : "/");
+function loginPage(req, res, { error = "", user = "", next = "/" } = {}, status = 200) {
+  const html = LOGIN_HTML
+    .replace("{{error}}", escHtml(error)).replace("{{errorHidden}}", error ? "" : "hidden")
+    .replace("{{user}}", escHtml(user)).replace("{{next}}", escHtml(safeNext(next)))
+    .replace("{{focusUser}}", user ? "" : "autofocus").replace("{{focusPass}}", user ? "autofocus" : "");
+  res.writeHead(status, { ...BASE_HEADERS, "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store" });
+  res.end(html);
+}
+async function handleLogin(req, res, url) {
+  if (req.method === "GET") {
+    if (readSession(req)) { res.writeHead(303, { ...BASE_HEADERS, Location: safeNext(url.searchParams.get("next")) }); return res.end(); }
+    return loginPage(req, res, { next: url.searchParams.get("next") || "/" });
+  }
+  if (req.method !== "POST") return send(req, res, 405, "Method not allowed", "text/plain");
+  const form = new URLSearchParams((await readBody(req, 10000)).toString());
+  const user = (form.get("username") || "").trim(), pass = form.get("password") || "", next = form.get("next") || "/";
+  const ip = clientIp(req);
+  if (tooManyTries(ip)) {
+    return loginPage(req, res, { user, next, error: "Too many wrong tries. Wait 15 minutes, then sign in again." }, 429);
+  }
+  const ok = safeEq(user.toLowerCase(), USER.toLowerCase()) & safeEq(pass, PASS);
+  if (!ok) {
+    noteFailure(ip);
+    await new Promise((r) => setTimeout(r, 700));
+    return loginPage(req, res, { user, next, error: "That username or password isn't right. Check both and try again." }, 401);
+  }
+  failures.delete(ip);
+  const remember = form.get("remember") === "1";
+  res.writeHead(303, { ...BASE_HEADERS, "Set-Cookie": sessionCookie(req, makeToken(remember), remember), Location: safeNext(next), "Cache-Control": "no-store" });
+  res.end();
+}
+
+// Returns true if the request may see the catalog. Renews "keep me signed in"
+// cookies that are past half their life, so regular users are never logged out.
+function authorized(req, res) {
+  if (basicOk(req)) return true;
+  const t = readSession(req);
+  if (!t) return false;
+  if (t.r && t.e - Date.now() < (REMEMBER_DAYS / 2) * DAY) res.setHeader("Set-Cookie", sessionCookie(req, makeToken(true), true));
+  return true;
 }
 const isAdmin = (req) => !!ADMIN_PASS && safeEq(req.headers["x-admin-password"] || "", ADMIN_PASS);
 
@@ -157,14 +245,29 @@ async function api(req, res, rel) {
 }
 
 async function handle(req, res) {
-  if (req.url === "/healthz") { res.writeHead(200, BASE_HEADERS); return res.end("ok"); }
-  if (!authorized(req)) {
-    res.writeHead(401, { ...BASE_HEADERS, "WWW-Authenticate": 'Basic realm="Frasa Brand Catalog", charset="UTF-8"', "Content-Type": "text/plain" });
-    return res.end("Login required");
+  let url, rel;
+  try {
+    url = new URL(req.url, "http://x");
+    rel = decodeURIComponent(url.pathname).replace(/^\/+/, "");
+  } catch { return send(req, res, 400, "Bad request", "text/plain"); }
+
+  if (rel === "healthz") { res.writeHead(200, BASE_HEADERS); return res.end("ok"); }
+  if (rel === "login") return handleLogin(req, res, url);
+  if (rel === "logout") {
+    res.writeHead(303, { ...BASE_HEADERS, "Set-Cookie": `${COOKIE}=; Path=/; HttpOnly; SameSite=Lax; Max-Age=0`, Location: "/login", "Clear-Site-Data": '"cache", "storage"' });
+    return res.end();
   }
-  let rel;
-  try { rel = decodeURIComponent(new URL(req.url, "http://x").pathname).replace(/^\/+/, "") || "index.html"; }
-  catch { return send(req, res, 400, "Bad request", "text/plain"); }
+  const open = OPEN.some((p) => (p.endsWith("/") ? rel.startsWith(p) : rel === p));
+  if (!open && !authorized(req, res)) {
+    // Pages go to the sign-in page; data and images just answer 401.
+    const wantsPage = req.method === "GET" && (rel === "" || rel === "index.html" || (req.headers.accept || "").includes("text/html"));
+    if (wantsPage) {
+      res.writeHead(303, { ...BASE_HEADERS, Location: "/login" + (rel ? "?next=" + encodeURIComponent("/" + rel + url.search) : ""), "Cache-Control": "no-store" });
+      return res.end();
+    }
+    return json(req, res, 401, { error: "Please sign in again.", login: "/login" });
+  }
+  rel = rel || "index.html";
 
   if (rel.startsWith("api/")) return api(req, res, rel);
 

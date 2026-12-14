@@ -143,6 +143,7 @@
 
   async function adminFetch(url, opts = {}) {
     const r = await fetch(url, { ...opts, headers: { ...(opts.headers || {}), "X-Admin-Password": adminPass() } });
+    if (r.status === 401) { location.href = "/login?next=" + encodeURIComponent(location.pathname + location.hash); throw new Error("Please sign in again."); }
     if (!r.ok) {
       let msg = "Something went wrong. Please try again.";
       try { msg = (await r.json()).error || msg; } catch {}
@@ -154,6 +155,7 @@
   async function reloadEdits() {
     try {
       const r = await fetch("api/state", { cache: "no-store" });
+      if (r.status === 401) { location.href = "/login"; return; }
       if (r.ok) edits = await r.json();
     } catch {}
     applyEdits();
@@ -541,6 +543,27 @@
   applyEdits();
   $("foot").textContent = `Frasa internal use only · Catalog built ${fmtDate(C.generated)} from ${C.source}`;
   render();
+  // ---------- Home-screen app ----------
+  const standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  document.body.classList.toggle("standalone", standalone);
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  // Android / Chrome / Edge: offer an "Install app" button when the browser allows it.
+  let installEvt = null;
+  window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; $("installBtn").hidden = false; });
+  $("installBtn").addEventListener("click", async () => {
+    if (!installEvt) return;
+    installEvt.prompt();
+    await installEvt.userChoice.catch(() => {});
+    installEvt = null; $("installBtn").hidden = true;
+  });
+  window.addEventListener("appinstalled", () => { $("installBtn").hidden = true; toast("Frasa was added to your Home Screen."); });
+  // iPhone / iPad Safari has no install button: show how, once.
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios && !standalone && !localStorage.getItem("frasaIosTip")) $("iosTip").hidden = false;
+  $("iosTipClose").addEventListener("click", () => { $("iosTip").hidden = true; localStorage.setItem("frasaIosTip", "1"); });
+  window.addEventListener("offline", () => toast("You're offline. Showing the products saved on this device."));
+  window.addEventListener("online", () => toast("Back online."));
+
   reloadEdits().then(() => {
     render();
     if (edits.editing && adminPass()) adminFetch("api/admin/check").then(() => setEditMode(true)).catch(() => {});

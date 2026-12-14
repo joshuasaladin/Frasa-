@@ -6,6 +6,17 @@ price (Level 1), stock on hand, YTD quantity sold and last sold date.
 
 **Internal use only:** it contains pricing and stock data. Host it somewhere private.
 
+## Install it on a phone
+Open the site in the phone's browser and sign in (leave **Keep me signed in on this
+device** checked), then:
+- **iPhone / iPad (Safari):** tap Share, then **Add to Home Screen**.
+- **Android (Chrome):** tap **Install app** at the top of the catalog, or the browser
+  menu, then **Install app** / **Add to Home screen**.
+
+It opens full screen like an app, with the Frasa icon. With no signal it still shows
+the products and photos already viewed on that phone; prices and stock refresh
+whenever there is a connection. **Sign out** (top right) also clears that saved copy.
+
 ## Open it
 Open `index.html` in a browser, or serve the folder from any static web host
 (an internal server, SharePoint, a private hosting service). No server code
@@ -68,8 +79,11 @@ without one. The tools in `tools/` (`crawl_site.py`, `slug_match.py`,
 you upload yourself are never overwritten by them.
 
 ## Hosting on Render
-The site runs on Render as a small Node web service (`server.js`) that asks for a
-username and password before showing anything. Set these in the Render dashboard
+The site runs on Render as a small Node web service (`server.js`) that shows a
+sign-in page (`login.html`) before anything else. Signed-in devices stay signed in
+for 180 days; changing `SITE_PASSWORD` signs everyone out. Only the sign-in page,
+the app icon and the app name file (`manifest.webmanifest`, `sw.js`) load without
+signing in. Set these in the Render dashboard
 under the service's **Environment**:
 
 - `SITE_USER`: login name (default `frasa`)
