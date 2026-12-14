@@ -2,9 +2,10 @@
 
 An online catalog for Frasa sales people. It shows every brand Frasa carries
 and every product under each brand, with an image, item #, pack size, unit,
-price (Level 1), stock on hand, YTD quantity sold and last sold date.
+YTD quantity sold and last sold date. Prices and stock on hand are deliberately left
+out: `tools/build_catalog.py` does not copy them from the spreadsheet.
 
-**Internal use only:** it contains pricing and stock data. Host it somewhere private.
+**Internal use only:** it contains sales data. Host it somewhere private.
 
 ## Install it on a phone
 Open the site in the phone's browser and sign in (leave **Keep me signed in on this
@@ -14,8 +15,8 @@ device** checked), then:
   menu, then **Install app** / **Add to Home screen**.
 
 It opens full screen like an app, with the Frasa icon. With no signal it still shows
-the products and photos already viewed on that phone; prices and stock refresh
-whenever there is a connection. **Sign out** (top right) also clears that saved copy.
+the products and photos already viewed on that phone; it refreshes whenever there
+is a connection. **Sign out** (top right) also clears that saved copy.
 
 ## Open it
 Open `index.html` in a browser, or serve the folder from any static web host
@@ -24,7 +25,9 @@ or database is needed.
 
 - Search box: product name, item number, brand or pack size (press `/` to jump to it)
 - Sidebar: pick one brand, or "All brands" to see every brand in its own section
-- "In stock only" and sort options (name, item #, price, stock, best sellers)
+- Sort options (name, item #, best sellers)
+- In Edit mode only: filter by image (all, with real photo, still needs photo)
+- On a phone, ☰ opens the brand list; tap outside it to close
 - Click a product to see all of its details
 
 ## Update the catalog

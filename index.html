@@ -13,17 +13,16 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Frasa">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="stylesheet" href="assets/styles.css?v=7">
+<link rel="stylesheet" href="assets/styles.css?v=8">
 </head>
 <body>
 <header class="top">
   <button class="menu-btn" id="menuBtn" aria-label="Show brands">☰</button>
-  <div class="logo"><img src="assets/frasa-logo.png?v=7" alt="Frasa"><span>Brand Catalog</span></div>
+  <div class="logo"><img src="assets/frasa-logo.png?v=8" alt="Frasa"><span>Brand Catalog</span></div>
   <div class="search">
     <input id="search" type="search" placeholder="Search products, item #, brand…" autocomplete="off">
   </div>
-  <label class="toggle"><input type="checkbox" id="inStock"> In stock only</label>
-  <select id="photoFilter" aria-label="Filter by image">
+  <select id="photoFilter" aria-label="Filter by image" hidden>
     <option value="">All images</option>
     <option value="real">With real photo</option>
     <option value="drawn">Still needs photo</option>
@@ -31,9 +30,6 @@
   <select id="sort" aria-label="Sort products">
     <option value="name">Sort: Name A–Z</option>
     <option value="item">Sort: Item #</option>
-    <option value="priceAsc">Sort: Price low → high</option>
-    <option value="priceDesc">Sort: Price high → low</option>
-    <option value="stock">Sort: Most in stock</option>
     <option value="ytd">Sort: Best sellers (YTD)</option>
   </select>
   <button class="btn ghost" id="removedBtn" hidden>Removed</button>
@@ -44,6 +40,7 @@
 <div class="edit-bar" id="editBar" hidden>Edit mode is on: click a product to change or remove its photo, or to remove the item. Use <b>Remove brand</b> next to a brand name to remove a whole brand.</div>
 
 <div class="layout">
+  <div class="scrim" id="navScrim" hidden></div>
   <nav class="brands" id="brandNav" aria-label="Brands">
     <div class="brands-head">Brands <span id="brandCount"></span></div>
     <input id="brandFilter" type="search" placeholder="Find a brand…" autocomplete="off">
@@ -150,6 +147,6 @@
 <footer class="foot" id="foot"></footer>
 
 <script src="data/catalog.js"></script>
-<script src="assets/app.js?v=7"></script>
+<script src="assets/app.js?v=8"></script>
 </body>
 </html>

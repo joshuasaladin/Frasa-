@@ -108,8 +108,6 @@ def main():
             "b": code,
             "p": pack,
             "u": uom,
-            "q": get(r, "On Hand Quantity"),
-            "$": round(float(price), 2) if isinstance(price, (int, float)) else None,
             "y": get(r, "Item YTD Quantity"),
             "l": last,
             "img": f"img/{item}",

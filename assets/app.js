@@ -2,9 +2,6 @@
   "use strict";
   const C = window.CATALOG;
   const $ = (id) => document.getElementById(id);
-  const amount = (v) => v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const money = (v) => (v == null ? "—" : "AWG " + amount(v));
-  const moneyHtml = (v) => (v == null ? "—" : `<small>AWG</small>${amount(v)}`);
   const num = (v) => (v == null || v === "" ? "—" : Number(v).toLocaleString("en-US"));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmtDate = (d) => (d ? new Date(d + "T00:00:00").toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" }) : "—");
@@ -18,7 +15,7 @@
   const allBrandCodes = Object.keys(C.brands).sort((a, b) => brandName(a).localeCompare(brandName(b)));
   const byId = new Map(allProducts.map((p) => [p.id, p]));
 
-  const state = { q: "", brand: "", inStock: false, sort: "name", photo: "" };
+  const state = { q: "", brand: "", sort: "name", photo: "" };
   // Edits made on the website (loaded from the server): photo changes and removals.
   let edits = { photos: {}, removed: {}, editing: false };
   let products = allProducts, brandCodes = allBrandCodes;
@@ -32,19 +29,9 @@
   const hasPhoto = (p) => { const e = photoEdit(p); return e ? !e.removed : p.ph; };
   const imgUrl = (p) => { const e = photoEdit(p); return e ? `${p.img}?v=${e.v}` : p.img; };
 
-  function stockBadge(q) {
-    const n = Number(q) || 0;
-    if (n <= 0) return '<span class="badge out">Out of stock</span>';
-    if (n < 10) return `<span class="badge low">Low · ${num(n)}</span>`;
-    return `<span class="badge ok">In stock · ${num(n)}</span>`;
-  }
-
   const sorters = {
     name: (a, b) => a.d.localeCompare(b.d),
     item: (a, b) => a.id.localeCompare(b.id, undefined, { numeric: true }),
-    priceAsc: (a, b) => (a.$ ?? 1e12) - (b.$ ?? 1e12),
-    priceDesc: (a, b) => (b.$ ?? -1) - (a.$ ?? -1),
-    stock: (a, b) => (b.q || 0) - (a.q || 0),
     ytd: (a, b) => (b.y || 0) - (a.y || 0),
   };
 
@@ -52,7 +39,6 @@
     const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     return products.filter((p) =>
       (!state.brand || p.b === state.brand) &&
-      (!state.inStock || (Number(p.q) || 0) > 0) &&
       (!state.photo || (state.photo === "real") === hasPhoto(p)) &&
       terms.every((t) => p.hay.includes(t)));
   }
@@ -65,7 +51,6 @@
         <div class="item">Item # ${esc(p.id)}</div>
         <div class="desc">${esc(p.d)}</div>
         <div class="pack">${esc(p.p || "—")} · ${esc(p.u || "")}</div>
-        <div class="row"><span class="price">${moneyHtml(p.$)}</span>${stockBadge(p.q)}</div>
       </div>
     </button>`;
   }
@@ -82,10 +67,9 @@
       const items = groups.get(code);
       if (!items) continue;
       items.sort(sorters[state.sort]);
-      const inStock = items.filter((p) => (Number(p.q) || 0) > 0).length;
       html += `<section class="brand-sec" id="brand-${encodeURIComponent(code)}">
         <div class="brand-head"><h2>${esc(brandName(code))}</h2>
-          <span class="meta">${items.length} product${items.length === 1 ? "" : "s"} · ${inStock} in stock</span>
+          <span class="meta">${items.length} product${items.length === 1 ? "" : "s"}</span>
           ${brandName(code).toUpperCase() !== code ? `<span class="code">Code: ${esc(code)}</span>` : ""}
           ${editMode ? `<button class="btn danger small" data-remove-brand="${esc(code)}">Remove brand</button>` : ""}</div>
         <div class="grid">${items.map(card).join("")}</div>
@@ -123,8 +107,6 @@
       ["Brand", p.bn + (p.bn.toUpperCase() !== p.b ? ` (${p.b})` : "")],
       ["Pack size", p.p || "—"],
       ["Unit", p.u || "—"],
-      ["Price (Level 1)", money(p.$)],
-      ["On hand", num(p.q)],
       ["YTD qty sold", num(p.y)],
       ["Last sold", fmtDate(p.l)],
       ["Image", imageNote(p)],
@@ -165,6 +147,9 @@
   }
   function setEditMode(on) {
     editMode = on;
+    // The image filter is an editing tool: only shown in Edit mode.
+    $("photoFilter").hidden = !on;
+    if (!on) { state.photo = ""; $("photoFilter").value = ""; }
     document.body.classList.toggle("editing", on);
     $("editBtn").textContent = on ? "Done editing" : "Edit";
     $("editBtn").classList.toggle("on", on);
@@ -443,7 +428,6 @@
   // events
   let t;
   $("search").addEventListener("input", (e) => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; render(); }, 120); });
-  $("inStock").addEventListener("change", (e) => { state.inStock = e.target.checked; render(); });
   $("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
   $("photoFilter").addEventListener("change", (e) => { state.photo = e.target.value; render(); });
   $("brandFilter").addEventListener("input", renderNav);
@@ -452,7 +436,7 @@
     if (!a) return;
     e.preventDefault();
     state.brand = a.dataset.brand;
-    $("brandNav").classList.remove("open");
+    setNav(false);
     render();
     window.scrollTo({ top: 0 });
     history.replaceState(null, "", state.brand ? "#" + encodeURIComponent(state.brand) : location.pathname);
@@ -532,11 +516,16 @@
       if (!$("photoEditor").hidden) { $("photoEditor").hidden = true; return; }
       if (!$("login").hidden) { $("login").hidden = true; return; }
       if (!$("removedPanel").hidden) { $("removedPanel").hidden = true; return; }
-      closeModal(); $("brandNav").classList.remove("open");
+      closeModal(); setNav(false);
     }
     if (e.key === "/" && document.activeElement.tagName !== "INPUT") { e.preventDefault(); $("search").focus(); }
   });
-  $("menuBtn").addEventListener("click", () => $("brandNav").classList.toggle("open"));
+  function setNav(open) {
+    $("brandNav").classList.toggle("open", open);
+    $("navScrim").hidden = !open;
+  }
+  $("menuBtn").addEventListener("click", () => setNav(!$("brandNav").classList.contains("open")));
+  $("navScrim").addEventListener("click", () => setNav(false));
 
   const fromHash = decodeURIComponent(location.hash.slice(1));
   if (fromHash && C.brands[fromHash]) state.brand = fromHash;
